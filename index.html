@@ -57,19 +57,29 @@
 <body>
   <header>
     <h1>Research artifacts</h1>
-    <p class="lede">Interactive pages built in Claude Cowork, published here so they stay reachable. The S&amp;P 500 Factor Dashboard is still refreshed daily by a Claude routine. That job has not been moved yet.</p>
+    <p class="lede">Interactive pages first built in Claude, published here so they stay reachable. Pages marked with a schedule are rebuilt by the grokbot-jobs scheduled tasks on Alex's PC; each page shows its own data as-of date.</p>
   </header>
   <main>
     <ol class="list">
       <li>
         <a class="title" href="artifacts/sp500-factor-dashboard/">S&amp;P 500 Factor Dashboard</a>
         <p class="desc">Daily factor performance for S&amp;P 500 sleeves (value, growth, low vol, high beta, quality, momentum, GARP, equal weight, mega cap, dividend) plus Fama-French academic factors. Cumulative excess and total return, rolling 12-month excess, trailing Sharpe, risk-return scatter, correlation matrix, and a statistics table with CSV export.</p>
-        <p class="asof">Prices through the 4 Dec 2026 close. Fama-French factors through 30 Sep 2026. Risk-free rate through 3 Dec 2026. Built 7 Dec 2026.</p>
+        <p class="asof">Rebuilt daily at 4:00 AM ET through the last settled close. Fama-French factors follow the Ken French library, which publishes about a month after each month end.</p>
       </li>
       <li>
         <a class="title" href="artifacts/zori-rent-explorer/">ZORI Rent Explorer</a>
         <p class="desc">Zillow Observed Rent Index charts for national, metro, county, city, ZIP, and neighborhood geographies, by property-type segment and seasonal adjustment.</p>
-        <p class="asof">Data through August 2026. Zillow release of 16 Sep 2026.</p>
+        <p class="asof">Rebuilt monthly from the 17th, once Zillow publishes the prior month.</p>
+      </li>
+      <li>
+        <a class="title" href="artifacts/stablecoin-flows/">Cross-Chain Stablecoin Flows</a>
+        <p class="desc">Stablecoin supply and net flows across 14 chains (Ethereum, Solana, Avalanche, Hyperliquid L1, Robinhood Chain, Base, BSC, Tempo, OP Mainnet, Berachain, BOB, Monad, Plasma, XRPL) from DefiLlama, with 6-hour and 24-hour changes from stored snapshots.</p>
+        <p class="asof">Rebuilt every 6 hours at 00:30, 06:30, 12:30 and 18:30 UTC. Interim layout; the original page design is still being moved.</p>
+      </li>
+      <li>
+        <a class="title" href="artifacts/vix-beta-monitor/">VIX Beta Monitor</a>
+        <p class="desc">Daily VIX and S&amp;P 500 closes since 1990 from Cboe, with rolling VIX beta to the S&amp;P 500.</p>
+        <p class="asof">Rebuilt daily at 5:00 PM ET from Cboe delayed quotes. Interim layout; the original page design is still being moved.</p>
       </li>
       <li>
         <a class="title" href="artifacts/earnings-dashboard/">Earnings Dashboard</a>
@@ -99,7 +109,7 @@
     </ol>
   </main>
   <footer>
-    <p>Source: <a href="https://github.com/4lex-4shaw/claude-artifacts">github.com/4lex-4shaw/claude-artifacts</a>. The daily Factor Dashboard refresh still runs in Claude. The Python rebuild tools are in this repo under <code>tools/sp500-factor-dashboard/</code> for when that job is moved.</p>
+    <p>Source: <a href="https://github.com/4lex-4shaw/claude-artifacts">github.com/4lex-4shaw/claude-artifacts</a>. Refresh jobs live in the private repo 4lex-4shaw/grokbot-jobs. The Claude routines still run in parallel until cutover.</p>
   </footer>
 </body>
 </html>
