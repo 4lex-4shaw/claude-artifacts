@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<script type="application/json" id="cowork-artifact-meta">
+{
+  "name": "Blind Activity Tracker",
+  "schemaVersion": 1,
+  "description": "Tracker of Blind (teamblind.com) discussion activity sorted by company — trending posts, layoff chatter, offer threads, and engagement stats for 10 major tech companies. Data snapshot from Blind company pages, Aug 12, 2026.",
+  "mcpTools": [],
+  "mcpServerNames": []
+}
+</script>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blind Activity Tracker — by Company</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface-1: #fcfcfb;
+    --page: #f9f9f7;
+    --text-primary: #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted: #898781;
+    --grid: #e1e0d9;
+    --baseline: #c3c2b7;
+    --border: rgba(11,11,11,0.10);
+    --series-1: #2a78d6;
+    --series-1-track: #cde2fb;
+    --chip-bg: #f0efec;
+    --accent-wash: rgba(42,120,214,0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface-1: #1a1a19;
+      --page: #0d0d0d;
+      --text-primary: #ffffff;
+      --text-secondary: #c3c2b7;
+      --text-muted: #898781;
+      --grid: #2c2c2a;
+      --baseline: #383835;
+      --border: rgba(255,255,255,0.10);
+      --series-1: #3987e5;
+      --series-1-track: #184f95;
+      --chip-bg: #262624;
+      --accent-wash: rgba(57,135,229,0.14);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface-1: #1a1a19;
+    --page: #0d0d0d;
+    --text-primary: #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted: #898781;
+    --grid: #2c2c2a;
+    --baseline: #383835;
+    --border: rgba(255,255,255,0.10);
+    --series-1: #3987e5;
+    --series-1-track: #184f95;
+    --chip-bg: #262624;
+    --accent-wash: rgba(57,135,229,0.14);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--page); color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 14px; line-height: 1.45;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 28px 20px 48px; }
+  header.top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 4px; }
+  h1 { font-size: 22px; font-weight: 650; margin: 0; letter-spacing: -0.01em; }
+  .sub { color: var(--text-secondary); margin: 2px 0 20px; }
+  .sub .stamp { color: var(--text-muted); }
+  #themeToggle {
+    background: var(--chip-bg); color: var(--text-secondary); border: 1px solid var(--border);
+    border-radius: 8px; padding: 5px 12px; cursor: pointer; font: inherit; font-size: 13px;
+  }
+  /* stat tiles */
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+  .tile .label { color: var(--text-secondary); font-size: 12.5px; margin-bottom: 4px; }
+  .tile .value { font-size: 26px; font-weight: 600; }
+  .tile .note { color: var(--text-muted); font-size: 12px; margin-top: 2px; }
+  /* panels */
+  .panel { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 20px; }
+  .panel h2 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+  .panel .desc { color: var(--text-muted); font-size: 12.5px; margin: 0 0 14px; }
+  /* controls */
+  .controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    background: var(--chip-bg); border: 1px solid var(--border); color: var(--text-secondary);
+    border-radius: 999px; padding: 4px 12px; cursor: pointer; font: inherit; font-size: 13px;
+  }
+  .chip[aria-pressed="true"] { background: var(--series-1); border-color: var(--series-1); color: #fff; }
+  select, input[type="search"] {
+    background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+    border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13px;
+  }
+  input[type="search"] { min-width: 200px; }
+  .controls .spacer { flex: 1; }
+  /* bar chart */
+  .barchart { display: grid; grid-template-columns: max-content 1fr max-content; row-gap: 8px; column-gap: 10px; align-items: center; }
+  .bc-name { color: var(--text-secondary); font-size: 13px; text-align: right; }
+  .bc-track { position: relative; height: 20px; }
+  .bc-track .gridline { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--grid); }
+  .bc-bar {
+    position: absolute; left: 0; top: 0; height: 20px; background: var(--series-1);
+    border-radius: 0 4px 4px 0; min-width: 2px; cursor: default; transition: width .5s ease;
+  }
+  .bc-bar:hover { filter: brightness(1.12); }
+  .bc-val { color: var(--text-secondary); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+  .bc-axisnote { color: var(--text-muted); font-size: 11.5px; margin-top: 10px; }
+  /* tooltip */
+  #tip {
+    position: fixed; pointer-events: none; z-index: 30; display: none;
+    background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 10px; font-size: 12.5px; box-shadow: 0 4px 16px rgba(0,0,0,.18);
+    max-width: 300px;
+  }
+  #tip .t-title { font-weight: 600; margin-bottom: 2px; }
+  #tip .t-sub { color: var(--text-secondary); }
+  /* company cards */
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 14px; overflow: hidden; }
+  .card summary {
+    list-style: none; cursor: pointer; padding: 13px 18px; display: flex; align-items: center; gap: 12px;
+  }
+  .card summary::-webkit-details-marker { display: none; }
+  .card summary:hover { background: var(--accent-wash); }
+  .caret { color: var(--text-muted); font-size: 11px; transition: transform .15s; }
+  details[open] .caret { transform: rotate(90deg); }
+  .co-name { font-weight: 600; font-size: 15px; }
+  .co-meta { color: var(--text-muted); font-size: 12.5px; }
+  .co-spark { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+  .co-views { font-variant-numeric: tabular-nums; color: var(--text-secondary); font-size: 13px; }
+  .mini-track { width: 120px; height: 8px; background: var(--chip-bg); border-radius: 4px; overflow: hidden; }
+  .mini-fill { height: 100%; background: var(--series-1); border-radius: 0 4px 4px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead th {
+    text-align: left; color: var(--text-muted); font-weight: 500; font-size: 11.5px;
+    text-transform: uppercase; letter-spacing: .04em;
+    padding: 8px 10px; border-top: 1px solid var(--grid); border-bottom: 1px solid var(--grid);
+  }
+  tbody td { padding: 8px 10px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: var(--accent-wash); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.date { color: var(--text-muted); white-space: nowrap; }
+  a.post { color: var(--text-primary); text-decoration: none; }
+  a.post:hover { color: var(--series-1); text-decoration: underline; }
+  .tag {
+    display: inline-block; background: var(--chip-bg); color: var(--text-secondary);
+    border-radius: 6px; padding: 1px 8px; font-size: 11.5px; white-space: nowrap;
+  }
+  .tag.layoff { background: rgba(208,59,59,.12); color: #d03b3b; }
+  footer { color: var(--text-muted); font-size: 12px; margin-top: 26px; }
+  footer a { color: var(--text-secondary); }
+  .empty { color: var(--text-muted); padding: 14px 18px; }
+</style>
+</head>
+<body class="viz-root">
+<div class="wrap">
+  <header class="top">
+    <h1>Blind Activity Tracker</h1>
+    <button id="themeToggle" aria-label="Toggle dark mode">◐ Theme</button>
+  </header>
+  <p class="sub">What tech employees are discussing on Blind, sorted by company · <span class="stamp">snapshot taken Aug 12, 2026 · 16 most prominent posts sampled per company page</span></p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="panel">
+    <h2>Activity by company</h2>
+    <p class="desc">Combined views across each company's sampled posts — a proxy for how much attention the company is getting on Blind right now. Hover a bar for detail.</p>
+    <div class="barchart" id="barchart"></div>
+    <div class="bc-axisnote">Views as reported by Blind ("29K" counted as 29,000). Source: teamblind.com company pages.</div>
+  </div>
+
+  <div class="panel">
+    <h2>Posts by company</h2>
+    <p class="desc">Click a company to expand its feed. Links open the post on Blind.</p>
+    <div class="controls">
+      <div class="chips" id="chips"></div>
+      <span class="spacer"></span>
+      <select id="sortSel" aria-label="Sort posts">
+        <option value="views">Sort: Most viewed</option>
+        <option value="comments">Sort: Most comments</option>
+        <option value="likes">Sort: Most likes</option>
+        <option value="feed">Sort: Feed order</option>
+      </select>
+      <input type="search" id="q" placeholder="Search posts &amp; topics…" aria-label="Search posts">
+    </div>
+    <div id="cards"></div>
+  </div>
+
+  <footer>
+    Data read from public company pages on <a href="https://www.teamblind.com" target="_blank" rel="noopener">teamblind.com</a> on Aug 12, 2026.
+    This is a point-in-time snapshot, not a live feed — ask Claude to refresh it to pull the latest posts.
+  </footer>
+</div>
+<div id="tip" role="tooltip"></div>
+
+<script>
+// ---- data: [slug, channel, date, likes, comments, views] ----
+const DATA = {
+"Google": [
+["google-l4-offer-uz5kz4kb","Offer Evaluation","Yesterday",8,25,1255],
+["google-crashed-2350ytcc","Layoffs","Jul 23",47,52,29000],
+["google-coding-bar-is-insane-tn07irfx","Software Engineering Career","Jul 29",218,386,29000],
+["so-long-google-im-out-h4hmrznr","Tech Industry","Yesterday",12,19,1737],
+["google-to-microsoft-ai-700k-to-22m-tc-20jz6z1c","Tech Industry","Aug 3",86,168,22000],
+["google-l5-offer-yzes5w8v","Offer Evaluation","Aug 4",9,53,7980],
+["anyone-joined-google-and-left-in-6-months-tbzboeup","Software Engineering Career","",48,83,11000],
+["today-is-the-day-google-died-xs8w6eez","Tech Industry","Today",85,67,9446],
+["google-l6-bangalore-idc-offer-00f8b645","India","Aug 4",30,62,6356],
+["why-is-jeff-dean-leaving-google-5ka77msm","Artificial Intelligence","",19,50,7032],
+["google-team-match-is-painful-p06xbaj8","Tech Industry","Jul 28",29,148,12000],
+["new-interview-process-at-google-wegovb2j","Interview Experiences","Jul 16",60,118,21000],
+["google-swe-ic-l6-negotiation-jujh2j3k","Offer Evaluation","",4,10,1335],
+["is-nvidia-the-new-google-di3bjcx1","Tech Industry","Jul 9",91,187,24000],
+["why-are-google-interviewers-all-assholes-lebbprxx","Software Engineering Career","Jul 31",17,141,9178],
+["messed-up-google-interview-zdb0hk43","Software Engineering Career","Aug 3",29,59,5167]
+],
+"Meta": [
+["35m-golden-handcuffs-here-at-meta-jmbrahsu","Tech Industry","",169,653,56000],
+["this-is-how-i-respond-to-meta-recruiters-now-klk1r86a","Tech Industry","",428,227,24000],
+["i-gave-up-on-having-kids-while-im-at-meta-4cuitowr","Tech Industry","Aug 3",249,753,34000],
+["meta-layoffs-722-confirmed-l96m7raf","Layoffs","Jul 7",161,204,53000],
+["dont-join-meta-its-horrible-ifkuu306","Tech Industry","",26,64,5543],
+["waymo-meta-nvidia-gpue1nso","Offer Evaluation","Yesterday",3,16,1293],
+["make-sure-you-exceed-expectations-at-meta-vdxd8y8g","Tech Industry","Jul 28",99,116,21000],
+["cto-of-meta-crashes-out-recorded-audio-k344lm7w","Tech Industry","Jul 16",165,220,40000],
+["consistently-met-expectations-layoff-target-at-meta-llbp3ni9","Tech Industry","Jul 27",110,154,20000],
+["meta-layoffs-may-20-the-end-of-meta-as-we-know-it-7ze63ufe","Tech Industry","May 18",450,303,57000],
+["layoff-from-meta-increased-my-lifespan-jxbegdqd","Layoffs","Jul 15",250,117,19000],
+["meta-is-dead-morale-is-dead-f702al0g","Tech Industry","May 21",849,523,57000],
+["worst-hire-in-meta-history-zehuat5p","Tech Industry","Jun 14",438,253,31000],
+["warning-to-those-leaving-meta-yjw2pkpn","Tech Industry","Jul 27",8,78,7866],
+["food-at-meta-gave-me-long-term-intestinal-issues-im-still-dealing-with-j5q6qn7c","Tech Industry","",2,2,217],
+["difference-between-meta-and-google-vil0zaem","Tech Industry","",12,41,2743]
+],
+"Amazon": [
+["amazon-agi-layoffs-why-vf0uvjql","Tech Industry","Jul 22",80,127,23000],
+["my-time-at-amazon-is-over-agi-layoffs-suck-yqsi4y6y","Tech Industry","Jul 22",432,238,37000],
+["stripe-vs-coinbase-vs-amazon-vs-asana-cvwt71g8","Offer Evaluation","",0,3,311],
+["reminder-to-avoid-the-plague-amazon-8df5w33g","Offer Evaluation","",3,0,72],
+["i-was-the-jealous-coworker-until-amazon-layoffs-yesterday-xbkp4ceb","Tech Industry","Jul 23",121,197,29000],
+["leadership-principles-at-amazon-vi2q08e4","Software Engineering Career","Yesterday",2,9,561],
+["google-down-level-l4-or-stay-amazon-l6-24vxg5go","Offer Evaluation","",5,53,4671],
+["i-am-36-year-old-and-i-am-still-an-l5-at-amazon-2wy5jcxw","Tech Industry","Jul 29",72,271,19000],
+["dont-waste-your-time-interviewing-at-amazon-nznfciwa","Tech Industry","Jul 15",200,177,18000],
+["toxic-amazon-google-tkd8yzmh","Office Life","Apr 24",276,230,32000],
+["zoom-staff-vs-amazon-l6-vs-google-l4-obf247g8","Tech Industry","Yesterday",4,11,517],
+["everyone-at-amazon-is-being-milked-to-near-death-j7yj233o","Tech Industry","Jun 18",466,326,34000],
+["amazon-legal-posted-this-dont-come-to-amazon-this-year-h6k4xvvr","Layoffs","Jan 5",421,247,67000],
+["7-mandatory-hours-in-office-rumor-at-amazon-ldfnyiay","Tech Industry","May 29",315,336,38000],
+["amazon-agi-layoffs-hvl6lkhq","Layoffs","Jul 22",23,17,6145],
+["breaking-amazon-layoffs-1028-k0ug89mc","Tech Industry","Oct 27",405,815,103000]
+],
+"Microsoft": [
+["google-to-microsoft-ai-700k-to-22m-tc-20jz6z1c","Tech Industry","Aug 3",86,168,22000],
+["got-0-hike-no-bonus-in-microsoft-qdjtrkn2","Tech Industry","",2,4,185],
+["microsoft-offer-stock-award-tyu88pov","Offer Evaluation","",1,20,1938],
+["microsoft-august-layoff-za427yt2","Layoffs","Yesterday",5,7,781],
+["microsoft-l65-ayf7fib1","Tech Industry","Yesterday",0,15,568],
+["blind-was-right-again-4800-microsoft-jobs-gone-7abhgqye","Layoffs","Jul 6",332,171,38000],
+["silent-layoffs-microsoft-8z0q1trn","Tech Industry","Jun 17",190,177,25000],
+["rate-my-microsoft-l64-offer-h4dryp7z","Offer Evaluation","",7,50,4335],
+["brace-brace-microsoft-first-round-of-layoffs-happening-now-0rn78rzz","Layoffs","Jul 6",142,168,38000],
+["microsoft-layoffs-are-only-just-getting-started-rcfrjlbi","Tech Industry","Jul 1",115,122,25000],
+["microsoft-idc-silent-layoffs-eiccgfxx","India","Jul 30",15,23,5664],
+["microsoft-pm-l60-jxojedob","Offer Evaluation","",3,32,1598],
+["i-joined-microsoft-because-it-was-a-day-2-company-e6ja44n2","Tech Industry","Jul 6",407,192,27000],
+["im-glad-im-getting-laid-off-from-microsoft-ae1uhvp0","Tech Industry","Jun 29",382,99,27000],
+["microsoft-guys-is-this-true-al1dpdmp","Tech Industry","Jul 29",34,67,6192],
+["bunch-of-cowards-here-at-msft-ywo2cfdf","Layoffs","Jul 2",152,131,18000]
+],
+"Apple": [
+["offer-eval-apple-ict5-e4liff5v","Offer Evaluation","",0,13,602],
+["apple-ict4-offer-for-staff-engineer-at-google-vv8yastp","Offer Evaluation","Jul 24",31,120,15000],
+["apple-interview-timeline-zjv5jna4","Tech Industry","Yesterday",4,8,306],
+["apple-interview-spke5m5a","Tech Industry","",1,10,478],
+["life-at-apple-is-great-wbxv2j4d","Tech Industry","Jul 24",29,149,8715],
+["apple-offer-advice-m2fekaw3","Offer Evaluation","Aug 3",0,21,1795],
+["employee-discount-for-apple-scu0jw70","Good Deals","",0,0,103],
+["apple-6-weeks-after-final-interview-recruiter-unresponsive-vkyc8rkv","Tech Industry","Yesterday",2,12,321],
+["weird-apple-offer-w7da1dca","FAANG Lounge","Apr 17",84,200,18000],
+["first-apple-now-us-4el60mt9","Tech Industry","Apr 24",18,57,20000],
+["microsoft-v-apple-a3gihx0a","Offer Evaluation","",3,24,879],
+["apple-annual-bonus-1tqcyj38","Tech Industry","Jul 19",5,45,2922],
+["apple-ict4-offer-evaluation-h4bduwmk","Offer Evaluation","Jul 8",3,49,4803],
+["apple-staff-swe-interview-ms2ku8w8","Software Engineering Career","Yesterday",0,0,138],
+["layoffs-confirmed-at-apple-myxtl0ma","Tech Industry","May 22",65,48,12000],
+["leaving-apple-for-meta-was-the-single-worst-career-decision-ive-ever-made-dpwn6szj","Tech Industry","Jul 19",130,60,8785]
+],
+"NVIDIA": [
+["waymo-meta-nvidia-gpue1nso","Offer Evaluation","Yesterday",3,16,1293],
+["is-nvidia-the-new-google-di3bjcx1","Tech Industry","Jul 9",91,187,24000],
+["nvidia-refresh-rt0sdzic","Tech Industry","",2,7,636],
+["nvidia-l5kv02q8","Tech Referrals","",6,0,58],
+["nvidia-offer-855emh0d","Offer Evaluation","Jul 28",5,28,3555],
+["nvidia-vs-msft-25l72rgz","Offer Evaluation","Jul 25",2,42,3703],
+["nvidia-ic4-offer-snxij3wj","Offer Evaluation","",2,15,1435],
+["excellent-performance-2-at-nvidia-azqlwlcv","Tech Industry","Mar 4",317,292,47000],
+["nvidia-vs-netflix-offer-poll-4j0ekcgt","Offer Evaluation","Jul 16",6,46,5707],
+["how-long-for-nvidia-ref-check-ecktbbnv","Tech Industry","",1,1,18],
+["nvidia-pays-peanuts-p0qu4guc","Tech Industry","Jun 20",37,86,6538],
+["is-nvidia-really-fcked-like-everyone-says-uakgdxh7","Tech Industry","Nov 26",76,330,57000],
+["apple-ict4-vs-nvidia-ic4-is-it-worth-switching-qwo7h3n8","Tech Industry","",1,18,1374],
+["nvidia-offer-ovn6asmk","Offer Evaluation","Jul 22",3,34,1923],
+["thank-you-nvidia-yxytpsk6","Tech Industry","Jan 22",939,956,95000],
+["nvidia-ic5-pg0jwlqh","Offer Evaluation","Jul 16",3,43,2138]
+],
+"Netflix": [
+["dropbox-netflix-figma-bzgvl2mw","Offer Evaluation","Jul 29",4,47,4052],
+["layoff-round-at-netflix-seattle-today-tuxxw4ca","Layoffs","",13,11,1895],
+["which-days-wfh-netflix-c7lx7mmr","Tech Industry","Yesterday",2,1,392],
+["netflix-interview-prep-ogfxakrt","Software Engineering Career","",10,14,564],
+["google-vs-netflix-vs-airbnb-nc4tzr10","Offer Evaluation","Jun 30",19,83,11000],
+["anyone-from-netflix-india-here-zyqhxkzw","India","Yesterday",1,1,251],
+["netflix-l6-maps-to-meta-e7-d5f86llm","Tech Industry","Aug 4",7,28,1960],
+["stay-at-netflix-or-move-to-hft-zkwpvway","Software Engineering Career","Jul 10",6,83,9289],
+["nvidia-vs-netflix-offer-poll-4j0ekcgt","Offer Evaluation","Jul 16",6,46,5707],
+["quiet-layoffs-at-netflix-83tchac0","Layoffs","Jun 26",79,65,7427],
+["netflix-v-anthropic-6dqm3dno","Offer Evaluation","Jun 3",9,76,8766],
+["mongodb-vs-netflix-vs-google-5jwq0k10","Offer Evaluation","Jul 29",2,27,2256],
+["netflix-l5-engineer-offer-evaluation-xx02z12u","Offer Evaluation","Feb 12",64,200,24000],
+["stripe-vs-netflix-67k44nym","Offer Evaluation","May 25",8,61,6654],
+["scope-and-expectations-of-microsoft-l66-principal-versus-l6-staff-at-netflix-meta-google-0syi0wso","Tech Industry","",0,13,678],
+["apple-or-netflix-kua4jzdb","Tech Industry","Jul 31",1,9,815]
+],
+"Salesforce": [
+["layoff-rumors-at-salesforce-killing-me-b7449ub1","Layoffs","",84,135,19000],
+["salesforce-india-severance-v04f6yfa","India","",1,4,244],
+["salesforce-smts-bangalore-elw1ls8n","India","Jul 28",14,58,6072],
+["is-salesforce-cooked-ld4q5eyx","Tech Industry","May 28",107,225,24000],
+["salesforce-vs-stay-at-oracle-w6go4zki","India","Jul 31",3,35,3700],
+["i-just-got-laid-off-from-salesforce-9xf9ferv","Layoffs","Jun 9",225,159,22000],
+["hiring-member-of-technical-staff-2-openings-salesforce-hyderabad-mkhp0kkt","India","Yesterday",0,15,290],
+["crowdstrikebe3-vs-salesforcesmts-u4kwcc2d","Offer Evaluation","",5,13,926],
+["salesforce-expecting-10-hour-workdays-because-of-claude-8jkldyca","India","Jul 24",34,20,3224],
+["salesforce-layoffs-clnm5hwc","Layoffs","Jun 9",25,41,4198],
+["salesforce-tc-616i7pp8","FAANG Lounge","Jul 29",2,2,946],
+["salesforce-uyhg7jiq","Tech Referrals","Yesterday",2,4,68],
+["salesforce-vs-apple-aygcyxhy","Offer Evaluation","Jul 22",2,24,1592],
+["salesforce-agentforce-vs-crowdstrike-gtm-genai-which-would-you-pick-ujapywnz","Offer Evaluation","",1,7,245],
+["exposing-the-inconsistent-rating-scam-at-salesforce-india-wbov1h7c","India","Yesterday",3,2,173],
+["salesforce-vs-sofi-dxtasyjt","Offer Evaluation","Sep 29",16,154,14000]
+],
+"OpenAI": [
+["openai-no-more-leetcode-teortiw8","Software Engineering Career","",117,113,13000],
+["openaianthropic-axe05hi0","Tech Industry","",3,13,830],
+["rejecting-openai-jcxvlish","Tech Industry","Yesterday",4,18,1317],
+["openai-wlb-z4xu38v5","Artificial Intelligence","Jul 12",60,158,23000],
+["bombed-openai-coding-round-3u7c4rje","Software Engineering Career","Yesterday",5,8,690],
+["zuck-declares-war-on-anthropic-and-openai-kpcwg8qs","Tech Industry","",14,32,2437],
+["openai-buys-back-7-billion-of-employee-shares-in-tender-offer-eb3kirlr","Tech Industry","Yesterday",11,31,2126],
+["openai-l7-from-google-l7-t5nk17bo","Offer Evaluation","Jul 14",21,125,19000],
+["what-are-openai-employees-previous-employers-7b11gliv","Tech Industry","Yesterday",4,10,1027],
+["happy-to-share-openai-question-notes-4nwq3ijy","Misc.","",0,36,369],
+["working-at-anthropicopenai-is-the-biggest-l-rbm5tgqz","Tech Industry","Jul 29",78,103,11000],
+["openai-remote-tc-juh12ipa","Software Engineering Career","",3,7,919],
+["openai-vs-meta-a7a1x1a5","Offer Evaluation","Jul 30",9,44,4001],
+["so-close-but-rejected-by-openai-ne6phw6c","Tech Industry","Jun 17",256,206,29000],
+["hows-this-possible-cto-at-openai-wtttyozd","Artificial Intelligence","Jul 20",22,125,11000],
+["openai-is-going-down-u241t5kp","Tech Industry","Apr 28",242,256,34000]
+],
+"Tesla": [
+["tesla-manufacturing-engineer-offer-eval-ql80o41w","Offer Evaluation","",0,2,124],
+["tesla-vs-microsoft-xakzgw7x","Offer Evaluation","Feb 12",13,126,14000],
+["tesla-layoff-email-2w2djzzx","Tech Industry","Apr 15",142,335,69000],
+["why-are-there-so-few-posts-from-tesla-employees-on-blind-0bqchhsf","Tech Industry","",1,19,384],
+["laid-off-from-tesla-today-zjmwyr0u","Layoffs","Jun 15",1411,947,104000],
+["tesla-ai-staff-engineer-comp-discussion-xmlqnjvy","Artificial Intelligence","Aug 3",2,11,694],
+["tesla-millionaires-6ke1pyga","Tech Industry","Dec 7",319,980,82000],
+["tesla-exploding-offer-w8vgqttp","Software Engineering Career","Nov 26",29,205,27000],
+["teslas-are-overrated-0jv10kqy","Cars","May 7",679,992,29000],
+["damn-teslas-dropped-like-a-rock-0wi5usg8","Cars","Jul 17",29,385,25000],
+["laid-off-tech-executive-doing-doordash-in-a-tesla-i2cqt1ds","Tech Industry","Sep 17",88,121,24000],
+["tesla-p3-550k-txrb1tvz","Software Engineering Career","Mar 16",32,161,29000],
+["comparing-offers-tesla-vs-apple-vs-intel-nlennqsx","Offer Evaluation","Jul 22",2,13,1123],
+["tesla-vs-google-hardware-czl4w07e","Offer Evaluation","Jul 18",2,24,950],
+["tesla-just-announced-a-massive-price-drop-in-us-4jzgoaiq","Tech Industry","Jan 13",174,842,82000],
+["tesla-vs-meta-senior-swe-offer-c6sj25o3","Offer Evaluation","Sep 15",10,92,13000]
+]
+};
+
+// ---- helpers ----
+const fmt = n => n >= 1000 ? (n/1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/,'') + 'K' : String(n);
+const fmtFull = n => n.toLocaleString('en-US');
+function slugTitle(slug) {
+  const parts = slug.split('-');
+  if (parts.length > 1) parts.pop(); // drop the post-id suffix
+  let t = parts.join(' ');
+  t = t.charAt(0).toUpperCase() + t.slice(1);
+  return t;
+}
+const companies = Object.keys(DATA);
+const totals = companies.map(c => ({
+  name: c,
+  views: DATA[c].reduce((s,p) => s + p[5], 0),
+  comments: DATA[c].reduce((s,p) => s + p[4], 0),
+  layoffPosts: DATA[c].filter(p => p[1] === 'Layoffs' || /layoff/i.test(p[0])).length,
+  topChannel: (() => {
+    const m = {};
+    DATA[c].forEach(p => m[p[1]] = (m[p[1]]||0)+1);
+    return Object.entries(m).sort((a,b) => b[1]-a[1])[0][0];
+  })()
+})).sort((a,b) => b.views - a.views);
+
+// ---- stat tiles ----
+const allPosts = companies.flatMap(c => DATA[c].map(p => ({co:c, p})));
+const totalViews = allPosts.reduce((s,x) => s + x.p[5], 0);
+const layoffTotal = allPosts.filter(x => x.p[1]==='Layoffs' || /layoff/i.test(x.p[0])).length;
+const hottest = allPosts.slice().sort((a,b) => b.p[5]-a.p[5])[0];
+document.getElementById('tiles').innerHTML = `
+  <div class="tile"><div class="label">Companies tracked</div><div class="value">${companies.length}</div><div class="note">${allPosts.length} posts sampled</div></div>
+  <div class="tile"><div class="label">Most discussed</div><div class="value">${totals[0].name}</div><div class="note">${fmt(totals[0].views)} views across sampled posts</div></div>
+  <div class="tile"><div class="label">Layoff-related posts</div><div class="value">${layoffTotal}</div><div class="note">${Math.round(layoffTotal/allPosts.length*100)}% of the sample</div></div>
+  <div class="tile"><div class="label">Biggest post</div><div class="value">${fmt(hottest.p[5])}</div><div class="note">views · "${slugTitle(hottest.p[0]).slice(0,42)}" (${hottest.co})</div></div>`;
+
+// ---- bar chart ----
+const tip = document.getElementById('tip');
+function showTip(html, x, y) {
+  tip.innerHTML = html; tip.style.display = 'block';
+  const pad = 14;
+  tip.style.left = Math.min(x + pad, window.innerWidth - 320) + 'px';
+  tip.style.top = (y + pad) + 'px';
+}
+function hideTip() { tip.style.display = 'none'; }
+
+const maxV = Math.max(...totals.map(t => t.views));
+const bc = document.getElementById('barchart');
+totals.forEach(t => {
+  const name = document.createElement('div'); name.className = 'bc-name'; name.textContent = t.name;
+  const track = document.createElement('div'); track.className = 'bc-track';
+  [0.25,0.5,0.75,1].forEach(f => {
+    const g = document.createElement('div'); g.className = 'gridline'; g.style.left = (f*100)+'%'; track.appendChild(g);
+  });
+  const bar = document.createElement('div'); bar.className = 'bc-bar';
+  bar.style.width = '0%';
+  requestAnimationFrame(() => requestAnimationFrame(() => bar.style.width = (t.views/maxV*100) + '%'));
+  bar.addEventListener('mousemove', e => showTip(
+    `<div class="t-title">${t.name}</div>
+     <div class="t-sub">${fmtFull(t.views)} views · ${fmtFull(t.comments)} comments across 16 sampled posts</div>
+     <div class="t-sub">Top topic: ${t.topChannel} · layoff posts: ${t.layoffPosts}</div>`, e.clientX, e.clientY));
+  bar.addEventListener('mouseleave', hideTip);
+  track.appendChild(bar);
+  const val = document.createElement('div'); val.className = 'bc-val'; val.textContent = fmt(t.views);
+  bc.append(name, track, val);
+});
+
+// ---- controls + cards ----
+let activeCo = 'All', sortBy = 'views', query = '';
+const chipsEl = document.getElementById('chips');
+['All', ...totals.map(t => t.name)].forEach(c => {
+  const b = document.createElement('button');
+  b.className = 'chip'; b.textContent = c;
+  b.setAttribute('aria-pressed', c === activeCo);
+  b.onclick = () => {
+    activeCo = c;
+    chipsEl.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x.textContent === c));
+    render();
+  };
+  chipsEl.appendChild(b);
+});
+document.getElementById('sortSel').onchange = e => { sortBy = e.target.value; render(); };
+document.getElementById('q').oninput = e => { query = e.target.value.toLowerCase(); render(); };
+
+function render() {
+  const cardsEl = document.getElementById('cards');
+  cardsEl.innerHTML = '';
+  const list = totals.filter(t => activeCo === 'All' || t.name === activeCo);
+  let any = false;
+  list.forEach((t, idx) => {
+    let posts = DATA[t.name].map((p, i) => ({p, i}));
+    if (query) posts = posts.filter(x =>
+      slugTitle(x.p[0]).toLowerCase().includes(query) || x.p[1].toLowerCase().includes(query));
+    if (!posts.length) return;
+    any = true;
+    if (sortBy === 'views') posts.sort((a,b) => b.p[5]-a.p[5]);
+    else if (sortBy === 'comments') posts.sort((a,b) => b.p[4]-a.p[4]);
+    else if (sortBy === 'likes') posts.sort((a,b) => b.p[3]-a.p[3]);
+    else posts.sort((a,b) => a.i-b.i);
+
+    const det = document.createElement('details');
+    det.className = 'card';
+    det.open = activeCo !== 'All' || idx === 0;
+    det.innerHTML = `
+      <summary>
+        <span class="caret">▶</span>
+        <span class="co-name">${t.name}</span>
+        <span class="co-meta">top topic: ${t.topChannel}</span>
+        <span class="co-spark">
+          <span class="mini-track"><span class="mini-fill" style="width:${(t.views/maxV*100).toFixed(1)}%; display:block"></span></span>
+          <span class="co-views">${fmt(t.views)} views</span>
+        </span>
+      </summary>
+      <table>
+        <thead><tr><th>Post</th><th>Topic</th><th>Date</th><th class="num">Likes</th><th class="num">Comments</th><th class="num">Views</th></tr></thead>
+        <tbody>
+          ${posts.map(x => `
+            <tr>
+              <td><a class="post" href="https://www.teamblind.com/post/${x.p[0]}" target="_blank" rel="noopener">${slugTitle(x.p[0])}</a></td>
+              <td><span class="tag${x.p[1]==='Layoffs' ? ' layoff' : ''}">${x.p[1]}</span></td>
+              <td class="date">${x.p[2] || '—'}</td>
+              <td class="num">${fmtFull(x.p[3])}</td>
+              <td class="num">${fmtFull(x.p[4])}</td>
+              <td class="num">${fmtFull(x.p[5])}</td>
+            </tr>`).join('')}
+        </tbody>
+      </table>`;
+    cardsEl.appendChild(det);
+  });
+  if (!any) cardsEl.innerHTML = '<div class="empty">No posts match your search.</div>';
+}
+render();
+
+// ---- theme toggle ----
+document.getElementById('themeToggle').onclick = () => {
+  const r = document.documentElement;
+  const cur = r.getAttribute('data-theme');
+  const osDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  if (!cur) r.setAttribute('data-theme', osDark ? 'light' : 'dark');
+  else r.setAttribute('data-theme', cur === 'dark' ? 'light' : 'dark');
+};
+</script>
+</body>
+</html>

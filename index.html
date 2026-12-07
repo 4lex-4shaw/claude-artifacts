@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research artifacts</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 16px/1.5 "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      color: #1a1814;
+      background: #f4f0e6;
+    }
+    header, main, footer {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    header { padding-top: 3rem; padding-bottom: 1.5rem; }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.6rem;
+    }
+    .lede { margin: 0; color: #3c3830; }
+    ol.list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid #d4cbb8;
+    }
+    ol.list li {
+      border-bottom: 1px solid #d4cbb8;
+      padding: 1.1rem 0;
+    }
+    ol.list a.title {
+      display: inline-block;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #102a54;
+      text-decoration: none;
+    }
+    ol.list a.title:hover { text-decoration: underline; }
+    .desc { margin: 0.25rem 0 0; }
+    .asof { margin: 0.2rem 0 0; font-size: 0.9rem; color: #5a554c; }
+    footer {
+      padding: 2rem 1.25rem 3rem;
+      font-size: 0.9rem;
+      color: #5a554c;
+    }
+    footer a { color: #102a54; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Research artifacts</h1>
+    <p class="lede">Interactive pages built in Claude Cowork, published here so they stay reachable. The S&amp;P 500 Factor Dashboard is still refreshed daily by a Claude routine. That job has not been moved yet.</p>
+  </header>
+  <main>
+    <ol class="list">
+      <li>
+        <a class="title" href="artifacts/sp500-factor-dashboard/">S&amp;P 500 Factor Dashboard</a>
+        <p class="desc">Daily factor performance for S&amp;P 500 sleeves (value, growth, low vol, high beta, quality, momentum, GARP, equal weight, mega cap, dividend) plus Fama-French academic factors. Cumulative excess and total return, rolling 12-month excess, trailing Sharpe, risk-return scatter, correlation matrix, and a statistics table with CSV export.</p>
+        <p class="asof">Prices through the 4 Dec 2026 close. Fama-French factors through 30 Sep 2026. Risk-free rate through 3 Dec 2026. Built 7 Dec 2026.</p>
+      </li>
+      <li>
+        <a class="title" href="artifacts/zori-rent-explorer/">ZORI Rent Explorer</a>
+        <p class="desc">Zillow Observed Rent Index charts for national, metro, county, city, ZIP, and neighborhood geographies, by property-type segment and seasonal adjustment.</p>
+        <p class="asof">Data through August 2026. Zillow release of 16 Sep 2026.</p>
+      </li>
+      <li>
+        <a class="title" href="artifacts/earnings-dashboard/">Earnings Dashboard</a>
+        <p class="desc">S&amp;P 500 and Nasdaq-100 companies reporting in the next 24 hours, with options-implied earnings moves archived before the print, and the prior 24 hours of reporters with the actual move versus implied and the revenue surprise.</p>
+        <p class="asof">Snapshot dated 2 Aug 2026, 8:30 PM ET. This page is no longer being refreshed.</p>
+      </li>
+      <li>
+        <a class="title" href="artifacts/spx-realized-vs-implied-vol/">S&amp;P 500 realized vs implied vol</a>
+        <p class="desc">Five years of daily realized volatility on the S&amp;P 500 versus VIX implied volatility, with a variance-risk-premium panel and window and alignment toggles.</p>
+        <p class="asof">Daily data, August 2021 through August 2026. Snapshot dated 13 Aug 2026.</p>
+      </li>
+      <li>
+        <a class="title" href="artifacts/sp500-chart-cycler/">S&amp;P 500 Chart Cycler</a>
+        <p class="desc">Cycles through every S&amp;P 500 stock chart in 5, 20, and 100 trading-day windows, using daily closes from Yahoo Finance.</p>
+        <p class="asof">Closes through the 31 Jul 2026 session. Fetched 3 Aug 2026.</p>
+      </li>
+      <li>
+        <a class="title" href="artifacts/cpi-methodology-study/">CPI methodology study</a>
+        <p class="desc">Year-by-year chronicle of BLS CPI methodology changes from 1970 through 2026, with per-change impact estimates and charts of official CPI against a no-revisions counterfactual and the BLS R-CPI-U-RS backcast.</p>
+        <p class="asof">Data through June 2026. Built 19 Jul 2026 from BLS and FRED sources.</p>
+      </li>
+      <li>
+        <a class="title" href="artifacts/blind-activity-tracker/">Blind activity tracker</a>
+        <p class="desc">Discussion activity on Blind (teamblind.com) for ten large tech companies: trending posts, layoff chatter, offer threads, and engagement stats.</p>
+        <p class="asof">Snapshot from company pages on 12 Aug 2026. This page is no longer being refreshed.</p>
+      </li>
+    </ol>
+  </main>
+  <footer>
+    <p>Source: <a href="https://github.com/4lex-4shaw/claude-artifacts">github.com/4lex-4shaw/claude-artifacts</a>. The daily Factor Dashboard refresh still runs in Claude. The Python rebuild tools are in this repo under <code>tools/sp500-factor-dashboard/</code> for when that job is moved.</p>
+  </footer>
+</body>
+</html>

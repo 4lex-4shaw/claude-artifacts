@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<script type="application/json" id="cowork-artifact-meta">
+{
+  "name": "Cpi Methodology Study",
+  "schemaVersion": 1,
+  "description": "Deep technical study of BLS CPI methodology changes 1970–2026: year-by-year chronicle with per-change impact estimates, and interactive charts of official CPI vs a ground-up \"no revisions\" counterfactual and the BLS R-CPI-U-RS backcast. Built from BLS/FRED primary sources.",
+  "mcpTools": [],
+  "mcpServerNames": []
+}
+</script>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revising Reality: BLS Inflation Methodology Changes, 1970–2026</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface-1: #fcfcfb; --page: #f9f9f7;
+    --ink-1: #0b0b0b; --ink-2: #52514e; --ink-3: #898781;
+    --grid: #e1e0d9; --axis: #c3c2b7; --ring: rgba(11,11,11,0.10);
+    --s-official: #2a78d6; --s-frozen: #eb6834; --s-rs: #008300; --s-sgs: #e34948; --s-steps: #4a3aa7; --s-exh: #1baf7a;
+    --band: rgba(235,104,52,0.14);
+    --accent-wash: rgba(42,120,214,0.07);
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface-1: #1a1a19; --page: #0d0d0d;
+    --ink-1: #ffffff; --ink-2: #c3c2b7; --ink-3: #898781;
+    --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+    --s-official: #3987e5; --s-frozen: #d95926; --s-rs: #008300; --s-sgs: #e66767; --s-steps: #9085e9; --s-exh: #199e70;
+    --band: rgba(217,89,38,0.18);
+    --accent-wash: rgba(57,135,229,0.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface-1: #1a1a19; --page: #0d0d0d;
+      --ink-1: #ffffff; --ink-2: #c3c2b7; --ink-3: #898781;
+      --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+      --s-official: #3987e5; --s-frozen: #d95926; --s-rs: #008300; --s-sgs: #e66767; --s-steps: #9085e9; --s-exh: #199e70;
+      --band: rgba(217,89,38,0.18);
+      --accent-wash: rgba(57,135,229,0.10);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink-1);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px; line-height: 1.65;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 20px 80px; }
+  header.masthead { padding: 44px 0 8px; }
+  .kicker { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 8px 0 10px; letter-spacing: -0.01em; }
+  .subtitle { font-size: 18px; color: var(--ink-2); max-width: 760px; margin: 0 0 6px; }
+  .byline { font-size: 13px; color: var(--ink-3); margin-bottom: 8px; }
+  .toggle { position: fixed; top: 14px; right: 16px; z-index: 50; }
+  .toggle button {
+    background: var(--surface-1); color: var(--ink-2); border: 1px solid var(--ring);
+    border-radius: 999px; padding: 6px 14px; font-size: 13px; cursor: pointer;
+  }
+  h2 { font-size: 24px; margin: 54px 0 6px; letter-spacing: -0.01em; }
+  h3 { font-size: 18px; margin: 30px 0 4px; }
+  .h2sub { color: var(--ink-3); font-size: 14px; margin: 0 0 14px; }
+  p { margin: 12px 0; max-width: 76ch; }
+  .note {
+    background: var(--accent-wash); border-left: 3px solid var(--s-official);
+    padding: 12px 16px; border-radius: 0 8px 8px 0; font-size: 15px; max-width: 76ch; margin: 18px 0;
+  }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 26px 0 8px; }
+  .tile {
+    background: var(--surface-1); border: 1px solid var(--ring); border-radius: 12px; padding: 16px 18px;
+  }
+  .tile .v { font-size: 34px; font-weight: 650; letter-spacing: -0.02em; }
+  .tile .l { font-size: 13px; color: var(--ink-2); margin-top: 2px; line-height: 1.45; }
+  .tile .s { font-size: 12px; color: var(--ink-3); margin-top: 6px; }
+  figure.chart { background: var(--surface-1); border: 1px solid var(--ring); border-radius: 12px; padding: 18px 18px 10px; margin: 26px 0; }
+  figure.chart figcaption { font-size: 15px; font-weight: 600; color: var(--ink-1); margin-bottom: 2px; }
+  figure.chart .capsub { font-size: 13px; color: var(--ink-3); margin-bottom: 10px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--ink-2); margin: 6px 0 4px; }
+  .legend .item { display: flex; align-items: center; gap: 6px; cursor: default; }
+  .legend .swatch { width: 14px; height: 3px; border-radius: 2px; }
+  .legend .swatch.dashed { background-image: linear-gradient(90deg, currentColor 60%, transparent 40%); background-size: 6px 3px; }
+  svg text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .chartnote { font-size: 12.5px; color: var(--ink-3); margin: 8px 2px 6px; }
+  .tt {
+    position: fixed; pointer-events: none; z-index: 90; background: var(--surface-1);
+    border: 1px solid var(--ring); border-radius: 8px; padding: 8px 11px; font-size: 12.5px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.13); display: none; min-width: 170px;
+  }
+  .tt .yr { font-weight: 650; margin-bottom: 3px; }
+  .tt .row { display: flex; justify-content: space-between; gap: 14px; color: var(--ink-2); }
+  .tt .row b { color: var(--ink-1); font-weight: 600; font-variant-numeric: tabular-nums; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 18px 0; }
+  th { text-align: left; font-size: 12.5px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; padding: 8px 10px; border-bottom: 1.5px solid var(--axis); }
+  td { padding: 9px 10px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.era td { background: var(--accent-wash); font-weight: 650; font-size: 13px; letter-spacing: 0.03em; }
+  .imp-down { color: var(--s-rs); font-weight: 600; }
+  .imp-up { color: var(--s-frozen); font-weight: 600; }
+  .imp-zero { color: var(--ink-3); font-weight: 600; }
+  details.tablefold { margin: 10px 0 22px; }
+  details.tablefold summary { cursor: pointer; font-size: 13.5px; color: var(--ink-2); }
+  .src { font-size: 13px; color: var(--ink-2); }
+  .src li { margin: 6px 0; }
+  a { color: var(--s-official); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .footnote { font-size: 13px; color: var(--ink-3); border-top: 1px solid var(--grid); margin-top: 44px; padding-top: 14px; }
+  code.inline { background: var(--accent-wash); border-radius: 4px; padding: 1px 5px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<div class="toggle"><button id="themeBtn" aria-label="Toggle dark mode">◐ Theme</button></div>
+<div class="wrap">
+
+<header class="masthead">
+  <div class="kicker">A technical study · built from primary sources</div>
+  <h1>Revising Reality: How BLS Methodology Changes Reshaped Measured Inflation, 1970–2026</h1>
+  <p class="subtitle">Every major change to CPI methodology since 1970, what each did to measured inflation, and a ground-up reconstruction of what the index would say if the methods had never changed.</p>
+  <p class="byline">Data through June 2026 · CPI-U from BLS via FRED · Counterfactuals constructed in this study; full audit workbook accompanies this report</p>
+</header>
+
+<div class="kpis">
+  <div class="tile"><div class="v">−0.45<span style="font-size:18px"> pp/yr</span></div><div class="l">BLS's own estimate of how much its post-1978 methods lowered measured inflation, 1978–98 (CPI-U-RS)</div><div class="s">Stewart &amp; Reed (1999)</div></div>
+  <div class="tile"><div class="v">+32%</div><div class="l">Cumulative price-level gap by Dec 2025 if methods had been frozen in 1982 (this study's central estimate)</div><div class="s">≈ 0.67 pp/yr since 1983</div></div>
+  <div class="tile"><div class="v">1.1<span style="font-size:18px"> pp/yr</span></div><div class="l">Boskin Commission's 1996 estimate of how much CPI <em>overstated</em> true cost-of-living growth</div><div class="s">Range 0.8–1.6 pp/yr</div></div>
+  <div class="tile"><div class="v">×20</div><div class="l">Price-level overstatement implied by ShadowStats-style "7 pp/yr" claims by 2025 — refuted below</div><div class="s">vs ×1.3 in this study</div></div>
+</div>
+
+<div class="note"><b>The one-paragraph answer.</b> Since 1970 the BLS has made two kinds of changes to the CPI. A handful were <i>concept and formula</i> changes that permanently altered what the index measures — above all the 1983 switch from house prices and mortgage rates to owners' equivalent rent, the 1995–96 formula-bias fixes, and the 1999 geometric-mean formula. The rest were <i>plumbing</i>: new samples, new surveys, new data sources, whose measured effect on headline inflation is near zero. The BLS's own retroactive research series implies its methods changes lowered measured inflation by about 0.45 pp/yr over 1978–98 and almost nothing since 2000. This study's ground-up "frozen 1982 methods" reconstruction — which, unlike popular versions, actually rebuilds the old housing component from house-price and mortgage-rate data — finds a cumulative gap of about +32% in the price level by end-2025 (≈0.67 pp/yr), with the crucial caveat that the old methods would have shown <i>lower</i> inflation than official in 1986, 1995, 2008–12 and 2020, and radically higher inflation (≈16–23% at the 2022 peak) when mortgage rates surged. Claims that the CPI understates inflation by 4–7 pp/yr are arithmetically indefensible: they imply a price level 4–20× the observable one.</div>
+
+<h2>1 · What the CPI actually is, in one section</h2>
+<p class="h2sub">You cannot evaluate a methodology change without knowing which layer it touched.</p>
+<p>The CPI is assembled in two layers. At the <b>lower level</b>, BLS collects individual price quotes (about 80,000–90,000 per month for most of the modern era) and combines them into roughly 200 <i>basic item–area indexes</i> — "white bread in the Northeast," "rent of primary residence in Los Angeles." At the <b>upper level</b>, those basic indexes are averaged into the all-items CPI using expenditure weights from the Consumer Expenditure Survey. Until 1999 both layers used arithmetic (Laspeyres-type) averaging; since January 1999 most lower-level indexes use a geometric mean, while the upper level of the headline CPI-U remains a modified Laspeyres to this day — the fully "chained" index (C-CPI-U) exists only as a separate series introduced in 2002.</p>
+<p>Methodology changes therefore come in four species, with very different stakes: <b>(a) concept changes</b> — what the index is even trying to price (the 1983 homeownership change is the giant here); <b>(b) formula changes</b> — how quotes are averaged (the 1995–96 formula-bias fixes, the 1999 geometric mean); <b>(c) quality/composition adjustments</b> — how a new or improved product is compared to the old one (hedonics, generic drugs); and <b>(d) plumbing</b> — samples, surveys, data sources, weight cadence, which change measurement error but rarely the trend. Popular "the CPI was rigged" narratives attribute enormous effects to (c) and (d); the measured record, laid out below, shows the action was almost entirely in (a) and (b), and it is an order of magnitude smaller than those narratives claim.</p>
+
+<h2>2 · The headline result</h2>
+<p class="h2sub">Official CPI vs. two counterfactuals — the BLS's own backcast, and this study's "no revisions" reconstruction.</p>
+
+<figure class="chart">
+  <figcaption>Inflation under three methodological regimes, 1970–2025</figcaption>
+  <div class="capsub">December-to-December % change in consumer prices</div>
+  <div class="legend" id="lg1"></div>
+  <div id="chart1"></div>
+  <div class="chartnote">Shaded band: sensitivity range on the frozen-methods series (housing damping 0.6–1.0, weight ratio 1.5–1.87, step wedges at documented low/high estimates). Before 1983 the frozen series <i>is</i> the official series; before 1978 the research series is too. Sources: BLS via FRED; Stewart &amp; Reed (1999); this study's reconstruction.</div>
+</figure>
+
+<figure class="chart">
+  <figcaption>The cumulative price level, 1979–2025 (Dec 1977 = 100, log scale)</figcaption>
+  <div class="capsub">What compounding does to small annual wedges</div>
+  <div class="legend" id="lg2"></div>
+  <div id="chart2"></div>
+  <div class="chartnote">All three series indexed to December 1977 = 100 — the base of the Stewart &amp; Reed research-series comparison — and plotted from 1979. By Dec 2025 the frozen-methods level sits ≈32% above official; the R-CPI-U-RS backcast ≈9% below it. Log scale; one axis. Hover for values.</div>
+</figure>
+
+<p>Three things to take from the pair of charts before the detail. First, the official index and the BLS's current-methods backcast (R-CPI-U-RS) differ materially only between 1978 and 1998 — the gap is 22.7 points of cumulative growth, about 0.45 pp/yr, and essentially all of it accrued before 1999. Second, this study's frozen-1982-methods series is <i>not</i> a mirror image of the research series: because the pre-1983 housing method priced house purchases and mortgage interest, it swings with the housing cycle — reading <i>below</i> official CPI in 1986, the mid-1990s, 2008–12 and 2020, and far above it in 1999–2006 and 2021–22, where it would have printed roughly 16–23% at the peak. An "unrevised CPI" is not a uniformly-higher CPI; it is a much more volatile one. Third, the compounded gap between frozen and official methods after 43 years is about 32% in the price level — real, economically significant, and roughly one-twentieth of what ShadowStats-style arithmetic implies.</p>
+
+<h2>3 · The chronicle: every major change, 1970–2026</h2>
+<p class="h2sub">Year by year, with the best available estimate of each change's effect on measured annual CPI inflation. Negative = the change lowered measured inflation relative to the old method.</p>
+
+<p>Impact estimates below are drawn from the BLS's own retroactive research (Stewart &amp; Reed 1999; Greenlees &amp; McClelland 2008), the GAO's 2000 review of post-Boskin changes, Moulton (1996), the Boskin Commission report (1996), and BLS methodology notices. "≈0" means the change affected measurement error, coverage or precision but has no measurable direction on headline 12-month inflation. Where an estimate applies to a component index rather than all-items, the all-items effect (component effect × weight) is given.</p>
+
+<table>
+  <thead><tr><th style="width:86px">Effective</th><th>Change &amp; technical detail</th><th style="width:170px">Est. effect on measured CPI inflation</th></tr></thead>
+  <tbody>
+    <tr class="era"><td colspan="3">The inherited index · 1970–1977</td></tr>
+    <tr><td class="num">1970–77</td><td>Status quo ante: the 1964-revision CPI, weights from the 1960–61 expenditure survey, urban wage-earner population only, homeownership priced as an <i>asset</i> — house purchase prices (FHA data), contracted mortgage interest, property taxes, insurance, maintenance. Judgment sampling of outlets and items.</td><td><span class="imp-zero">baseline</span></td></tr>
+    <tr class="era"><td colspan="3">The 1978 comprehensive revision</td></tr>
+    <tr><td class="num">Jan 1978</td><td><b>Fourth comprehensive revision.</b> New index CPI-U covers all urban consumers (~80% of population) alongside the renamed CPI-W; weights re-based to the 1972–73 Consumer Expenditure Survey and 1970 Census; sample expanded to 85 PSUs; <b>probability sampling introduced at every stage</b>; pricing goes monthly in the 5 largest areas, bimonthly elsewhere. Side effect: the new item-rotation and seasoning procedures inadvertently created <b>"formula bias"</b> at the lower level — newly rotated-in items entered with base prices that made the index ratchet upward, worth ≈ +0.2 pp/yr (Boskin) until fixed in 1995–96.</td><td><span class="imp-up">≈ +0.2 pp/yr</span> (unintended formula bias, per Boskin); scope/weight changes themselves ≈0 on trend</td></tr>
+    <tr class="era"><td colspan="3">The housing revolution · 1981–1985</td></tr>
+    <tr><td class="num">Oct 1981</td><td>Commissioner Janet Norwood announces (Oct 27, 1981) that homeownership will be converted to <b>rental equivalence</b>. Motivations: variable-rate and creative financing made FHA fixed-rate data unrepresentative; the Economic Recovery Tax Act of 1981 tied income-tax brackets to CPI-U, raising the stakes; and the asset-based method conflated <i>investment</i> in a house with <i>consumption</i> of shelter. The experimental CPI-U-X1 (published from 1980) had already shown what rental equivalence would do: at Dec 1980 it cut the homeownership weight from 25.8% to 13.8% of the index.</td><td><span class="imp-zero">announcement</span></td></tr>
+    <tr><td class="num">Jan 1983</td><td><b>Rental equivalence (owners' equivalent rent, OER) replaces the five-component asset measure in CPI-U.</b> First published Feb 1983; old-method overlap series published through Jul 1983. OER initially computed by reweighting renter price change with owner-derived weights. This is the single largest methodology change in CPI history. Applied retroactively (CPI-U-RS), rental equivalence would have lowered measured CPI inflation 1978–82 by <b>−0.86 pp/yr</b>; the CPI-U-RS housing index sits 5.7 pp below official housing inflation in 1979 alone. The wedge is signed, not constant: in 1982, as mortgage rates fell, the old method read 3.1 pp <i>below</i> rental equivalence (housing component). Boskin: the pre-1983 method's excess, transmitted through CPI-W indexing, added $271bn to federal debt by 1996.</td><td><span class="imp-down">≈ −0.5 to −1.0 pp/yr in a high-rate era; sign flips when rates fall</span></td></tr>
+    <tr><td class="num">Jan 1985</td><td>CPI-W converted to rental equivalence (announced 1981; two-year lag). Overlap through Jul 1985. By the Boskin Commission's count, the CPI-W price <i>level</i> stood 4.7% above CPI-U-X1 — the cumulative 1978–84 cost of having kept the old housing method those extra years.</td><td><span class="imp-down">as above, for CPI-W</span></td></tr>
+    <tr class="era"><td colspan="3">The 1987 comprehensive revision</td></tr>
+    <tr><td class="num">Jan 1987</td><td><b>Fifth comprehensive revision.</b> Weights re-based to 1982–84 CEX and 1980 Census; redesigned housing survey with a dedicated owner sample reporting implicit rents (owners matched to comparable renter units); improved sample rotation and outlet sampling; quality-adjustment procedures extended. OER estimation improved but the aging-bias problem remained: rent samples age, and un-adjusted depreciation biased rent/OER <i>down</i> ≈0.3 pp/yr (a rare downward bias, corrected retroactively in the research series by raising rent/OER 1978–87).</td><td><span class="imp-zero">≈0 on trend</span>; OER machinery changes</td></tr>
+    <tr class="era"><td colspan="3">Quality adjustment era I · 1988–1994</td></tr>
+    <tr><td class="num">1991</td><td><b>Apparel hedonics.</b> Regression-based quality adjustment for clothing, attacking a known <i>upward</i> bias: apparel items rotated in at "sale" prices then reverted. Retroactive research-series correction runs the other way — RS <i>raised</i> apparel inflation by ≈0.4 pp/yr (1978–90), i.e., the old apparel procedures had been <i>understating</i> apparel inflation. A caution against assuming every fix cuts measured inflation.</td><td><span class="imp-up">component-level ±; all-items ≈ ±0.02</span></td></tr>
+    <tr><td class="num">1992–94</td><td>Quality-adjustment expansion: new-vehicle quality valuation refined (1992); BLS economists (Moulton 1996) document lower-level "functional-form" bias of <b>≈0.24 pp/yr in 1993–94</b> — the formula-bias problem quantified, setting up the 1995–96 fixes. Reinsdorf's outlet-substitution work (new discount outlets enter samples at lower prices that never register as price declines) estimates outlet bias ≈0.1 pp/yr (Boskin's figure).</td><td><span class="imp-zero">diagnosis phase</span></td></tr>
+    <tr class="era"><td colspan="3">The formula-bias fixes · 1995–1996</td></tr>
+    <tr><td class="num">Jan 1995</td><td><b>"Seasoning" fix.</b> Food-at-home and other affected basic indexes: newly initiated items are now seasoned before entering index calculation, eliminating the ratchet from sale-price initiation. BLS estimate: <b>−0.14 pp/yr</b> on measured CPI.</td><td><span class="imp-down">−0.14 pp/yr</span></td></tr>
+    <tr><td class="num">1996</td><td><b>Sample-rotation and remaining formula-bias fixes</b> (phased through mid-1996): rotation done by category rather than whole-outlet, further seasoning extensions. BLS estimate: <b>−0.10 pp/yr</b>. Combined 1995–96 effect ≈ −0.24 pp/yr — matching Moulton's measured bias, and Boskin's "extra 0.2 pp before 1996."</td><td><span class="imp-down">−0.10 pp/yr</span></td></tr>
+    <tr><td class="num">Dec 1996</td><td><b>Boskin Commission reports.</b> Not a methods change but the pivot point: total CPI bias vs a true cost-of-living index estimated at <b>+1.1 pp/yr</b> (range 0.8–1.6), decomposed: upper-level substitution +0.15, lower-level substitution +0.25, quality/new products +0.60, new outlets +0.10; bias before the 1996 fixes ≈ +1.3 pp/yr. BLS response over 1997–2002 implements the substitution-related recommendations (geometric mean, C-CPI-U, faster weights) but never adopts the Commission's aggressive quality/new-goods imputations — the 0.6 pp component remains contested (Moulton: "pretty much guesswork"; Gordon 2006 retrospective: true 1995–96 bias was 1.2–1.3, remaining bias ≈0.8 after reforms).</td><td><span class="imp-zero">report</span></td></tr>
+    <tr class="era"><td colspan="3">Boskin response &amp; the 1998 revision · 1997–2002</td></tr>
+    <tr><td class="num">Jan 1997</td><td><b>Hospital services re-priced</b>: from charge-list ("chargemaster") items to actual reimbursed treatment episodes. Direction down on the hospital component; all-items effect small (≈−0.01); one of about a dozen changes BLS could not retrofit into the research series.</td><td><span class="imp-down">≈ −0.01 pp/yr</span></td></tr>
+    <tr><td class="num">Jan 1998</td><td><b>Sixth comprehensive revision.</b> Weights re-based to 1993–95 CEX; item classification system rebuilt (adds "education &amp; communication"); new geographic sample from 1990 Census; telephone point-of-purchase survey; new housing sample design covering owners and renters. Also Jan 1998: <b>hedonic pricing of personal computers</b> — quality adjustment lowers the PC index ≈6.5%/yr, but at a ~0.2–0.3% weight the all-items effect is ≈−0.02 pp/yr.</td><td><span class="imp-down">≈ −0.02 pp/yr</span> (PC hedonics); revision itself ≈0</td></tr>
+    <tr><td class="num">Jan 1999</td><td><b>Geometric mean formula for ~61% of the basket</b> (by expenditure) at the lower level — the single largest <i>formula</i> change. Assumes consumers substitute within categories (elasticity ≈1). BLS ex-ante estimate: −0.2 pp/yr; measured effect Dec 1999–Dec 2004: <b>−0.28 pp/yr</b> (Greenlees &amp; McClelland 2008). Shelter, utilities, medical services kept Laspeyres. Also Jan 1999: OER estimated directly from rent data (new housing survey); TV hedonics (≈−0.1%/yr on the TV component since 1993 had it applied).</td><td><span class="imp-down">−0.28 pp/yr</span></td></tr>
+    <tr><td class="num">1999–2001</td><td><b>Hedonic expansion</b>: TVs (1999), audio equipment, refrigerators, microwaves, washers/dryers, DVD players (2000), college textbooks. Contrary to the popular story, the <i>net</i> measured effect of the post-1998 hedonic models on all-items CPI is <b>+0.005 pp/yr — slightly upward</b>, and near zero (G&amp;M 2008): hedonic adjustments raise measured inflation about as often as they lower it (e.g., apparel, rent aging).</td><td><span class="imp-zero">≈ +0.005 pp/yr (net)</span></td></tr>
+    <tr><td class="num">Jan/Aug 2002</td><td><b>Biennial weight updates</b> begin (Jan 2002, using 1999–2000 CEX), replacing the decennial cadence. <b>C-CPI-U introduced</b> (Aug 2002, back to Dec 1999): a Törnqvist superlative index capturing upper-level substitution — published <i>alongside</i>, never replacing, CPI-U. The C-CPI-U has since run ≈0.25–0.3 pp/yr below CPI-U, empirically bounding upper-level substitution bias (and exceeding Boskin's 0.15 estimate, per Gordon). Faster weights: BLS research finds no significant trend effect.</td><td><span class="imp-zero">CPI-U trend ≈0 to −0.1</span></td></tr>
+    <tr class="era"><td colspan="3">Maintenance era · 2003–2017</td></tr>
+    <tr><td class="num">2005–07</td><td>OER weighting/aggregation refinements; expansion of C-CPI-U publication detail. ≈0 on headline trend.</td><td><span class="imp-zero">≈0</span></td></tr>
+    <tr><td class="num">Jan 2016</td><td><b>Prescription drugs reverts from geometric mean to Laspeyres</b> — evidence consumers cannot substitute within drug categories. A documented <i>upward</i> formula change (retrofitted into R-CPI-U-RS for 2010–15). A reminder the ratchet is not one-directional.</td><td><span class="imp-up">component-level +; all-items ≈ +0.01</span></td></tr>
+    <tr class="era"><td colspan="3">Modernization era · 2018–2026</td></tr>
+    <tr><td class="num">Jan 2018</td><td><b>Geographic sample redesign</b>: PSUs cut 87→75 (self-representing 31→23); area structure rebuilt on the 9 Census divisions (32 index areas × 211 item strata); sample selected from 2010 Census + ACS. Motivated partly by measured <b>finite-sample bias of 0.2–0.3 pp/yr</b> in small cells, addressed by more quotes per cell; estimated cost: 6-month standard error up 2–5%.</td><td><span class="imp-zero">≈0 on trend; variance ↑</span></td></tr>
+    <tr><td class="num">Jan 2023</td><td><b>Annual weight updates</b> (single-year 2021 CEX data; previously biennial). Cuts average weight lag from ~3 to ~2 years. BLS research: no significant long-term bias either way.</td><td><span class="imp-zero">≈0</span></td></tr>
+    <tr><td class="num">Oct 2023</td><td><b>Health-insurance index overhaul</b>: retained-earnings data updated semiannually (was annually) and smoothed with a 2-year moving average, with a one-time transition correction. Follows the 2022–23 episode in which the unsmoothed method swung the component by tens of percent in both directions.</td><td><span class="imp-zero">≈0 trend; volatility ↓</span></td></tr>
+    <tr><td class="num">2024</td><td><b>Medical claims data</b> replace collected prices for the private-insurance share of physicians' and outpatient hospital services (Oct 2024). <b>Used-vehicle mileage adjustment</b> moves from per-model annual amounts to age-based monthly amounts (Jan 2024).</td><td><span class="imp-zero">≈0</span></td></tr>
+    <tr><td class="num">2025</td><td><b>Collection reductions</b> (April–June): full suspension in Lincoln NE, Provo UT, Buffalo NY; ~15% of the sample suspended in the other 72 areas — a resourcing decision, not a methods choice. BLS's retroactive simulation (2019–2025): headline 12-month CPI-U changed by <b>&lt;0.01 pp on average</b> (matched published values at one decimal in 52 of 77 months); sub-national and item detail noisier. Also 2025: leased-vehicle prices from vendor transaction data (May); wireless services from secondary-source data (Aug); long-term-care insurance removed from scope (Nov). <b>October 2025 CPI was never published</b> (federal shutdown) — visible as a gap in the underlying monthly data used here.</td><td><span class="imp-zero">≈0 headline; precision ↓</span></td></tr>
+    <tr><td class="num">2026</td><td>R-CPI-U-RS annual update published with incorrect values (Mar 31), pulled and corrected days later — a data-handling incident, not a methods change, but notable for users of the research series.</td><td><span class="imp-zero">—</span></td></tr>
+  </tbody>
+</table>
+
+<div class="note"><b>Reading the table honestly.</b> Sum the measurable, signed, permanent changes and you get roughly: formula-bias fixes −0.24, geometric mean −0.28, small 1997–98 items ≈−0.03 — about <b>−0.55 pp/yr of "procedural" wedge fully in place by 1999</b>, plus the housing concept change, whose sign depends on the mortgage-rate cycle, plus ≈0 net from hedonics (the most-blamed and least-guilty item on the list). That is the entire arsenal. Nothing in the primary record supports per-year effects an order of magnitude larger.</div>
+
+<h2>4 · The BLS's own answer: the research series</h2>
+<p class="h2sub">R-CPI-U-RS — "what would inflation have measured since 1978 under today's methods?"</p>
+<p>The cleanest quantitative anchor in this entire literature is that the BLS answered the counterfactual question itself, in the opposite direction from ours. The CPI-U-RS (Stewart &amp; Reed, <i>Monthly Labor Review</i>, June 1999; renamed R-CPI-U-RS in 2019, updated each March) applies 1999-era methods retroactively to 1978. Over December 1977–December 1998 the official CPI-U rose <b>163.9%</b> against <b>141.2%</b> for the research series — 4.73% vs 4.28% per year, an average wedge of <b>0.45 pp/yr</b> and a cumulative growth gap of <b>22.7 percentage points</b>. The divergence is concentrated exactly where theory says it should be: the widest gaps come before 1983 (the asset-based housing years — the RS housing index runs 5.7 pp below official housing inflation in 1979, and 3.1 pp <i>above</i> it in 1982 when rates fell), and after 2001 the research series is essentially identical to the published CPI-U.</p>
+<p>Three caveats travel with the 0.45 number, all flagged by BLS itself. The component adjustments are extrapolated from short study windows and assumed constant, so the wedge carries "considerable uncertainty." About a dozen improvements (hospital repricing among them) could not be retrofitted at all, which makes 0.45 something of a lower bound on the full methods effect. And the series answers a backward question — it does not tell you what frozen old methods would have measured going <i>forward</i>, because the dominant housing term is cyclical, not constant. That asymmetry is why §5 builds the forward counterfactual from raw data rather than by mirroring the RS.</p>
+
+<h2>5 · Building "CPI with no revisions" from the ground up</h2>
+<p class="h2sub">Methods frozen as of 1982: pre-rental-equivalence housing, pre-fix formulas, arithmetic averaging — applied forward to 2025.</p>
+<p>The construction, in full (every number is reproducible from the accompanying workbook): the frozen series equals official CPI through December 1982, and thereafter adds a wedge with two parts. The <b>housing part</b> rebuilds the old five-component homeownership measure each year: house-purchase inflation from the FHFA all-transactions index (Q4/Q4), a mortgage-interest-cost term equal to the change in (house price × 30-year rate) — the contracted-interest concept the pre-1983 CPI used — and taxes/insurance/maintenance proxied by overall CPI, combined with the Dec-1980 internal shares (40/38/22). That old owner component, at an expenditure weight of 1.7× the official OER weight (the Dec-1980 ratio was 25.8/13.8 = 1.87; the ratio itself shrinks when rates are low), replaces OER's contribution in each year's official inflation. The <b>procedural part</b> is a step function taken straight from the record in §3: +0.14 from 1995, +0.10 more from 1996, +0.03 from 1997–98, +0.28 from 1999, +0.05 from 2002 — reaching <b>+0.60 pp/yr</b> and staying there. Hedonics get no wedge, because the measured net effect is zero. The band around the central line spans damped housing pass-through (0.6–1.0 — the old index's FHA data and lags smoothed rate spikes), the weight-ratio range, and low/high step estimates (+0.45 to +0.85).</p>
+
+<figure class="chart">
+  <figcaption>Where the wedge comes from, year by year</figcaption>
+  <div class="capsub">Contribution to (frozen − official) Dec/Dec inflation, pp — central estimate</div>
+  <div class="legend" id="lg3"></div>
+  <div id="chart3"></div>
+  <div class="chartnote">Housing term = restored asset-based homeownership minus OER contribution; it is the volatile, sign-flipping component. Procedural steps = formula-bias fixes + geometric mean + minor items + weight cadence; constant +0.60 pp from 2002. Bars separated by 2px; hover any bar for values.</div>
+</figure>
+
+<figure class="chart">
+  <figcaption>Everything except housing: the cumulative procedural wedge since 1982</figcaption>
+  <div class="capsub">Price level, Dec 1981 = 100, log scale — official CPI vs. official with every non-housing methodology change reversed</div>
+  <div class="legend" id="lg4"></div>
+  <div id="chart4"></div>
+  <div class="chartnote">The ex-housing counterfactual adds back only the procedural wedges — nothing before 1995, then the seasoning fix (+0.14), 1996 rotation fixes (+0.10), 1997–98 minor items (+0.03), the 1999 geometric mean (+0.28), and weight cadence from 2002 (+0.05). Cumulative gap by Dec 2025: <b>+17.9%</b>, decomposing to +7.6% from the 1995–96 formula-bias fixes, +7.8% from the geometric mean, +0.9% minor items, +1.2% weight cadence. Note the flat segment 1982–94: excluding housing, <i>nothing BLS did in those thirteen years moved the headline index</i>.</div>
+</figure>
+
+<p>The result inverts several pieces of conventional wisdom. Cumulatively the frozen index does run hotter — a price level about <b>32% higher by December 2025</b>, an average wedge of 0.67 pp/yr since 1983, sitting plausibly between the RS-implied 0.45 and Boskin's 1.1 (which was measured against a true cost-of-living standard, a different and stricter benchmark). But the path is nothing like "official plus a constant." Under frozen methods, measured inflation would have been <i>negative</i> in 2008 (−3.0%) and 2020 (−0.5%), materially lower through 1985–86, 1991–95 and 2010–12 — and would have hit <b>≈13% in 2021 and ≈23% (band 16.5–23.2) in 2022</b>, when mortgage rates doubled off a record-low base while house prices were still surging. The pre-1983 CPI would have told the 2021–22 inflation story as a full rerun of 1979–80 — which is precisely the finding of Bolhuis, Cramer &amp; Summers (NBER 30116) using a related reconstruction, and precisely why the 1983 change, whatever its indexing consequences, was conceptually right: an index that doubles when the financing cost of an asset doubles is measuring investment conditions, not consumption prices.</p>
+
+<table>
+  <thead><tr><th>Era</th><th>Frozen − official, avg pp/yr</th><th>What drives it</th></tr></thead>
+  <tbody>
+    <tr><td class="num">1983–1989</td><td class="num">−0.23</td><td>Falling mortgage rates offset house-price gains; no procedural wedge yet</td></tr>
+    <tr><td class="num">1990–1998</td><td class="num">−0.36</td><td>Rate disinflation + flat house prices (housing −0.47); formula fixes add +0.24 only from 1995</td></tr>
+    <tr><td class="num">1999–2006</td><td class="num">+1.58</td><td>Housing boom (housing +1.00) plus the full procedural wedge (+0.58)</td></tr>
+    <tr><td class="num">2007–2012</td><td class="num">−1.68</td><td>House-price crash and rate cuts (housing −2.28) — frozen CPI prints deflation official never showed</td></tr>
+    <tr><td class="num">2013–2020</td><td class="num">+1.08</td><td>Housing recovery (+0.48) plus the +0.60 procedural wedge</td></tr>
+    <tr><td class="num">2021–2022</td><td class="num">+11.4</td><td>Rates 3.1%→6.6% on surging prices: the mortgage-interest term alone adds ≈16 pp in 2022</td></tr>
+    <tr><td class="num">2023–2025</td><td class="num">+0.76</td><td>Rates plateau; house prices ≈+5%/yr vs OER ≈+5%/yr; wedge is mostly procedural (+0.60)</td></tr>
+  </tbody>
+</table>
+
+<h2>6 · How the changes flow into PCE</h2>
+<p class="h2sub">The Fed's preferred index inherits CPI inputs but is built by the BEA on different principles — so BLS revisions transmit, partially.</p>
+<p>The PCE price index is not a BLS product: the Bureau of Economic Analysis builds it, but roughly three-quarters of its detailed price relatives <i>are</i> CPI component indexes. Every lower-level CPI change in §3 — geometric means, hedonics, OER, the 2024–25 data-source swaps — therefore flows straight into PCE through the shared components. What PCE does <i>not</i> inherit is the CPI's upper layer, and that is where the two indexes part ways, for three quantified reasons. The <b>formula effect</b>: PCE aggregates with a chained Fisher-ideal formula, capturing the upper-level substitution the Laspeyres CPI-U misses — worth roughly +0.1 to +0.2 pp/yr to CPI relative to PCE (nearly half the 0.4 pp/yr average gap over 2002–07, per the joint BEA/BLS reconciliation). The <b>weight effect</b>: PCE weights come from business-side NIPA data rather than the household survey, and shelter's weight is far smaller — this was the largest single contributor in the reconciliations (+0.66 pp in 2002–07, +0.61 pp in a Q4-2010 decomposition). The <b>scope effect</b>: PCE prices everything purchased <i>on behalf of</i> households — employer-paid health insurance, Medicare, Medicaid (only ~12% of health spending is out-of-pocket) — and covers rural consumers; this ran <i>against</i> the other effects at −0.53 pp in 2002–07.</p>
+<p>Net, CPI inflation has exceeded PCE inflation by ≈0.3–0.4 pp/yr on average since 1970 — over 100 cumulative percentage points by 2017. The practical implication for this study: a "frozen methods" PCE does not exist as a separate question. The pre-1983 housing concept never applied to PCE (BEA has always used a rental-equivalence concept for owner-occupied housing in the national accounts), so the giant housing term in §5 is CPI-specific; only the procedural wedge (formula fixes, geometric means in source components) would translate, attenuated by PCE's smaller shelter weight and different aggregation. A frozen-methods PCE would differ from official PCE by well under half the CPI wedge.</p>
+
+<h2>7 · The heterodox reconstructions, weighed and found wanting</h2>
+<p class="h2sub">ShadowStats' SGS Alternate CPI is the most-cited "unrevised" series. It fails arithmetic, not ideology.</p>
+<p>John Williams's ShadowStats alternate series claims official CPI now understates inflation by ≈7 pp/yr against 1980 methods (≈4 pp against 1990 methods). Three independent lines of evidence dispose of this. First, <b>construction</b>: the series does not recompute anything — it adds a roughly constant offset to official CPI (Williams has acknowledged the adjustment is judgmental, not a reconstruction; the discontinuity is visible in his own charts). The entire documented arsenal of §3 sums to ~0.5–1 pp/yr, and the biggest single item ever measured (rental equivalence in the worst year, 1979) moved the index 0.86 pp/yr on average over five years. Second, <b>internal arithmetic</b>: Hamilton (Econbrowser, 2008) showed that Williams's claimed 2.7 pp/yr effect from geometric averaging is an order of magnitude above the measured 0.28, and that even absurd within-category price divergences cannot generate a persistent ~3 pp formula gap — a falsifiability challenge no defender has met. Third, <b>external reality checks</b>: compounding the SGS rates gives a price level ×12.35 from 1980–2014 vs ×2.87 official (Dolan) — by December 2025, ×20 relative to official, against the ×1.3 that the fully-documented frozen-methods reconstruction of §5 supports. At 7 pp/yr extra, milk should have cost $6.81/gal by 2008 (actual: ~$3.80); Dolan's 1982-vs-2015 supermarket comparison found official CPI slightly <i>under</i>-predicting observed grocery inflation (−9%) while ShadowStats overpredicted by +292%; and deflating GDP with SGS rates implies real output shrank nearly every year since 2000 while car sales, freight tonnage and electricity use all grew. A 4–7 pp/yr hidden wedge does not survive contact with any observable price.</p>
+<p>The deeper irony: the serious measurement literature runs the <i>other</i> way. The Boskin Commission, the GAO's follow-up survey of its members (remaining bias ≈0.7–0.9 pp/yr in 1999), and Gordon's 2006 retrospective (≈0.8–1.0 pp/yr) all conclude the official CPI most likely <i>overstates</i> true cost-of-living inflation even after the reforms — because quality change and new goods remain undervalued. One can argue the CPI measures inflation imperfectly; the direction of the error, per every quantified study, is the opposite of the one the heterodox series assume.</p>
+
+<h2>8 · What this study is not, and where it can be wrong</h2>
+<p>The frozen-methods series is a disciplined estimate, not a discovered dataset — no agency computed the old index after each change was retired (BLS published overlap series only briefly). Its honest error bars: the housing term uses FHFA prices and Freddie Mac rates where the old CPI used FHA data with idiosyncratic smoothing and lags, so the frozen series' spikes (1999–2006, 2021–22) are sharper than the real old index would have printed — the damped band edge is the better guide there; the old-method expenditure weight is approximated as 1.7× OER's (the observable 1980 ratio was 1.87); OER relative-importance weights are interpolated between published benchmarks; the procedural wedge extrapolates the 0.28 geometric-mean estimate beyond its measured 1999–2004 window; and Dec/Dec arithmetic with a missing October 2025 (shutdown) means 2025 values lean on an 11-month year. Directionally, none of these caveats rescue a large-constant-wedge story: they mostly argue the central line overstates the divergence. Note also this study freezes methods <i>at 1982</i> — freezing at 1970 would additionally unwind the 1978 revision, whose measured trend effect (net of the formula bias it accidentally introduced, which our wedge does count from 1995) was approximately zero.</p>
+
+<h2>9 · Sources</h2>
+<ul class="src">
+  <li>BLS, <a href="https://www.bls.gov/cpi/additional-resources/historical-changes.htm">Chronology of Changes in the CPI</a>; <a href="https://www.bls.gov/opub/hom/cpi/history.htm">Handbook of Methods, CPI History</a>; <a href="https://www.bls.gov/opub/hom/pdf/cpi-20180214.pdf">Handbook of Methods, CPI chapter (2018)</a></li>
+  <li>Stewart &amp; Reed, <a href="https://www.bls.gov/opub/mlr/1999/06/art4full.pdf">"CPI research series using current methods, 1978–98,"</a> <i>Monthly Labor Review</i>, June 1999; BLS, <a href="https://www.bls.gov/cpi/research-series/r-cpi-u-rs-home.htm">R-CPI-U-RS homepage</a> and <a href="https://www.bls.gov/cpi/research-series/cpi-u-rs-questions-and-answers.pdf">Q&amp;A</a></li>
+  <li>Greenlees &amp; McClelland, <a href="https://www.bls.gov/opub/mlr/2008/08/art1full.pdf">"Addressing misconceptions about the CPI,"</a> <i>MLR</i>, August 2008</li>
+  <li>Boskin Commission, <a href="https://www.ssa.gov/history/reports/boskinrpt.html">Toward a More Accurate Measure of the Cost of Living</a> (Senate Finance Committee, Dec 1996); GAO, <a href="https://www.gao.gov/assets/ggd-00-50.pdf">GGD-00-50</a> (2000); Gordon, <a href="https://www.nber.org/papers/w12311">NBER WP 12311</a> (2006); Moulton, "Bias in the CPI" via <a href="https://www.stlouisfed.org/publications/regional-economist/july-1997/critiquing-the-consumer-price-index">St. Louis Fed</a></li>
+  <li>Gillingham &amp; Lane, <a href="https://www.bls.gov/opub/mlr/1982/06/art2full.pdf">"Changing the treatment of shelter costs for homeowners in the CPI,"</a> <i>MLR</i>, June 1982; BLS, <a href="https://www.bls.gov/opub/btn/volume-2/owners-equivalent-rent-and-the-consumer-price-index-30-years-and-counting.htm">"OER: 30 years and counting"</a></li>
+  <li>McCully, Moyer &amp; Stewart (BEA/BLS), <a href="https://apps.bea.gov/papers/pdf/cpi_pce.pdf">CPI–PCE reconciliation</a>; BLS, <a href="https://www.bls.gov/opub/btn/archive/differences-between-the-consumer-price-index-and-the-personal-consumption-expenditures-price-index.pdf">CPI vs PCE differences</a>; BLS working paper <a href="https://www.bls.gov/osmr/research-papers/2017/pdf/st170010.pdf">ST-2017-010</a></li>
+  <li>Recent changes: BLS notices for <a href="https://www.bls.gov/cpi/notices/2024/methodology-changes-2024.htm">2024</a> and <a href="https://www.bls.gov/cpi/notices/2025/methodology-changes-2025.htm">2025</a>; <a href="https://www.bls.gov/cpi/notices/2025/more-information-collection-reduction.htm">collection-reduction impact analysis</a>; <a href="https://www.bls.gov/cpi/additional-resources/improvements-cpi-health-insurance-index.htm">health-insurance index improvements</a>; <a href="https://www.bls.gov/blog/2023/weight-wait-up-increasing-the-relevance-of-consumer-price-index-weights.htm">annual weights (2023)</a>; <a href="https://www.bls.gov/opub/mlr/2016/article/the-2018-revision-of-the-cpi-geographic-sample.htm">2018 geographic revision</a></li>
+  <li>Critiques of heterodox series: Hamilton, <a href="https://econbrowser.com/archives/2008/09/shadowstats_deb">Econbrowser (2008)</a>; Dolan, <a href="http://dolanecon.blogspot.com/2015/04/what-shadowstats-gets-right-and-what-it.html">"What ShadowStats gets right and wrong" (2015)</a></li>
+  <li>Related reconstruction: Bolhuis, Cramer &amp; Summers, <a href="https://www.nber.org/papers/w30116">NBER WP 30116</a> (2022)</li>
+  <li>Data: CPI-U (CPIAUCNS), PCE price index, FHFA all-transactions HPI (USSTHPI), 30-yr mortgage rates (MORTG / MORTGAGE30US), OER (CUUR0000SEHC) — all via FRED, retrieved July 19, 2026</li>
+</ul>
+
+<details class="tablefold"><summary>Data table — all series, 1970–2025 (Dec/Dec % and index levels)</summary>
+  <div id="datatable"></div>
+</details>
+
+<div class="footnote">Built July 2026 from primary sources. Counterfactual series are this study's estimates; see §8 for limitations. The accompanying workbook (cpi_counterfactual_workbook.xlsx) contains every input series, parameter, and formula needed to reproduce or modify the reconstruction.</div>
+
+<!-- __SECTIONS__ -->
+
+</div>
+<div class="tt" id="tt"></div>
+<script>
+const DATA = [{"year": 1970, "official_pi": 5.57, "frozen_pi": 5.57, "frozen_lo_pi": 5.57, "frozen_hi_pi": 5.57, "rs_pi": 5.57, "wh": 0.0, "ws": 0.0, "idx_official": 105.6, "idx_frozen": 105.6, "idx_rs": 105.6, "idx_sgs": 105.6}, {"year": 1971, "official_pi": 3.27, "frozen_pi": 3.27, "frozen_lo_pi": 3.27, "frozen_hi_pi": 3.27, "rs_pi": 3.27, "wh": 0.0, "ws": 0.0, "idx_official": 109.0, "idx_frozen": 109.0, "idx_rs": 109.0, "idx_sgs": 109.0}, {"year": 1972, "official_pi": 3.41, "frozen_pi": 3.41, "frozen_lo_pi": 3.41, "frozen_hi_pi": 3.41, "rs_pi": 3.41, "wh": 0.0, "ws": 0.0, "idx_official": 112.7, "idx_frozen": 112.7, "idx_rs": 112.7, "idx_sgs": 112.7}, {"year": 1973, "official_pi": 8.71, "frozen_pi": 8.71, "frozen_lo_pi": 8.71, "frozen_hi_pi": 8.71, "rs_pi": 8.71, "wh": 0.0, "ws": 0.0, "idx_official": 122.5, "idx_frozen": 122.5, "idx_rs": 122.5, "idx_sgs": 122.5}, {"year": 1974, "official_pi": 12.34, "frozen_pi": 12.34, "frozen_lo_pi": 12.34, "frozen_hi_pi": 12.34, "rs_pi": 12.34, "wh": 0.0, "ws": 0.0, "idx_official": 137.7, "idx_frozen": 137.7, "idx_rs": 137.7, "idx_sgs": 137.7}, {"year": 1975, "official_pi": 6.94, "frozen_pi": 6.94, "frozen_lo_pi": 6.94, "frozen_hi_pi": 6.94, "rs_pi": 6.94, "wh": 0.0, "ws": 0.0, "idx_official": 147.2, "idx_frozen": 147.2, "idx_rs": 147.2, "idx_sgs": 147.2}, {"year": 1976, "official_pi": 4.86, "frozen_pi": 4.86, "frozen_lo_pi": 4.86, "frozen_hi_pi": 4.86, "rs_pi": 4.86, "wh": 0.0, "ws": 0.0, "idx_official": 154.4, "idx_frozen": 154.4, "idx_rs": 154.4, "idx_sgs": 154.4}, {"year": 1977, "official_pi": 6.7, "frozen_pi": 6.7, "frozen_lo_pi": 6.7, "frozen_hi_pi": 6.7, "rs_pi": 6.7, "wh": 0.0, "ws": 0.0, "idx_official": 164.7, "idx_frozen": 164.7, "idx_rs": 164.7, "idx_sgs": 164.7}, {"year": 1978, "official_pi": 9.02, "frozen_pi": 9.02, "frozen_lo_pi": 9.02, "frozen_hi_pi": 9.02, "rs_pi": 7.8, "wh": 0.0, "ws": 0.0, "idx_official": 179.6, "idx_frozen": 179.6, "idx_rs": 177.6, "idx_sgs": 179.6}, {"year": 1979, "official_pi": 13.29, "frozen_pi": 13.29, "frozen_lo_pi": 13.29, "frozen_hi_pi": 13.29, "rs_pi": 10.7, "wh": 0.0, "ws": 0.0, "idx_official": 203.4, "idx_frozen": 203.4, "idx_rs": 196.6, "idx_sgs": 203.4}, {"year": 1980, "official_pi": 12.52, "frozen_pi": 12.52, "frozen_lo_pi": 12.52, "frozen_hi_pi": 12.52, "rs_pi": 10.7, "wh": 0.0, "ws": 0.0, "idx_official": 228.9, "idx_frozen": 228.9, "idx_rs": 217.6, "idx_sgs": 243.2}, {"year": 1981, "official_pi": 8.92, "frozen_pi": 8.92, "frozen_lo_pi": 8.92, "frozen_hi_pi": 8.92, "rs_pi": 8.3, "wh": 0.0, "ws": 0.0, "idx_official": 249.3, "idx_frozen": 249.3, "idx_rs": 235.7, "idx_sgs": 281.9}, {"year": 1982, "official_pi": 3.83, "frozen_pi": 3.83, "frozen_lo_pi": 3.83, "frozen_hi_pi": 3.83, "rs_pi": 5.0, "wh": 0.0, "ws": 0.0, "idx_official": 258.9, "idx_frozen": 258.9, "idx_rs": 247.4, "idx_sgs": 312.4}, {"year": 1983, "official_pi": 3.79, "frozen_pi": 3.86, "frozen_lo_pi": 3.82, "frozen_hi_pi": 3.88, "rs_pi": 3.7, "wh": 0.07, "ws": 0.0, "idx_official": 268.7, "idx_frozen": 268.9, "idx_rs": 256.6, "idx_sgs": 346.1}, {"year": 1984, "official_pi": 3.95, "frozen_pi": 3.76, "frozen_lo_pi": 3.76, "frozen_hi_pi": 3.84, "rs_pi": 3.7, "wh": -0.19, "ws": 0.0, "idx_official": 279.3, "idx_frozen": 279.0, "idx_rs": 266.1, "idx_sgs": 384.0}, {"year": 1985, "official_pi": 3.8, "frozen_pi": 2.27, "frozen_lo_pi": 2.16, "frozen_hi_pi": 2.96, "rs_pi": 3.7, "wh": -1.53, "ws": 0.0, "idx_official": 289.9, "idx_frozen": 285.3, "idx_rs": 275.9, "idx_sgs": 425.5}, {"year": 1986, "official_pi": 1.1, "frozen_pi": -0.1, "frozen_lo_pi": -0.13, "frozen_hi_pi": 0.41, "rs_pi": 1.0, "wh": -1.2, "ws": 0.0, "idx_official": 293.1, "idx_frozen": 285.0, "idx_rs": 278.7, "idx_sgs": 459.9}, {"year": 1987, "official_pi": 4.43, "frozen_pi": 6.4, "frozen_lo_pi": 5.48, "frozen_hi_pi": 6.4, "rs_pi": 4.0, "wh": 1.96, "ws": 0.0, "idx_official": 306.1, "idx_frozen": 303.3, "idx_rs": 289.8, "idx_sgs": 512.5}, {"year": 1988, "official_pi": 4.42, "frozen_pi": 4.62, "frozen_lo_pi": 4.52, "frozen_hi_pi": 4.62, "rs_pi": 3.9, "wh": 0.2, "ws": 0.0, "idx_official": 319.6, "idx_frozen": 317.3, "idx_rs": 301.2, "idx_sgs": 571.0}, {"year": 1989, "official_pi": 4.65, "frozen_pi": 3.75, "frozen_lo_pi": 3.75, "frozen_hi_pi": 4.15, "rs_pi": 4.2, "wh": -0.89, "ws": 0.0, "idx_official": 334.5, "idx_frozen": 329.2, "idx_rs": 313.8, "idx_sgs": 637.5}, {"year": 1990, "official_pi": 6.11, "frozen_pi": 5.02, "frozen_lo_pi": 5.02, "frozen_hi_pi": 5.53, "rs_pi": 5.8, "wh": -1.09, "ws": 0.0, "idx_official": 354.9, "idx_frozen": 345.7, "idx_rs": 332.0, "idx_sgs": 721.1}, {"year": 1991, "official_pi": 3.06, "frozen_pi": 1.45, "frozen_lo_pi": 1.45, "frozen_hi_pi": 2.17, "rs_pi": 2.5, "wh": -1.61, "ws": 0.0, "idx_official": 365.8, "idx_frozen": 350.7, "idx_rs": 340.3, "idx_sgs": 793.7}, {"year": 1992, "official_pi": 2.9, "frozen_pi": 2.35, "frozen_lo_pi": 2.35, "frozen_hi_pi": 2.6, "rs_pi": 2.6, "wh": -0.55, "ws": 0.0, "idx_official": 376.4, "idx_frozen": 359.0, "idx_rs": 349.2, "idx_sgs": 872.3}, {"year": 1993, "official_pi": 2.75, "frozen_pi": 1.06, "frozen_lo_pi": 1.06, "frozen_hi_pi": 1.8, "rs_pi": 2.3, "wh": -1.69, "ws": 0.0, "idx_official": 386.7, "idx_frozen": 362.8, "idx_rs": 357.2, "idx_sgs": 957.3}, {"year": 1994, "official_pi": 2.67, "frozen_pi": 5.79, "frozen_lo_pi": 4.41, "frozen_hi_pi": 5.79, "rs_pi": 2.4, "wh": 3.12, "ws": 0.0, "idx_official": 397.1, "idx_frozen": 383.8, "idx_rs": 365.8, "idx_sgs": 1049.9}, {"year": 1995, "official_pi": 2.54, "frozen_pi": 0.22, "frozen_lo_pi": 0.22, "frozen_hi_pi": 1.29, "rs_pi": 2.3, "wh": -2.46, "ws": 0.14, "idx_official": 407.2, "idx_frozen": 384.6, "idx_rs": 374.2, "idx_sgs": 1150.1}, {"year": 1996, "official_pi": 3.32, "frozen_pi": 4.15, "frozen_lo_pi": 3.9, "frozen_hi_pi": 4.15, "rs_pi": 3.1, "wh": 0.59, "ws": 0.24, "idx_official": 420.7, "idx_frozen": 400.6, "idx_rs": 385.8, "idx_sgs": 1268.8}, {"year": 1997, "official_pi": 1.7, "frozen_pi": 1.56, "frozen_lo_pi": 1.56, "frozen_hi_pi": 1.73, "rs_pi": 1.5, "wh": -0.41, "ws": 0.27, "idx_official": 427.9, "idx_frozen": 406.9, "idx_rs": 391.6, "idx_sgs": 1379.2}, {"year": 1998, "official_pi": 1.61, "frozen_pi": 1.78, "frozen_lo_pi": 1.76, "frozen_hi_pi": 1.82, "rs_pi": 1.4, "wh": -0.11, "ws": 0.27, "idx_official": 434.7, "idx_frozen": 414.1, "idx_rs": 397.0, "idx_sgs": 1497.9}, {"year": 1999, "official_pi": 2.68, "frozen_pi": 6.11, "frozen_lo_pi": 4.83, "frozen_hi_pi": 6.21, "rs_pi": 2.68, "wh": 2.87, "ws": 0.55, "idx_official": 446.4, "idx_frozen": 439.4, "idx_rs": 407.7, "idx_sgs": 1643.0}, {"year": 2000, "official_pi": 3.39, "frozen_pi": 3.99, "frozen_lo_pi": 3.89, "frozen_hi_pi": 4.09, "rs_pi": 3.39, "wh": 0.05, "ws": 0.55, "idx_official": 461.5, "idx_frozen": 456.9, "idx_rs": 421.5, "idx_sgs": 1813.7}, {"year": 2001, "official_pi": 1.55, "frozen_pi": 2.39, "frozen_lo_pi": 2.19, "frozen_hi_pi": 2.49, "rs_pi": 1.55, "wh": 0.29, "ws": 0.55, "idx_official": 468.7, "idx_frozen": 467.8, "idx_rs": 428.0, "idx_sgs": 1968.8}, {"year": 2002, "official_pi": 2.38, "frozen_pi": 2.0, "frozen_lo_pi": 1.87, "frozen_hi_pi": 2.59, "rs_pi": 2.38, "wh": -0.97, "ws": 0.6, "idx_official": 479.8, "idx_frozen": 477.2, "idx_rs": 438.2, "idx_sgs": 2153.4}, {"year": 2003, "official_pi": 1.88, "frozen_pi": 3.37, "frozen_lo_pi": 2.88, "frozen_hi_pi": 3.57, "rs_pi": 1.88, "wh": 0.89, "ws": 0.6, "idx_official": 488.9, "idx_frozen": 493.2, "idx_rs": 446.5, "idx_sgs": 2344.6}, {"year": 2004, "official_pi": 3.26, "frozen_pi": 5.53, "frozen_lo_pi": 4.73, "frozen_hi_pi": 5.73, "rs_pi": 3.26, "wh": 1.68, "ws": 0.6, "idx_official": 504.8, "idx_frozen": 520.5, "idx_rs": 461.0, "idx_sgs": 2585.0}, {"year": 2005, "official_pi": 3.42, "frozen_pi": 7.39, "frozen_lo_pi": 5.91, "frozen_hi_pi": 7.59, "rs_pi": 3.42, "wh": 3.37, "ws": 0.6, "idx_official": 522.0, "idx_frozen": 559.0, "idx_rs": 476.7, "idx_sgs": 2854.3}, {"year": 2006, "official_pi": 2.54, "frozen_pi": 3.0, "frozen_lo_pi": 2.87, "frozen_hi_pi": 3.26, "rs_pi": 2.54, "wh": -0.14, "ws": 0.6, "idx_official": 535.3, "idx_frozen": 575.7, "idx_rs": 488.8, "idx_sgs": 3126.6}, {"year": 2007, "official_pi": 4.08, "frozen_pi": 3.59, "frozen_lo_pi": 3.46, "frozen_hi_pi": 4.22, "rs_pi": 4.08, "wh": -1.1, "ws": 0.6, "idx_official": 557.1, "idx_frozen": 596.4, "idx_rs": 508.8, "idx_sgs": 3473.1}, {"year": 2008, "official_pi": 0.09, "frozen_pi": -3.0, "frozen_lo_pi": -3.13, "frozen_hi_pi": -1.32, "rs_pi": 0.09, "wh": -3.69, "ws": 0.6, "idx_official": 557.6, "idx_frozen": 578.5, "idx_rs": 509.3, "idx_sgs": 3719.4}, {"year": 2009, "official_pi": 2.72, "frozen_pi": 0.94, "frozen_lo_pi": 0.81, "frozen_hi_pi": 2.09, "rs_pi": 2.72, "wh": -2.38, "ws": 0.6, "idx_official": 572.8, "idx_frozen": 583.9, "idx_rs": 523.1, "idx_sgs": 4081.0}, {"year": 2010, "official_pi": 1.5, "frozen_pi": 1.01, "frozen_lo_pi": 0.88, "frozen_hi_pi": 1.64, "rs_pi": 1.5, "wh": -1.09, "ws": 0.6, "idx_official": 581.4, "idx_frozen": 589.8, "idx_rs": 530.9, "idx_sgs": 4427.7}, {"year": 2011, "official_pi": 2.96, "frozen_pi": 0.39, "frozen_lo_pi": 0.26, "frozen_hi_pi": 1.86, "rs_pi": 2.96, "wh": -3.17, "ws": 0.6, "idx_official": 598.6, "idx_frozen": 592.1, "idx_rs": 546.7, "idx_sgs": 4868.8}, {"year": 2012, "official_pi": 1.74, "frozen_pi": 0.09, "frozen_lo_pi": -0.04, "frozen_hi_pi": 1.19, "rs_pi": 1.74, "wh": -2.25, "ws": 0.6, "idx_official": 609.0, "idx_frozen": 592.6, "idx_rs": 556.2, "idx_sgs": 5294.3}, {"year": 2013, "official_pi": 1.5, "frozen_pi": 6.78, "frozen_lo_pi": 4.78, "frozen_hi_pi": 6.98, "rs_pi": 1.5, "wh": 4.68, "ws": 0.6, "idx_official": 618.2, "idx_frozen": 632.8, "idx_rs": 564.5, "idx_sgs": 5744.5}, {"year": 2014, "official_pi": 0.76, "frozen_pi": 0.31, "frozen_lo_pi": 0.18, "frozen_hi_pi": 0.93, "rs_pi": 0.76, "wh": -1.05, "ws": 0.6, "idx_official": 622.8, "idx_frozen": 634.7, "idx_rs": 568.8, "idx_sgs": 6190.0}, {"year": 2015, "official_pi": 0.73, "frozen_pi": 2.2, "frozen_lo_pi": 1.72, "frozen_hi_pi": 2.4, "rs_pi": 0.73, "wh": 0.87, "ws": 0.6, "idx_official": 627.4, "idx_frozen": 648.7, "idx_rs": 573.0, "idx_sgs": 6668.5}, {"year": 2016, "official_pi": 2.07, "frozen_pi": 1.57, "frozen_lo_pi": 1.44, "frozen_hi_pi": 2.21, "rs_pi": 2.07, "wh": -1.1, "ws": 0.6, "idx_official": 640.4, "idx_frozen": 658.9, "idx_rs": 584.8, "idx_sgs": 7273.6}, {"year": 2017, "official_pi": 2.11, "frozen_pi": 5.12, "frozen_lo_pi": 4.02, "frozen_hi_pi": 5.32, "rs_pi": 2.11, "wh": 2.41, "ws": 0.6, "idx_official": 653.9, "idx_frozen": 692.6, "idx_rs": 597.2, "idx_sgs": 7936.2}, {"year": 2018, "official_pi": 1.91, "frozen_pi": 4.58, "frozen_lo_pi": 3.62, "frozen_hi_pi": 4.78, "rs_pi": 1.91, "wh": 2.07, "ws": 0.6, "idx_official": 666.4, "idx_frozen": 724.3, "idx_rs": 608.6, "idx_sgs": 8643.3}, {"year": 2019, "official_pi": 2.29, "frozen_pi": 1.27, "frozen_lo_pi": 1.14, "frozen_hi_pi": 2.12, "rs_pi": 2.29, "wh": -1.61, "ws": 0.6, "idx_official": 681.6, "idx_frozen": 733.5, "idx_rs": 622.5, "idx_sgs": 9445.8}, {"year": 2020, "official_pi": 1.36, "frozen_pi": -0.5, "frozen_lo_pi": -0.63, "frozen_hi_pi": 0.69, "rs_pi": 1.36, "wh": -2.46, "ws": 0.6, "idx_official": 690.9, "idx_frozen": 729.9, "idx_rs": 631.0, "idx_sgs": 10235.7}, {"year": 2021, "official_pi": 7.04, "frozen_pi": 13.16, "frozen_lo_pi": 10.82, "frozen_hi_pi": 13.36, "rs_pi": 7.04, "wh": 5.53, "ws": 0.6, "idx_official": 739.5, "idx_frozen": 826.0, "idx_rs": 675.4, "idx_sgs": 11672.4}, {"year": 2022, "official_pi": 6.45, "frozen_pi": 23.04, "frozen_lo_pi": 16.51, "frozen_hi_pi": 23.24, "rs_pi": 6.45, "wh": 15.98, "ws": 0.6, "idx_official": 787.3, "idx_frozen": 1016.3, "idx_rs": 719.0, "idx_sgs": 13242.9}, {"year": 2023, "official_pi": 3.35, "frozen_pi": 3.79, "frozen_lo_pi": 3.66, "frozen_hi_pi": 4.06, "rs_pi": 3.35, "wh": -0.16, "ws": 0.6, "idx_official": 813.6, "idx_frozen": 1054.8, "idx_rs": 743.1, "idx_sgs": 14613.8}, {"year": 2024, "official_pi": 2.89, "frozen_pi": 4.12, "frozen_lo_pi": 3.74, "frozen_hi_pi": 4.32, "rs_pi": 2.89, "wh": 0.63, "ws": 0.6, "idx_official": 837.1, "idx_frozen": 1098.3, "idx_rs": 764.5, "idx_sgs": 16058.8}, {"year": 2025, "official_pi": 2.68, "frozen_pi": 3.3, "frozen_lo_pi": 3.16, "frozen_hi_pi": 3.5, "rs_pi": 2.68, "wh": 0.02, "ws": 0.6, "idx_official": 859.6, "idx_frozen": 1134.5, "idx_rs": 785.0, "idx_sgs": 17612.9}];
+/* derived series: official + procedural (non-housing) wedges only, compounded */
+(function () {
+  let idx = 100;
+  DATA.forEach(d => {
+    d.exh_pi = d.official_pi + d.ws;
+    idx = idx * (1 + d.exh_pi / 100);
+    d.idx_exh = idx;
+  });
+})();
+
+const $ = (s) => document.querySelector(s);
+const NS = 'http://www.w3.org/2000/svg';
+const tt = $('#tt');
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+/* theme toggle: cycles auto -> dark -> light */
+const btn = $('#themeBtn');
+const states = ['auto','dark','light'];
+let ti = 0;
+btn.addEventListener('click', () => {
+  ti = (ti+1)%3;
+  const s = states[ti];
+  if (s==='auto') document.documentElement.removeAttribute('data-theme');
+  else document.documentElement.setAttribute('data-theme', s);
+  btn.textContent = '◐ ' + (s==='auto' ? 'Theme' : s[0].toUpperCase()+s.slice(1));
+  drawAll();
+});
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => drawAll());
+
+function el(name, attrs, parent) {
+  const e = document.createElementNS(NS, name);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function showTT(html, x, y) {
+  tt.innerHTML = html; tt.style.display = 'block';
+  const r = tt.getBoundingClientRect();
+  let left = x + 14, top = y - r.height - 10;
+  if (left + r.width > innerWidth - 8) left = x - r.width - 14;
+  if (top < 8) top = y + 14;
+  tt.style.left = left + 'px'; tt.style.top = top + 'px';
+}
+function hideTT(){ tt.style.display = 'none'; }
+function fmt(v, d=1){ return v==null ? '—' : v.toFixed(d); }
+
+function legend(elId, items) {
+  const box = document.getElementById(elId);
+  box.innerHTML = '';
+  for (const it of items) {
+    const d = document.createElement('div'); d.className = 'item';
+    d.innerHTML = `<span class="swatch" style="background:${it.dash ? 'transparent' : css(it.color)};border-top:${it.dash ? '3px dashed '+css(it.color) : 'none'}"></span>${it.label}`;
+    box.appendChild(d);
+  }
+}
+
+/* generic line chart */
+function lineChart(mountId, series, opts) {
+  const mount = document.getElementById(mountId);
+  mount.innerHTML = '';
+  const W = 920, H = opts.h || 380, m = {t: 16, r: 130, b: 28, l: 46};
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': opts.aria || ''}, mount);
+  const rows = opts.from ? DATA.filter(d => d.year >= opts.from) : DATA;
+  const baseRow = opts.rebase ? DATA.find(d => d.year === opts.rebase) : null;
+  const get = (d, key) => {
+    const v = d[key]; if (v == null) return null;
+    return baseRow ? v / baseRow[key] * 100 : v;
+  };
+  const years = rows.map(d => d.year);
+  const x0 = years[0], x1 = years[years.length-1];
+  const X = (yr) => m.l + (yr - x0) / (x1 - x0) * (W - m.l - m.r);
+  let vals = [];
+  series.forEach(s => vals = vals.concat(rows.map(d => get(d, s.key)).filter(v => v != null)));
+  if (opts.band) vals = vals.concat(rows.map(d => get(d, opts.band[0])), rows.map(d => get(d, opts.band[1])));
+  const log = !!opts.log;
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  if (!log) { const pad = (hi-lo)*0.06; lo -= pad; hi += pad; if (opts.zero) lo = Math.min(lo, 0); }
+  const Y = (v) => {
+    if (log) return m.t + (1 - (Math.log(v) - Math.log(lo)) / (Math.log(hi) - Math.log(lo))) * (H - m.t - m.b);
+    return m.t + (1 - (v - lo) / (hi - lo)) * (H - m.t - m.b);
+  };
+  /* grid + y labels */
+  const ticks = log ? opts.logTicks : niceTicks(lo, hi, 6);
+  for (const t of ticks) {
+    if (t < lo || t > hi) continue;
+    el('line', {x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: css('--grid'), 'stroke-width': 1}, svg);
+    const lbl = el('text', {x: m.l - 8, y: Y(t) + 4, 'text-anchor': 'end', 'font-size': 11.5, fill: css('--ink-3')}, svg);
+    lbl.textContent = log ? t.toLocaleString() : t + (opts.pct ? '%' : '');
+  }
+  if (!log && lo < 0 && hi > 0)
+    el('line', {x1: m.l, x2: W - m.r, y1: Y(0), y2: Y(0), stroke: css('--axis'), 'stroke-width': 1.5}, svg);
+  /* x labels */
+  for (let yr = Math.ceil(x0/(opts.xstep||10))*(opts.xstep||10); yr <= x1; yr += (opts.xstep||10)) {
+    const lbl = el('text', {x: X(yr), y: H - 8, 'text-anchor': 'middle', 'font-size': 11.5, fill: css('--ink-3')}, svg);
+    lbl.textContent = yr;
+    el('line', {x1: X(yr), x2: X(yr), y1: H - m.b, y2: H - m.b + 4, stroke: css('--axis')}, svg);
+  }
+  el('line', {x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: css('--axis'), 'stroke-width': 1.5}, svg);
+  /* band */
+  if (opts.band) {
+    let dPath = '';
+    rows.forEach((d, i) => { dPath += (i ? 'L' : 'M') + X(d.year) + ',' + Y(get(d, opts.band[1])); });
+    for (let i = rows.length-1; i >= 0; i--) dPath += 'L' + X(rows[i].year) + ',' + Y(get(rows[i], opts.band[0]));
+    el('path', {d: dPath + 'Z', fill: css('--band'), stroke: 'none'}, svg);
+  }
+  /* lines + end labels */
+  series.forEach(s => {
+    let dPath = '';
+    rows.forEach((d, i) => {
+      const v = get(d, s.key); if (v == null) return;
+      dPath += (dPath ? 'L' : 'M') + X(d.year) + ',' + Y(v);
+    });
+    el('path', {d: dPath, fill: 'none', stroke: css(s.color), 'stroke-width': 2,
+      'stroke-dasharray': s.dash ? '6 4' : 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round'}, svg);
+    const last = rows[rows.length-1];
+    const lbl = el('text', {x: W - m.r + 8, y: Y(get(last, s.key)) + (s.dy||0) + 4, 'font-size': 12, 'font-weight': 600, fill: css(s.color)}, svg);
+    lbl.textContent = s.label;
+  });
+  /* crosshair + tooltip */
+  const cross = el('line', {y1: m.t, y2: H - m.b, stroke: css('--ink-3'), 'stroke-width': 1, 'stroke-dasharray': '3 3', opacity: 0}, svg);
+  const dots = series.map(s => el('circle', {r: 4, fill: css(s.color), stroke: css('--surface-1'), 'stroke-width': 2, opacity: 0}, svg));
+  const hit = el('rect', {x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent'}, svg);
+  hit.addEventListener('mousemove', (ev) => {
+    const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+    const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    const yr = Math.round(x0 + (p.x - m.l) / (W - m.l - m.r) * (x1 - x0));
+    const d = rows.find(r => r.year === yr); if (!d) return;
+    cross.setAttribute('x1', X(yr)); cross.setAttribute('x2', X(yr)); cross.setAttribute('opacity', 0.6);
+    let html = `<div class="yr">${yr}</div>`;
+    series.forEach((s, i) => {
+      const v = get(d, s.key);
+      dots[i].setAttribute('cx', X(yr)); dots[i].setAttribute('cy', Y(v)); dots[i].setAttribute('opacity', 1);
+      html += `<div class="row"><span>${s.label}</span><b>${log ? Math.round(v).toLocaleString() : fmt(v)+'%'}</b></div>`;
+    });
+    if (opts.band) html += `<div class="row"><span>band</span><b>${fmt(get(d, opts.band[0]))} … ${fmt(get(d, opts.band[1]))}</b></div>`;
+    showTT(html, ev.clientX, ev.clientY);
+  });
+  hit.addEventListener('mouseleave', () => { cross.setAttribute('opacity', 0); dots.forEach(c => c.setAttribute('opacity', 0)); hideTT(); });
+}
+
+function niceTicks(lo, hi, n) {
+  const span = hi - lo, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => span / s <= n) || mag * 10;
+  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) out.push(Math.round(v * 100) / 100);
+  return out;
+}
+
+/* stacked signed bar chart for wedge decomposition */
+function wedgeChart(mountId) {
+  const mount = document.getElementById(mountId);
+  mount.innerHTML = '';
+  const W = 920, H = 340, m = {t: 14, r: 16, b: 28, l: 46};
+  const rows = DATA.filter(d => d.year >= 1983);
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': 'Wedge decomposition by year'}, mount);
+  let lo = 0, hi = 0;
+  rows.forEach(d => {
+    const pos = Math.max(d.wh, 0) + d.ws, neg = Math.min(d.wh, 0);
+    hi = Math.max(hi, pos); lo = Math.min(lo, neg);
+  });
+  hi += 0.5; lo -= 0.5;
+  const Y = (v) => m.t + (1 - (v - lo) / (hi - lo)) * (H - m.t - m.b);
+  for (const t of niceTicks(lo, hi, 6)) {
+    el('line', {x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: css('--grid')}, svg);
+    const lbl = el('text', {x: m.l - 8, y: Y(t) + 4, 'text-anchor': 'end', 'font-size': 11.5, fill: css('--ink-3')}, svg);
+    lbl.textContent = t;
+  }
+  el('line', {x1: m.l, x2: W - m.r, y1: Y(0), y2: Y(0), stroke: css('--axis'), 'stroke-width': 1.5}, svg);
+  const bw = (W - m.l - m.r) / rows.length;
+  rows.forEach((d, i) => {
+    const x = m.l + i * bw + 1;
+    const w = Math.max(bw - 2, 2);
+    const draw = (v0, v1, color) => {
+      if (Math.abs(v1 - v0) < 1e-9) return;
+      const y = Y(Math.max(v0, v1)), h = Math.abs(Y(v0) - Y(v1));
+      el('rect', {x, y, width: w, height: Math.max(h, 1), rx: 2, fill: css(color)}, svg);
+    };
+    if (d.wh >= 0) { draw(0, d.wh, '--s-frozen'); draw(d.wh, d.wh + d.ws, '--s-steps'); }
+    else { draw(d.wh, 0, '--s-frozen'); draw(0, d.ws, '--s-steps'); }
+    const hitR = el('rect', {x: m.l + i * bw, y: m.t, width: bw, height: H - m.t - m.b, fill: 'transparent'}, svg);
+    hitR.addEventListener('mousemove', (ev) => {
+      showTT(`<div class="yr">${d.year}</div>
+        <div class="row"><span>Housing term</span><b>${fmt(d.wh, 2)} pp</b></div>
+        <div class="row"><span>Procedural steps</span><b>+${fmt(d.ws, 2)} pp</b></div>
+        <div class="row"><span>Total wedge</span><b>${fmt(d.wh + d.ws, 2)} pp</b></div>`, ev.clientX, ev.clientY);
+    });
+    hitR.addEventListener('mouseleave', hideTT);
+  });
+  for (let yr = 1985; yr <= 2025; yr += 5) {
+    const i = rows.findIndex(d => d.year === yr); if (i < 0) continue;
+    const lbl = el('text', {x: m.l + i * bw + bw / 2, y: H - 8, 'text-anchor': 'middle', 'font-size': 11.5, fill: css('--ink-3')}, svg);
+    lbl.textContent = yr;
+  }
+}
+
+function renderTable() {
+  const box = document.getElementById('datatable');
+  let h = '<table><thead><tr><th>Year</th><th>Official %</th><th>Frozen %</th><th>Band</th><th>RS %</th><th>Idx off.</th><th>Idx frozen</th><th>Idx RS</th></tr></thead><tbody>';
+  DATA.forEach(d => {
+    h += `<tr><td class="num">${d.year}</td><td class="num">${fmt(d.official_pi,2)}</td><td class="num">${fmt(d.frozen_pi,2)}</td><td class="num">${fmt(d.frozen_lo_pi,1)}…${fmt(d.frozen_hi_pi,1)}</td><td class="num">${fmt(d.rs_pi,2)}</td><td class="num">${fmt(d.idx_official,0)}</td><td class="num">${fmt(d.idx_frozen,0)}</td><td class="num">${fmt(d.idx_rs,0)}</td></tr>`;
+  });
+  box.innerHTML = h + '</tbody></table>';
+}
+
+function drawAll() {
+  legend('lg1', [
+    {label: 'Official CPI-U', color: '--s-official'},
+    {label: 'Frozen 1982 methods (this study)', color: '--s-frozen'},
+    {label: 'R-CPI-U-RS backcast (BLS)', color: '--s-rs'},
+  ]);
+  lineChart('chart1', [
+    {key: 'rs_pi', label: 'R-CPI-U-RS', color: '--s-rs', dy: 14},
+    {key: 'official_pi', label: 'Official', color: '--s-official', dy: 0},
+    {key: 'frozen_pi', label: 'Frozen ’82', color: '--s-frozen', dy: -12},
+  ], {pct: true, zero: true, band: ['frozen_lo_pi', 'frozen_hi_pi'], aria: 'Dec-to-Dec inflation under three regimes'});
+
+  legend('lg2', [
+    {label: 'Official CPI-U', color: '--s-official'},
+    {label: 'Frozen 1982 methods', color: '--s-frozen'},
+    {label: 'R-CPI-U-RS backcast', color: '--s-rs'},
+  ]);
+  lineChart('chart2', [
+    {key: 'idx_frozen', label: 'Frozen ’82', color: '--s-frozen', dy: -8},
+    {key: 'idx_official', label: 'Official', color: '--s-official', dy: 4},
+    {key: 'idx_rs', label: 'R-CPI-U-RS', color: '--s-rs', dy: 16},
+  ], {log: true, from: 1979, rebase: 1977, logTicks: [100, 150, 200, 300, 400, 600],
+      xstep: 5, aria: 'Cumulative price level since 1979, log scale'});
+
+  legend('lg4', [
+    {label: 'Official CPI-U', color: '--s-official'},
+    {label: 'All non-housing changes reversed', color: '--s-exh'},
+  ]);
+  lineChart('chart4', [
+    {key: 'idx_exh', label: 'Ex-housing c.f.', color: '--s-exh', dy: -6},
+    {key: 'idx_official', label: 'Official', color: '--s-official', dy: 8},
+  ], {log: true, from: 1982, rebase: 1981, logTicks: [100, 150, 200, 250, 300, 400],
+      xstep: 5, h: 340, aria: 'Cumulative non-housing methodology wedge since 1982'});
+
+  legend('lg3', [
+    {label: 'Housing term (asset method restored)', color: '--s-frozen'},
+    {label: 'Procedural steps (formula fixes + geo-mean + minor)', color: '--s-steps'},
+  ]);
+  wedgeChart('chart3');
+  renderTable();
+}
+drawAll();
+</script>
+</body>
+</html>
