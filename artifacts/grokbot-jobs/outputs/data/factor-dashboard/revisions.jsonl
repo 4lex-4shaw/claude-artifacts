@@ -1,0 +1,4 @@
+{"applied_utc":"2026-12-07T15:32:29Z","date":"2026-11-23","dividend_dates":["2026-11-23"],"new":0.010033113,"old":0.008026324,"run_id":"20261207T153228Z-d154de","source":"Yahoo chart API adjclose","ticker":"SPLV"}
+{"applied_utc":"2026-12-07T15:32:29Z","date":"2026-11-23","dividend_dates":["2026-11-23"],"new":0.003397372,"old":-0.000389038,"run_id":"20261207T153228Z-d154de","source":"Yahoo chart API adjclose","ticker":"SPHD"}
+{"applied_utc":"2026-12-07T15:33:33Z","date":"2026-11-23","dividend_dates":["2026-11-23"],"new":0.010033113,"old":0.008026324,"run_id":"20261207T153333Z-5431c8","source":"Yahoo chart API adjclose","ticker":"SPLV"}
+{"applied_utc":"2026-12-07T15:33:33Z","date":"2026-11-23","dividend_dates":["2026-11-23"],"new":0.003397372,"old":-0.000389038,"run_id":"20261207T153333Z-5431c8","source":"Yahoo chart API adjclose","ticker":"SPHD"}
