@@ -1,0 +1,419 @@
+{
+ "partial_from": "2026-12-02",
+ "through": "2026-12-07",
+ "newfac_through": "2026-12-01",
+ "lookback_days": 90,
+ "lookback_from": "2026-09-02",
+ "rule": "index-driving = not removed by the ESI EXCL filter; impact H=3, M=2, L=1",
+ "per_ccy": {
+  "USD": {
+   "index_events_in_lookback": 41,
+   "index_releases_in_lookback": 124,
+   "mapped_share_impact_weighted": 0.8287,
+   "used": 6,
+   "no_consensus": [],
+   "no_actual": [
+    {
+     "date": "2026-12-04",
+     "event": "Revised UoM Consumer Sentiment",
+     "impact": "M",
+     "narwhal_series": "usa-consumer-confidence/consumer_sentiment_michigan"
+    }
+   ],
+   "not_covered_by_narwhal": [
+    {
+     "event": "Advance GDP q/q",
+     "impact": "H",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Final GDP q/q",
+     "impact": "H",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Prelim GDP q/q",
+     "impact": "H",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Flash Manufacturing PMI",
+     "impact": "M",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Prelim UoM Consumer Sentiment",
+     "impact": "M",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Durable Goods Orders m/m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Final Manufacturing PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "ADP Non-Farm Employment Change",
+     "impact": "L",
+     "releases_in_lookback": 2
+    },
+    {
+     "event": "Omdia Total Vehicle Sales",
+     "impact": "L",
+     "releases_in_lookback": 2
+    }
+   ]
+  },
+  "EUR": {
+   "index_events_in_lookback": 51,
+   "index_releases_in_lookback": 120,
+   "mapped_share_impact_weighted": 0.6617,
+   "used": 10,
+   "no_consensus": [],
+   "no_actual": [
+    {
+     "date": "2026-12-02",
+     "event": "Spanish Unemployment Change",
+     "impact": "L",
+     "narwhal_series": "esp-employment-statistics/employment_change"
+    },
+    {
+     "date": "2026-12-07",
+     "event": "Sentix Investor Confidence",
+     "impact": "L",
+     "narwhal_series": "emu-sentix-investor-sentiment/sentix_investor_sentiment"
+    }
+   ],
+   "not_covered_by_narwhal": [
+    {
+     "event": "French Flash Manufacturing PMI",
+     "impact": "M",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "German Flash Manufacturing PMI",
+     "impact": "M",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "German Prelim GDP q/q",
+     "impact": "M",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Belgian NBB Business Climate",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Final Manufacturing PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Flash Manufacturing PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "French Final Manufacturing PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "German Factory Orders m/m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "German Final Manufacturing PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Italian Services PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Final Employment Change q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Flash Employment Change q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Flash GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "French Final Private Payrolls q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "French Prelim GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "French Prelim Private Payrolls q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "German Final GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Italian Prelim GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Italian Quarterly Unemployment Rate",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Revised GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    }
+   ]
+  },
+  "JPY": {
+   "index_events_in_lookback": 19,
+   "index_releases_in_lookback": 44,
+   "mapped_share_impact_weighted": 0.4545,
+   "used": 1,
+   "no_consensus": [],
+   "no_actual": [],
+   "not_covered_by_narwhal": [
+    {
+     "event": "Economy Watchers Sentiment",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Final Manufacturing PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Flash Manufacturing PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Leading Indicators",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Prelim Industrial Production m/m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Revised Industrial Production m/m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "BSI Manufacturing Index",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Capital Spending q/y",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Final GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Prelim GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Tankan Manufacturing Index",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Tankan Non-Manufacturing Index",
+     "impact": "L",
+     "releases_in_lookback": 1
+    }
+   ]
+  },
+  "GBP": {
+   "index_events_in_lookback": 23,
+   "index_releases_in_lookback": 61,
+   "mapped_share_impact_weighted": 0.7273,
+   "used": 2,
+   "no_consensus": [],
+   "no_actual": [],
+   "not_covered_by_narwhal": [
+    {
+     "event": "Flash Manufacturing PMI",
+     "impact": "M",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "BRC Retail Sales Monitor y/y",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Final Manufacturing PMI",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Index of Services 3m/3m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Mortgage Approvals",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Final GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Prelim Business Investment q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Revised Business Investment q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    }
+   ]
+  },
+  "CAD": {
+   "index_events_in_lookback": 10,
+   "index_releases_in_lookback": 30,
+   "mapped_share_impact_weighted": 0.7059,
+   "used": 1,
+   "no_consensus": [],
+   "no_actual": [
+    {
+     "date": "2026-12-04",
+     "event": "Ivey PMI",
+     "impact": "M",
+     "narwhal_series": "can-purchasing-managers-index-canada/ivey_pmi"
+    }
+   ],
+   "not_covered_by_narwhal": [
+    {
+     "event": "Employment Change",
+     "impact": "H",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Core Retail Sales m/m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Retail Sales m/m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    }
+   ]
+  },
+  "AUD": {
+   "index_events_in_lookback": 6,
+   "index_releases_in_lookback": 14,
+   "mapped_share_impact_weighted": 0.6923,
+   "used": 0,
+   "no_consensus": [],
+   "no_actual": [],
+   "not_covered_by_narwhal": [
+    {
+     "event": "Building Approvals m/m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Household Spending m/m",
+     "impact": "L",
+     "releases_in_lookback": 3
+    },
+    {
+     "event": "Construction Work Done q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Private Capital Expenditure q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    }
+   ]
+  },
+  "CHF": {
+   "index_events_in_lookback": 6,
+   "index_releases_in_lookback": 17,
+   "mapped_share_impact_weighted": 0.8824,
+   "used": 0,
+   "no_consensus": [],
+   "no_actual": [
+    {
+     "date": "2026-12-07",
+     "event": "Unemployment Rate",
+     "impact": "L",
+     "narwhal_series": "che-unemployment/unemployment_rate"
+    }
+   ],
+   "not_covered_by_narwhal": [
+    {
+     "event": "GDP q/q",
+     "impact": "L",
+     "releases_in_lookback": 2
+    }
+   ]
+  },
+  "NZD": {
+   "index_events_in_lookback": 5,
+   "index_releases_in_lookback": 5,
+   "mapped_share_impact_weighted": 0.6364,
+   "used": 0,
+   "no_consensus": [],
+   "no_actual": [],
+   "not_covered_by_narwhal": [
+    {
+     "event": "GDP q/q",
+     "impact": "H",
+     "releases_in_lookback": 1
+    },
+    {
+     "event": "Core Retail Sales q/q",
+     "impact": "L",
+     "releases_in_lookback": 1
+    }
+   ]
+  }
+ }
+}
