@@ -9,7 +9,7 @@
   "USD": {
    "index_events_in_lookback": 41,
    "index_releases_in_lookback": 124,
-   "mapped_share_impact_weighted": 0.8287,
+   "mapped_share_impact_weighted": 0.8619,
    "used": 6,
    "no_consensus": [],
    "no_actual": [
@@ -42,11 +42,6 @@
      "releases_in_lookback": 3
     },
     {
-     "event": "Prelim UoM Consumer Sentiment",
-     "impact": "M",
-     "releases_in_lookback": 3
-    },
-    {
      "event": "Durable Goods Orders m/m",
      "impact": "L",
      "releases_in_lookback": 3
@@ -71,7 +66,7 @@
   "EUR": {
    "index_events_in_lookback": 51,
    "index_releases_in_lookback": 120,
-   "mapped_share_impact_weighted": 0.6617,
+   "mapped_share_impact_weighted": 0.6842,
    "used": 10,
    "no_consensus": [],
    "no_actual": [
@@ -150,17 +145,7 @@
      "releases_in_lookback": 1
     },
     {
-     "event": "Flash GDP q/q",
-     "impact": "L",
-     "releases_in_lookback": 1
-    },
-    {
      "event": "French Final Private Payrolls q/q",
-     "impact": "L",
-     "releases_in_lookback": 1
-    },
-    {
-     "event": "French Prelim GDP q/q",
      "impact": "L",
      "releases_in_lookback": 1
     },
@@ -181,11 +166,6 @@
     },
     {
      "event": "Italian Quarterly Unemployment Rate",
-     "impact": "L",
-     "releases_in_lookback": 1
-    },
-    {
-     "event": "Revised GDP q/q",
      "impact": "L",
      "releases_in_lookback": 1
     }
@@ -264,7 +244,7 @@
   "GBP": {
    "index_events_in_lookback": 23,
    "index_releases_in_lookback": 61,
-   "mapped_share_impact_weighted": 0.7273,
+   "mapped_share_impact_weighted": 0.7403,
    "used": 2,
    "no_consensus": [],
    "no_actual": [],
@@ -293,11 +273,6 @@
      "event": "Mortgage Approvals",
      "impact": "L",
      "releases_in_lookback": 3
-    },
-    {
-     "event": "Final GDP q/q",
-     "impact": "L",
-     "releases_in_lookback": 1
     },
     {
      "event": "Prelim Business Investment q/q",
