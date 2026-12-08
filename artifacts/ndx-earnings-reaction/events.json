@@ -13466,5 +13466,33 @@
   "source_url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction",
   "ticker": "MRVL",
   "timing": "AMC"
+ },
+ {
+  "id": "SNPS-2026-12-08",
+  "ticker": "SNPS",
+  "company": "Synopsys",
+  "sector": "Information Technology",
+  "fiscal_period": "Q4 FY2026",
+  "report_date": "2026-12-08",
+  "timing": "AMC",
+  "reaction_date": null,
+  "currency": "USD",
+  "rev_actual_m": 2612.353,
+  "rev_consensus_m": null,
+  "rev_consensus_source": null,
+  "rev_surprise_pct": null,
+  "guidance": "Unknown",
+  "guide_type": null,
+  "guide_period": null,
+  "guide_low_m": null,
+  "guide_high_m": null,
+  "guide_mid_m": null,
+  "guide_consensus_m": null,
+  "guide_consensus_source": null,
+  "guide_surprise_pct": null,
+  "reaction_pct": null,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
+  "n_sources": 1,
+  "notes": "Auto-detected from 8-K Item 2.02 accepted 2026-12-08 16:19 ET (8-K accepted 16:19 ET). Revenue $2,612.4M from the release (row 'Total revenue'; text states $2,612.0M). Consensus and guidance not collected (no automated source configured). Reaction pending."
  }
 ]
