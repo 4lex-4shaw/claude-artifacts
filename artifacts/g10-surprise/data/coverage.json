@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-07",
+ "through": "2026-12-08",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -10,14 +10,14 @@
    "index_events_in_lookback": 41,
    "index_releases_in_lookback": 124,
    "mapped_share_impact_weighted": 0.8619,
-   "used": 6,
+   "used": 7,
    "no_consensus": [],
    "no_actual": [
     {
-     "date": "2026-12-04",
-     "event": "Revised UoM Consumer Sentiment",
-     "impact": "M",
-     "narwhal_series": "usa-consumer-confidence/consumer_sentiment_michigan"
+     "date": "2026-12-08",
+     "event": "NFIB Small Business Index",
+     "impact": "L",
+     "narwhal_series": "usa-small-business-optimism/small_business_optimism"
     }
    ],
    "not_covered_by_narwhal": [
@@ -67,7 +67,7 @@
    "index_events_in_lookback": 51,
    "index_releases_in_lookback": 120,
    "mapped_share_impact_weighted": 0.6842,
-   "used": 10,
+   "used": 12,
    "no_consensus": [],
    "no_actual": [
     {
@@ -75,12 +75,6 @@
      "event": "Spanish Unemployment Change",
      "impact": "L",
      "narwhal_series": "esp-employment-statistics/employment_change"
-    },
-    {
-     "date": "2026-12-07",
-     "event": "Sentix Investor Confidence",
-     "impact": "L",
-     "narwhal_series": "emu-sentix-investor-sentiment/sentix_investor_sentiment"
     }
    ],
    "not_covered_by_narwhal": [
@@ -175,7 +169,7 @@
    "index_events_in_lookback": 19,
    "index_releases_in_lookback": 44,
    "mapped_share_impact_weighted": 0.4545,
-   "used": 1,
+   "used": 2,
    "no_consensus": [],
    "no_actual": [],
    "not_covered_by_narwhal": [
@@ -290,16 +284,9 @@
    "index_events_in_lookback": 10,
    "index_releases_in_lookback": 30,
    "mapped_share_impact_weighted": 0.7059,
-   "used": 1,
+   "used": 2,
    "no_consensus": [],
-   "no_actual": [
-    {
-     "date": "2026-12-04",
-     "event": "Ivey PMI",
-     "impact": "M",
-     "narwhal_series": "can-purchasing-managers-index-canada/ivey_pmi"
-    }
-   ],
+   "no_actual": [],
    "not_covered_by_narwhal": [
     {
      "event": "Employment Change",
@@ -352,16 +339,9 @@
    "index_events_in_lookback": 6,
    "index_releases_in_lookback": 17,
    "mapped_share_impact_weighted": 0.8824,
-   "used": 0,
+   "used": 1,
    "no_consensus": [],
-   "no_actual": [
-    {
-     "date": "2026-12-07",
-     "event": "Unemployment Rate",
-     "impact": "L",
-     "narwhal_series": "che-unemployment/unemployment_rate"
-    }
-   ],
+   "no_actual": [],
    "not_covered_by_narwhal": [
     {
      "event": "GDP q/q",
