@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-09",
+ "through": "2026-12-10",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -10,20 +10,21 @@
    "index_events_in_lookback": 41,
    "index_releases_in_lookback": 124,
    "mapped_share_impact_weighted": 0.8619,
-   "used": 8,
-   "no_consensus": [],
-   "no_actual": [
-    {
-     "date": "2026-12-09",
-     "event": "Existing Home Sales",
-     "impact": "L",
-     "narwhal_series": "usa-existing-home-sales/existing_home_sales"
-    },
+   "used": 9,
+   "no_consensus": [
     {
      "date": "2026-12-09",
      "event": "RCM/TIPP Economic Optimism",
      "impact": "L",
      "narwhal_series": "usa-consumer-confidence/consumer_confidence"
+    }
+   ],
+   "no_actual": [
+    {
+     "date": "2026-12-10",
+     "event": "Unemployment Claims",
+     "impact": "L",
+     "narwhal_series": "usa-jobless-claims/initial_claims"
     }
    ],
    "not_covered_by_narwhal": [
@@ -81,6 +82,12 @@
      "event": "Spanish Unemployment Change",
      "impact": "L",
      "narwhal_series": "esp-employment-statistics/employment_change"
+    },
+    {
+     "date": "2026-12-10",
+     "event": "German GfK Consumer Climate",
+     "impact": "L",
+     "narwhal_series": "deu-consumer-confidence/consumer_confidence"
     }
    ],
    "not_covered_by_narwhal": [
@@ -247,7 +254,14 @@
    "mapped_share_impact_weighted": 0.7403,
    "used": 2,
    "no_consensus": [],
-   "no_actual": [],
+   "no_actual": [
+    {
+     "date": "2026-12-10",
+     "event": "GfK Consumer Confidence",
+     "impact": "L",
+     "narwhal_series": "gbr-consumer-confidence/consumer_confidence"
+    }
+   ],
    "not_covered_by_narwhal": [
     {
      "event": "Flash Manufacturing PMI",
