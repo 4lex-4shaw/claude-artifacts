@@ -146,7 +146,7 @@ footer{margin-top:28px;color:var(--ink-3);font-size:12px;font-family:var(--mono)
 <header class="top">
   <div>
     <h1>VIX Beta Monitor</h1>
-    <p class="sub">S&amp;P 500 volatility dashboard: VIX sensitivity to SPX, the VVIX/VIX ratio, and the VIX futures curve. Refreshed daily at 5 PM ET from Cboe data.</p>
+    <p class="sub">S&amp;P 500 volatility dashboard: VIX sensitivity to SPX, the VVIX/VIX ratio, and the VIX futures curve. Refreshed hourly from Cboe delayed data.</p>
   </div>
   <div class="stamp"><span id="pill" class="pill live"><span class="dot"></span><span id="pillText"></span></span><span id="asof"></span></div>
 </header>
@@ -177,7 +177,7 @@ footer{margin-top:28px;color:var(--ink-3);font-size:12px;font-family:var(--mono)
       <div class="hist" id="hist"></div>
       <div class="note" style="margin-top:14px">
         <p>Bars span the full history since <span id="histStart"></span>; the shaded band is the middle 50% (25th–75th percentile), the tick is today. Percentile is share of history <em>less negative</em> than today — 90% means beta is more negative than 90% of past readings.</p>
-        <p>Beta uses log returns; the window covers N daily returns, so the 20-day series needs 21 closes. History: Cboe VIX_History.csv and SPX_History.csv daily closes, joined on common trading days. The 5 PM ET run adds the day's level from Cboe delayed index quotes; a level taken before the 4 PM close is flagged "live".</p>
+        <p>Beta uses log returns; the window covers N daily returns, so the 20-day series needs 21 closes. History: Cboe VIX_History.csv and SPX_History.csv daily closes, joined on common trading days. Each hourly run updates the day's level from Cboe delayed index quotes (about 15 minutes behind); a level taken before the 4 PM close is flagged "live".</p>
       </div>
     </div>
   </div>
@@ -186,7 +186,7 @@ footer{margin-top:28px;color:var(--ink-3);font-size:12px;font-family:var(--mono)
 
 <!-- ============ 2. VVIX / VIX ============ -->
 <section class="panel" id="ratio">
-<div class="phead"><div><h2>VVIX / VIX ratio</h2><p>Cboe VVIX (implied volatility of VIX options) divided by VIX, computed here from Cboe daily closes. A high ratio means vol-of-vol is expensive relative to spot VIX: the market is paying up for VIX upside while VIX itself is low.</p></div><span id="ratioZone" class="pill good"></span></div>
+<div class="phead"><div><h2>VVIX / VIX ratio</h2><p>Cboe VVIX (implied volatility of VIX options) divided by VIX, computed here from Cboe daily closes and the latest Cboe delayed quotes. A high ratio means vol-of-vol is expensive relative to spot VIX: the market is paying up for VIX upside while VIX itself is low.</p></div><span id="ratioZone" class="pill good"></span></div>
 <div class="tiles t4" id="rtiles" aria-label="Current VVIX and VIX readings"></div>
 <div class="controls">
   <div class="seg" role="group" aria-label="Ratio chart range" data-chart="ratio">
@@ -206,7 +206,7 @@ footer{margin-top:28px;color:var(--ink-3);font-size:12px;font-family:var(--mono)
     <h3>Reading the bands</h3>
     <div class="card" style="padding:14px 16px">
       <div class="zones" id="zones"></div>
-      <div class="note" style="margin-top:12px"><p>Band levels follow the reference chart (5.2 / 6.2 / 7.2). VVIX from Cboe VVIX_History.csv daily closes (days with no VVIX close, including today until Cboe posts it, are left blank). Percentile is the share of sessions since <span id="rStart"></span> with a lower ratio.</p></div>
+      <div class="note" style="margin-top:12px"><p>Band levels follow the reference chart (5.2 / 6.2 / 7.2). VVIX from Cboe VVIX_History.csv daily closes; today's value is the Cboe _VVIX delayed quote, replaced by the daily close once Cboe posts it. Percentile is the share of sessions since <span id="rStart"></span> with a lower ratio.</p></div>
     </div>
   </div>
 </div>
@@ -583,12 +583,12 @@ function __init(){
   if(window.ResizeObserver){let rw=document.body.clientWidth; new ResizeObserver(()=>{if(document.body.clientWidth!==rw){rw=document.body.clientWidth;redraw();}}).observe(document.body);}
   else window.addEventListener('resize',redraw);
 
-  document.getElementById('foot').textContent=`${n} sessions · ${dates[0]} → ${dates[last]} · ${vxh.length} futures settlement days since ${vxh[0].d} · source ${meta.source} · refreshed daily at 5 PM ET`;
+  document.getElementById('foot').textContent=`${n} sessions · ${dates[0]} → ${dates[last]} · ${vxh.length} futures settlement days since ${vxh[0].d} · source ${meta.source} · refreshed hourly`;
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',__init);else __init();
 </script>
-<script id="meta" type="application/json">{"source":"Cboe VIX/SPX/VVIX daily close files; Cboe delayed index quotes for the 5 PM ET level","fetchedAt":"2026-12-11T22:00:08Z","lastRowIntraday":false}</script>
-<script id="vxlive" type="application/json">{"source":"Cboe CFE daily settlement prices for 2026-12-11 (no intraday futures quotes)","fetchedAt":"2026-12-11T22:00:08Z","rows":[["VX/Z6","2026-12-16",null,23.2551,null,null],["VX51/Z6","2026-12-23",null,23.2551,null,null],["VX52/Z6","2026-12-30",null,23.2551,null,null],["VX01/F7","2027-01-06",null,23.2551,null,null],["VX02/F7","2027-01-13",null,23.2551,null,null],["VX/F7","2027-01-20",null,22.6516,null,null],["VX04/F7","2027-01-27",null,22.6516,null,null],["VX/G7","2027-02-17",null,22.6659,null,null],["VX/H7","2027-03-17",null,22.5849,null,null],["VX/J7","2027-04-21",null,22.7227,null,null],["VX/K7","2027-05-18",null,22.6445,null,null],["VX/M7","2027-06-16",null,22.6245,null,null],["VX/N7","2027-07-21",null,22.7548,null,null],["VX/Q7","2027-08-18",null,22.75,null,null]]}</script>
+<script id="meta" type="application/json">{"source":"Cboe delayed quotes for VIX, SPX, VVIX and VX futures (refreshed hourly); Cboe daily close and CFE settlement files for history","fetchedAt":"2026-12-12T13:38:52Z","lastRowIntraday":false,"contentSha":"504260cac7f1f8c457053018bb3f01f7b2bf2f2f2639bc091709f99b0f2bb7dd"}</script>
+<script id="vxlive" type="application/json">{"source":"Cboe delayed VX futures quotes (last, change, volume), settle column from Cboe CFE settlement prices for 2026-12-11","fetchedAt":"2026-12-12T13:38:52Z","rows":[["VX/Z6","2026-12-16",23.0,23.2551,-1.5398,95127],["VX51/Z6","2026-12-23",null,23.2551,null,0],["VX52/Z6","2026-12-30",null,23.2551,null,0],["VX01/F7","2027-01-06",null,23.2551,null,0],["VX02/F7","2027-01-13",null,23.2551,null,0],["VX/F7","2027-01-20",22.55,22.6516,-0.7582,106900],["VX04/F7","2027-01-27",null,22.6516,null,0],["VX/G7","2027-02-17",22.6,22.6659,-0.5241,33756],["VX/H7","2027-03-17",22.5,22.5849,-0.4817,17781],["VX/J7","2027-04-21",22.62,22.7227,-0.4844,11749],["VX/K7","2027-05-18",22.55,22.6445,-0.4647,4992],["VX/M7","2027-06-16",22.55,22.6245,-0.4657,3022],["VX/N7","2027-07-21",22.75,22.7548,-0.3536,169],["VX/Q7","2027-08-18",22.7,22.75,-0.275,17]]}</script>
 <script id="vxh" type="text/plain">
 2025-10-01,2025-10-22=17.5014,2025-11-19=19.1491,2025-12-17=19.7464,2026-01-21=20.625,2026-02-18=21.075,2026-03-18=21.1987,2026-04-15=21.375,2026-05-19=21.375,2026-06-17=21.45
 2025-10-02,2025-10-22=17.842,2025-11-19=19.3483,2025-12-17=19.8938,2026-01-21=20.7481,2026-02-18=21.1986,2026-03-18=21.325,2026-04-15=21.475,2026-05-19=21.4855,2026-06-17=21.45
@@ -2387,9 +2387,9 @@ date,vix,spx,vvix
 2026-12-08,21.83,7257.08,100.78
 2026-12-09,20.73,7258.07,99.33
 2026-12-10,26.23,7046.57,115.52
-2026-12-11,23.25,7066.17,
+2026-12-11,23.25,7066.17,106.25
 </script>
 
 
 </body></html>
-<!-- grokbot-jobs vix-beta run 20261211T220008Z-bf7f6c -->
+<!-- grokbot-jobs vix-beta run 20261212T133852Z-5b25e5 -->
