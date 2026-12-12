@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-10",
+ "through": "2026-12-11",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -74,20 +74,21 @@
    "index_events_in_lookback": 51,
    "index_releases_in_lookback": 120,
    "mapped_share_impact_weighted": 0.6842,
-   "used": 12,
-   "no_consensus": [],
+   "used": 13,
+   "no_consensus": [
+    {
+     "date": "2026-12-10",
+     "event": "German GfK Consumer Climate",
+     "impact": "L",
+     "narwhal_series": "deu-consumer-confidence/consumer_confidence"
+    }
+   ],
    "no_actual": [
     {
      "date": "2026-12-02",
      "event": "Spanish Unemployment Change",
      "impact": "L",
      "narwhal_series": "esp-employment-statistics/employment_change"
-    },
-    {
-     "date": "2026-12-10",
-     "event": "German GfK Consumer Climate",
-     "impact": "L",
-     "narwhal_series": "deu-consumer-confidence/consumer_confidence"
     }
    ],
    "not_covered_by_narwhal": [
@@ -252,16 +253,28 @@
    "index_events_in_lookback": 23,
    "index_releases_in_lookback": 61,
    "mapped_share_impact_weighted": 0.7403,
-   "used": 2,
-   "no_consensus": [],
-   "no_actual": [
+   "used": 4,
+   "no_consensus": [
     {
      "date": "2026-12-10",
      "event": "GfK Consumer Confidence",
      "impact": "L",
      "narwhal_series": "gbr-consumer-confidence/consumer_confidence"
+    },
+    {
+     "date": "2026-12-11",
+     "event": "GDP m/m",
+     "impact": "H",
+     "narwhal_series": "gbr-gdp/gdp_mom"
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Manufacturing Production m/m",
+     "impact": "L",
+     "narwhal_series": "gbr-industrial-production/manufacturing_production_mom"
     }
    ],
+   "no_actual": [],
    "not_covered_by_narwhal": [
     {
      "event": "Flash Manufacturing PMI",
@@ -304,7 +317,7 @@
    "index_events_in_lookback": 10,
    "index_releases_in_lookback": 30,
    "mapped_share_impact_weighted": 0.7059,
-   "used": 2,
+   "used": 3,
    "no_consensus": [],
    "no_actual": [],
    "not_covered_by_narwhal": [
