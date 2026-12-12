@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-11",
+ "through": "2026-12-12",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -253,7 +253,7 @@
    "index_events_in_lookback": 23,
    "index_releases_in_lookback": 61,
    "mapped_share_impact_weighted": 0.7403,
-   "used": 4,
+   "used": 5,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -266,12 +266,6 @@
      "event": "GDP m/m",
      "impact": "H",
      "narwhal_series": "gbr-gdp/gdp_mom"
-    },
-    {
-     "date": "2026-12-11",
-     "event": "Manufacturing Production m/m",
-     "impact": "L",
-     "narwhal_series": "gbr-industrial-production/manufacturing_production_mom"
     }
    ],
    "no_actual": [],
