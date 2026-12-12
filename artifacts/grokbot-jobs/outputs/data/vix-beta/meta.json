@@ -1,1 +1,1 @@
-{"source": "Cboe VIX/SPX/VVIX daily close files; Cboe delayed index quotes for the 5 PM ET level", "fetchedAt": "2026-12-11T22:00:08Z", "lastRowIntraday": false}
+{"source": "Cboe delayed quotes for VIX, SPX, VVIX and VX futures (refreshed hourly); Cboe daily close and CFE settlement files for history", "fetchedAt": "2026-12-12T13:38:52Z", "lastRowIntraday": false, "contentSha": "504260cac7f1f8c457053018bb3f01f7b2bf2f2f2639bc091709f99b0f2bb7dd"}
