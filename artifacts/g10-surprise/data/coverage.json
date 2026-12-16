@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-14",
+ "through": "2026-12-15",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -19,7 +19,20 @@
      "narwhal_series": "usa-consumer-confidence/consumer_confidence"
     }
    ],
-   "no_actual": [],
+   "no_actual": [
+    {
+     "date": "2026-12-15",
+     "event": "Empire State Manufacturing Index",
+     "impact": "L",
+     "narwhal_series": "usa-empire-state-manufacturing-survey/empire_state_manufacturing"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Flash Services PMI",
+     "impact": "M",
+     "narwhal_series": "usa-services-pmi/services_pmi"
+    }
+   ],
    "not_covered_by_narwhal": [
     {
      "event": "Advance GDP q/q",
@@ -67,7 +80,7 @@
    "index_events_in_lookback": 51,
    "index_releases_in_lookback": 120,
    "mapped_share_impact_weighted": 0.6842,
-   "used": 13,
+   "used": 14,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -82,6 +95,30 @@
      "event": "Spanish Unemployment Change",
      "impact": "L",
      "narwhal_series": "esp-employment-statistics/employment_change"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Flash Services PMI",
+     "impact": "L",
+     "narwhal_series": "emu-services-pmi/services_pmi"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "German Flash Services PMI",
+     "impact": "M",
+     "narwhal_series": "deu-services-pmi/services_pmi"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "German ZEW Economic Sentiment",
+     "impact": "L",
+     "narwhal_series": "deu-economic-sentiment/economic_sentiment_indicator"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "ZEW Economic Sentiment",
+     "impact": "L",
+     "narwhal_series": "emu-zew-survey/zew_economic_sentiment"
     }
    ],
    "not_covered_by_narwhal": [
@@ -259,9 +296,34 @@
      "event": "GDP m/m",
      "impact": "H",
      "narwhal_series": "gbr-gdp/gdp_mom"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Unemployment Rate",
+     "impact": "L",
+     "narwhal_series": "gbr-labour-force-survey/unemployment_rate"
     }
    ],
-   "no_actual": [],
+   "no_actual": [
+    {
+     "date": "2026-12-15",
+     "event": "Claimant Count Change",
+     "impact": "L",
+     "narwhal_series": "gbr-employment-statistics/claimant_count_change"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Flash Services PMI",
+     "impact": "M",
+     "narwhal_series": "gbr-services-pmi/services_pmi"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "HMRC Payrolls Change",
+     "impact": "L",
+     "narwhal_series": "gbr-employment-statistics/payrolled_employees_change"
+    }
+   ],
    "not_covered_by_narwhal": [
     {
      "event": "Flash Manufacturing PMI",
@@ -304,9 +366,16 @@
    "index_events_in_lookback": 10,
    "index_releases_in_lookback": 30,
    "mapped_share_impact_weighted": 0.7059,
-   "used": 4,
+   "used": 5,
    "no_consensus": [],
-   "no_actual": [],
+   "no_actual": [
+    {
+     "date": "2026-12-15",
+     "event": "Housing Starts",
+     "impact": "L",
+     "narwhal_series": "can-housing-starts/housing_starts"
+    }
+   ],
    "not_covered_by_narwhal": [
     {
      "event": "Employment Change",
@@ -359,16 +428,9 @@
    "index_events_in_lookback": 6,
    "index_releases_in_lookback": 17,
    "mapped_share_impact_weighted": 0.8824,
-   "used": 1,
+   "used": 2,
    "no_consensus": [],
-   "no_actual": [
-    {
-     "date": "2026-12-14",
-     "event": "SECO Consumer Climate",
-     "impact": "L",
-     "narwhal_series": "che-consumer-confidence/consumer_confidence"
-    }
-   ],
+   "no_actual": [],
    "not_covered_by_narwhal": [
     {
      "event": "GDP q/q",
