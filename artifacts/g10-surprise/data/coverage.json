@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-16",
+ "through": "2026-12-17",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -10,13 +10,19 @@
    "index_events_in_lookback": 41,
    "index_releases_in_lookback": 124,
    "mapped_share_impact_weighted": 0.8619,
-   "used": 14,
+   "used": 18,
    "no_consensus": [
     {
      "date": "2026-12-09",
      "event": "RCM/TIPP Economic Optimism",
      "impact": "L",
      "narwhal_series": "usa-consumer-confidence/consumer_confidence"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "Housing Starts",
+     "impact": "L",
+     "narwhal_series": "usa-building-permits/housing_starts"
     }
    ],
    "no_actual": [
@@ -27,22 +33,22 @@
      "narwhal_series": "usa-services-pmi/services_pmi"
     },
     {
-     "date": "2026-12-16",
-     "event": "Core Retail Sales m/m",
-     "impact": "H",
-     "narwhal_series": "usa-retail-sales/retail_sales_ex_autos_mom"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "Flash Services PMI",
-     "impact": "M",
-     "narwhal_series": "usa-services-pmi/services_pmi"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "NAHB Housing Market Index",
+     "date": "2026-12-17",
+     "event": "Pending Home Sales m/m",
      "impact": "L",
-     "narwhal_series": "usa-housing-market-index/housing_market_index"
+     "narwhal_series": "usa-pending-home-sales/pending_home_sales_mom"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "Philly Fed Manufacturing Index",
+     "impact": "M",
+     "narwhal_series": "usa-philadelphia-fed-manufacturing-survey/philly_fed_manufacturing"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "Unemployment Claims",
+     "impact": "L",
+     "narwhal_series": "usa-jobless-claims/initial_claims"
     }
    ],
    "not_covered_by_narwhal": [
@@ -92,7 +98,7 @@
    "index_events_in_lookback": 51,
    "index_releases_in_lookback": 120,
    "mapped_share_impact_weighted": 0.6842,
-   "used": 16,
+   "used": 19,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -121,22 +127,10 @@
      "narwhal_series": "deu-services-pmi/services_pmi"
     },
     {
-     "date": "2026-12-16",
-     "event": "Flash Services PMI",
+     "date": "2026-12-17",
+     "event": "German ifo Business Climate",
      "impact": "L",
-     "narwhal_series": "emu-services-pmi/services_pmi"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "French Flash Services PMI",
-     "impact": "M",
-     "narwhal_series": "fra-services-pmi/services_pmi"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "German Flash Services PMI",
-     "impact": "M",
-     "narwhal_series": "deu-services-pmi/services_pmi"
+     "narwhal_series": "deu-ifo-business-climate/ifo_business_climate"
     }
    ],
    "not_covered_by_narwhal": [
@@ -308,7 +302,7 @@
    "index_events_in_lookback": 23,
    "index_releases_in_lookback": 61,
    "mapped_share_impact_weighted": 0.7403,
-   "used": 8,
+   "used": 9,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -326,12 +320,6 @@
    "no_actual": [
     {
      "date": "2026-12-15",
-     "event": "Flash Services PMI",
-     "impact": "M",
-     "narwhal_series": "gbr-services-pmi/services_pmi"
-    },
-    {
-     "date": "2026-12-16",
      "event": "Flash Services PMI",
      "impact": "M",
      "narwhal_series": "gbr-services-pmi/services_pmi"
@@ -411,7 +399,7 @@
    "index_events_in_lookback": 6,
    "index_releases_in_lookback": 14,
    "mapped_share_impact_weighted": 0.6923,
-   "used": 0,
+   "used": 2,
    "no_consensus": [],
    "no_actual": [],
    "not_covered_by_narwhal": [
