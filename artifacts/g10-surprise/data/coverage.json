@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-17",
+ "through": "2026-12-18",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -10,19 +10,13 @@
    "index_events_in_lookback": 41,
    "index_releases_in_lookback": 124,
    "mapped_share_impact_weighted": 0.8619,
-   "used": 18,
+   "used": 22,
    "no_consensus": [
     {
      "date": "2026-12-09",
      "event": "RCM/TIPP Economic Optimism",
      "impact": "L",
      "narwhal_series": "usa-consumer-confidence/consumer_confidence"
-    },
-    {
-     "date": "2026-12-17",
-     "event": "Housing Starts",
-     "impact": "L",
-     "narwhal_series": "usa-building-permits/housing_starts"
     }
    ],
    "no_actual": [
@@ -33,22 +27,16 @@
      "narwhal_series": "usa-services-pmi/services_pmi"
     },
     {
-     "date": "2026-12-17",
-     "event": "Pending Home Sales m/m",
+     "date": "2026-12-18",
+     "event": "CB Leading Index m/m",
      "impact": "L",
-     "narwhal_series": "usa-pending-home-sales/pending_home_sales_mom"
+     "narwhal_series": "usa-leading-indicators/leading_index_mom"
     },
     {
-     "date": "2026-12-17",
-     "event": "Philly Fed Manufacturing Index",
+     "date": "2026-12-18",
+     "event": "Revised UoM Consumer Sentiment",
      "impact": "M",
-     "narwhal_series": "usa-philadelphia-fed-manufacturing-survey/philly_fed_manufacturing"
-    },
-    {
-     "date": "2026-12-17",
-     "event": "Unemployment Claims",
-     "impact": "L",
-     "narwhal_series": "usa-jobless-claims/initial_claims"
+     "narwhal_series": "usa-consumer-confidence/consumer_sentiment_michigan"
     }
    ],
    "not_covered_by_narwhal": [
@@ -98,7 +86,7 @@
    "index_events_in_lookback": 51,
    "index_releases_in_lookback": 120,
    "mapped_share_impact_weighted": 0.6842,
-   "used": 19,
+   "used": 20,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -127,10 +115,10 @@
      "narwhal_series": "deu-services-pmi/services_pmi"
     },
     {
-     "date": "2026-12-17",
-     "event": "German ifo Business Climate",
+     "date": "2026-12-18",
+     "event": "German GfK Consumer Climate",
      "impact": "L",
-     "narwhal_series": "deu-ifo-business-climate/ifo_business_climate"
+     "narwhal_series": "deu-consumer-confidence/consumer_confidence"
     }
    ],
    "not_covered_by_narwhal": [
@@ -302,7 +290,7 @@
    "index_events_in_lookback": 23,
    "index_releases_in_lookback": 61,
    "mapped_share_impact_weighted": 0.7403,
-   "used": 9,
+   "used": 10,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -315,6 +303,12 @@
      "event": "GDP m/m",
      "impact": "H",
      "narwhal_series": "gbr-gdp/gdp_mom"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Retail Sales m/m",
+     "impact": "M",
+     "narwhal_series": "gbr-retail-sales/retail_sales_volume_mom"
     }
    ],
    "no_actual": [
@@ -323,6 +317,18 @@
      "event": "Flash Services PMI",
      "impact": "M",
      "narwhal_series": "gbr-services-pmi/services_pmi"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "CBI Industrial Order Expectations",
+     "impact": "L",
+     "narwhal_series": "gbr-cbi-survey/cbi_industrial_trends_orders"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "CBI Realized Sales",
+     "impact": "L",
+     "narwhal_series": "gbr-cbi-survey/cbi_distributive_trades"
     }
    ],
    "not_covered_by_narwhal": [
