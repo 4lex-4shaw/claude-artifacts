@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-20",
+ "through": "2026-12-21",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -74,7 +74,7 @@
    "index_events_in_lookback": 51,
    "index_releases_in_lookback": 120,
    "mapped_share_impact_weighted": 0.6842,
-   "used": 21,
+   "used": 22,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -305,6 +305,12 @@
      "event": "CBI Industrial Order Expectations",
      "impact": "L",
      "narwhal_series": "gbr-cbi-survey/cbi_industrial_trends_orders"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "CBI Realized Sales",
+     "impact": "L",
+     "narwhal_series": "gbr-cbi-survey/cbi_distributive_trades"
     }
    ],
    "not_covered_by_narwhal": [
