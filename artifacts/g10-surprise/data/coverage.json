@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-21",
+ "through": "2026-12-22",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -10,7 +10,7 @@
    "index_events_in_lookback": 41,
    "index_releases_in_lookback": 124,
    "mapped_share_impact_weighted": 0.8619,
-   "used": 24,
+   "used": 25,
    "no_consensus": [
     {
      "date": "2026-12-09",
@@ -25,6 +25,12 @@
      "event": "Flash Services PMI",
      "impact": "M",
      "narwhal_series": "usa-services-pmi/services_pmi"
+    },
+    {
+     "date": "2026-12-22",
+     "event": "CB Consumer Confidence",
+     "impact": "M",
+     "narwhal_series": "usa-consumer-confidence/consumer_confidence_index"
     }
    ],
    "not_covered_by_narwhal": [
@@ -272,7 +278,7 @@
    "index_events_in_lookback": 23,
    "index_releases_in_lookback": 61,
    "mapped_share_impact_weighted": 0.7403,
-   "used": 12,
+   "used": 14,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -305,12 +311,6 @@
      "event": "CBI Industrial Order Expectations",
      "impact": "L",
      "narwhal_series": "gbr-cbi-survey/cbi_industrial_trends_orders"
-    },
-    {
-     "date": "2026-12-21",
-     "event": "CBI Realized Sales",
-     "impact": "L",
-     "narwhal_series": "gbr-cbi-survey/cbi_distributive_trades"
     }
    ],
    "not_covered_by_narwhal": [
