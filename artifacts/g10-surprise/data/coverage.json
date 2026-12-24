@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-22",
+ "through": "2026-12-23",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -10,7 +10,7 @@
    "index_events_in_lookback": 41,
    "index_releases_in_lookback": 124,
    "mapped_share_impact_weighted": 0.8619,
-   "used": 25,
+   "used": 30,
    "no_consensus": [
     {
      "date": "2026-12-09",
@@ -27,10 +27,10 @@
      "narwhal_series": "usa-services-pmi/services_pmi"
     },
     {
-     "date": "2026-12-22",
-     "event": "CB Consumer Confidence",
-     "impact": "M",
-     "narwhal_series": "usa-consumer-confidence/consumer_confidence_index"
+     "date": "2026-12-23",
+     "event": "Core Durable Goods Orders m/m",
+     "impact": "L",
+     "narwhal_series": "usa-durable-goods-orders/durable_goods_orders_ex_transport_mom"
     }
    ],
    "not_covered_by_narwhal": [
@@ -80,7 +80,7 @@
    "index_events_in_lookback": 51,
    "index_releases_in_lookback": 120,
    "mapped_share_impact_weighted": 0.6842,
-   "used": 22,
+   "used": 23,
    "no_consensus": [
     {
      "date": "2026-12-10",
@@ -355,16 +355,16 @@
    "index_events_in_lookback": 10,
    "index_releases_in_lookback": 30,
    "mapped_share_impact_weighted": 0.7059,
-   "used": 5,
-   "no_consensus": [],
-   "no_actual": [
+   "used": 6,
+   "no_consensus": [
     {
-     "date": "2026-12-15",
-     "event": "Housing Starts",
-     "impact": "L",
-     "narwhal_series": "can-housing-starts/housing_starts"
+     "date": "2026-12-23",
+     "event": "GDP m/m",
+     "impact": "H",
+     "narwhal_series": "can-gdp-by-industry/gdp_mom"
     }
    ],
+   "no_actual": [],
    "not_covered_by_narwhal": [
     {
      "event": "Employment Change",
