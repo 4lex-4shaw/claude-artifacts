@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-23",
+ "through": "2026-12-24",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -10,7 +10,7 @@
    "index_events_in_lookback": 41,
    "index_releases_in_lookback": 124,
    "mapped_share_impact_weighted": 0.8619,
-   "used": 30,
+   "used": 31,
    "no_consensus": [
     {
      "date": "2026-12-09",
@@ -25,12 +25,6 @@
      "event": "Flash Services PMI",
      "impact": "M",
      "narwhal_series": "usa-services-pmi/services_pmi"
-    },
-    {
-     "date": "2026-12-23",
-     "event": "Core Durable Goods Orders m/m",
-     "impact": "L",
-     "narwhal_series": "usa-durable-goods-orders/durable_goods_orders_ex_transport_mom"
     }
    ],
    "not_covered_by_narwhal": [
