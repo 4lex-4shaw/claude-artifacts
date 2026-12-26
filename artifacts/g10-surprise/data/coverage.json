@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-24",
+ "through": "2026-12-25",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -195,7 +195,7 @@
    "index_events_in_lookback": 19,
    "index_releases_in_lookback": 44,
    "mapped_share_impact_weighted": 0.4545,
-   "used": 3,
+   "used": 5,
    "no_consensus": [
     {
      "date": "2026-12-15",
