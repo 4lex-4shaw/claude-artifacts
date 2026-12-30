@@ -3496,3 +3496,17 @@
 {"bridged":186726919,"chain":"Monad","circ":456241742,"date":1798588800,"fetched_at_utc":"2026-12-30T06:31:26Z","minted":269514824,"revision":false,"run_id":"20261230T063056Z-cfda56"}
 {"bridged":724302330,"chain":"Plasma","circ":736297980,"date":1798588800,"fetched_at_utc":"2026-12-30T06:31:26Z","minted":11995674,"revision":false,"run_id":"20261230T063056Z-cfda56"}
 {"bridged":0,"chain":"XRPL","circ":756699872,"date":1798588800,"fetched_at_utc":"2026-12-30T06:31:26Z","minted":756699872,"revision":false,"run_id":"20261230T063056Z-cfda56"}
+{"bridged":3503195,"chain":"Ethereum","circ":130961124827,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":149873641218,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":413238782,"chain":"Solana","circ":12799555491,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":12387778904,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":443865012,"chain":"Avalanche","circ":989230493,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":546204123,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":130076636,"chain":"Hyperliquid L1","circ":5652079037,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":5528523795,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":384660994,"chain":"Robinhood Chain","circ":968350595,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":583689601,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":284470362,"chain":"Base","circ":5061085055,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":4776619240,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":10888827433,"chain":"BSC","circ":13583711765,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":2835018066,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":41633195,"chain":"Tempo","circ":1103999144,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":1062365949,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":398378564,"chain":"OP Mainnet","circ":550999174,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":152620610,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":19166975,"chain":"Berachain","circ":26095196,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":6928221,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":66529,"chain":"BOB","circ":1420405,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":1353876,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":186716809,"chain":"Monad","circ":456216394,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":269499585,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":724255727,"chain":"Plasma","circ":736250848,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":11995145,"revision":true,"run_id":"20261230T082938Z-72f04c"}
+{"bridged":0,"chain":"XRPL","circ":756658893,"date":1798588800,"fetched_at_utc":"2026-12-30T08:29:47Z","minted":756658893,"revision":true,"run_id":"20261230T082938Z-72f04c"}
