@@ -1,6 +1,6 @@
 {
  "partial_from": "2026-12-02",
- "through": "2026-12-29",
+ "through": "2026-12-30",
  "newfac_through": "2026-12-01",
  "lookback_days": 90,
  "lookback_from": "2026-09-02",
@@ -25,6 +25,12 @@
      "event": "Flash Services PMI",
      "impact": "M",
      "narwhal_series": "usa-services-pmi/services_pmi"
+    },
+    {
+     "date": "2026-12-30",
+     "event": "Chicago PMI",
+     "impact": "L",
+     "narwhal_series": "usa-chicago-pmi/chicago_pmi"
     }
    ],
    "not_covered_by_narwhal": [
@@ -413,7 +419,14 @@
    "mapped_share_impact_weighted": 0.8824,
    "used": 2,
    "no_consensus": [],
-   "no_actual": [],
+   "no_actual": [
+    {
+     "date": "2026-12-30",
+     "event": "KOF Economic Barometer",
+     "impact": "L",
+     "narwhal_series": "che-kof-leading-indicator/kof_leading_indicator"
+    }
+   ],
    "not_covered_by_narwhal": [
     {
      "event": "GDP q/q",
