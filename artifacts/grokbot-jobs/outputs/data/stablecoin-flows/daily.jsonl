@@ -3578,3 +3578,581 @@
 {"bridged":186703639,"chain":"Monad","circ":454229699,"date":1798675200,"fetched_at_utc":"2026-12-31T06:30:08Z","minted":267526060,"revision":false,"run_id":"20261231T063001Z-0908c3"}
 {"bridged":728722591,"chain":"Plasma","circ":740637455,"date":1798675200,"fetched_at_utc":"2026-12-31T06:30:08Z","minted":11914887,"revision":false,"run_id":"20261231T063001Z-0908c3"}
 {"bridged":0,"chain":"XRPL","circ":759782754,"date":1798675200,"fetched_at_utc":"2026-12-31T06:30:08Z","minted":759782754,"revision":false,"run_id":"20261231T063001Z-0908c3"}
+{"bridged":2347619,"chain":"Ethereum","circ":144100261277,"date":1790553600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":164378382951,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2337100,"chain":"Ethereum","circ":143801230791,"date":1790640000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163991280797,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2334646,"chain":"Ethereum","circ":143812642646,"date":1790726400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163805310585,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2316897,"chain":"Ethereum","circ":143741635170,"date":1790812800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163687583578,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2304361,"chain":"Ethereum","circ":143735019671,"date":1790899200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163661518533,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2277436,"chain":"Ethereum","circ":143429967763,"date":1790985600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163370915731,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2272962,"chain":"Ethereum","circ":143593867443,"date":1791072000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163565570692,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2275650,"chain":"Ethereum","circ":143789193012,"date":1791158400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163792164087,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2275626,"chain":"Ethereum","circ":143941012373,"date":1791244800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163975774206,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2300626,"chain":"Ethereum","circ":144248807444,"date":1791331200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":164270279633,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2356462,"chain":"Ethereum","circ":144249853432,"date":1791417600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":164226597463,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2295009,"chain":"Ethereum","circ":143985268349,"date":1791504000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163863508725,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2281528,"chain":"Ethereum","circ":142701669337,"date":1791590400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162646715463,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2284595,"chain":"Ethereum","circ":142845471189,"date":1791676800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162805169123,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2280243,"chain":"Ethereum","circ":143124866604,"date":1791763200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163137388974,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2288468,"chain":"Ethereum","circ":143243231338,"date":1791849600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163155594858,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2272841,"chain":"Ethereum","circ":143387278889,"date":1791936000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163139843178,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2274266,"chain":"Ethereum","circ":143204977559,"date":1792022400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162934606238,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2112470,"chain":"Ethereum","circ":143143339498,"date":1792108800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162714301971,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1843309,"chain":"Ethereum","circ":143146101374,"date":1792195200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162642050227,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1843936,"chain":"Ethereum","circ":143018599432,"date":1792281600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162497001658,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1871834,"chain":"Ethereum","circ":143176974071,"date":1792368000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162653294533,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1862311,"chain":"Ethereum","circ":142489144721,"date":1792454400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":161944854660,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1863186,"chain":"Ethereum","circ":142322665985,"date":1792540800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":161783266474,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1847228,"chain":"Ethereum","circ":142425836410,"date":1792627200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":161894188395,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1853210,"chain":"Ethereum","circ":142603035872,"date":1792713600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162000834739,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1853498,"chain":"Ethereum","circ":142332906285,"date":1792800000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":161679477575,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1854830,"chain":"Ethereum","circ":142125958454,"date":1792886400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":161498841649,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1874528,"chain":"Ethereum","circ":141936129812,"date":1792972800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":161301122800,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1879059,"chain":"Ethereum","circ":141391406584,"date":1793059200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":160684014330,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1876480,"chain":"Ethereum","circ":141441945355,"date":1793145600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":160688514581,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1875614,"chain":"Ethereum","circ":140748080289,"date":1793232000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":159913817489,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":1996282,"chain":"Ethereum","circ":140274384382,"date":1793318400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":159361195134,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2310655,"chain":"Ethereum","circ":140052589670,"date":1793404800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":159125469336,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2460955,"chain":"Ethereum","circ":139651079222,"date":1793491200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":158666404887,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2449292,"chain":"Ethereum","circ":139104522184,"date":1793577600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":158083716941,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2880133,"chain":"Ethereum","circ":138137644744,"date":1793664000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":157167319392,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":2892335,"chain":"Ethereum","circ":137015752430,"date":1793750400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":156146389645,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3151347,"chain":"Ethereum","circ":136169038030,"date":1793836800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":155295799731,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3158550,"chain":"Ethereum","circ":135711293926,"date":1793923200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":154847979001,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3313599,"chain":"Ethereum","circ":134604328090,"date":1794009600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153765582102,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3411503,"chain":"Ethereum","circ":134493545898,"date":1794096000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153606099362,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3433696,"chain":"Ethereum","circ":134477677381,"date":1794182400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153442018006,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3460501,"chain":"Ethereum","circ":133926186048,"date":1794268800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":152954802880,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3870110,"chain":"Ethereum","circ":132890584680,"date":1794355200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":151972943827,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3869279,"chain":"Ethereum","circ":132512490222,"date":1794441600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":151596115466,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3827089,"chain":"Ethereum","circ":131675200453,"date":1794528000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150775683502,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3774427,"chain":"Ethereum","circ":131289404522,"date":1794614400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150524420081,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3768972,"chain":"Ethereum","circ":131810044223,"date":1794700800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150594052505,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3763557,"chain":"Ethereum","circ":131545075953,"date":1794787200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150336124053,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3763294,"chain":"Ethereum","circ":131160510873,"date":1794873600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149980324788,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3860799,"chain":"Ethereum","circ":131346227850,"date":1794960000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150145214749,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3790095,"chain":"Ethereum","circ":131075705331,"date":1795046400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150158021936,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3671640,"chain":"Ethereum","circ":128913333709,"date":1795132800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147953558603,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3634830,"chain":"Ethereum","circ":128554360968,"date":1795219200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147477789836,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3567585,"chain":"Ethereum","circ":128352519944,"date":1795305600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147194721947,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3590093,"chain":"Ethereum","circ":128401567681,"date":1795392000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147275807343,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3684962,"chain":"Ethereum","circ":128548024945,"date":1795478400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147384457362,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3664638,"chain":"Ethereum","circ":128130593530,"date":1795564800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146994703465,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3746734,"chain":"Ethereum","circ":128202975532,"date":1795651200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147043974987,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3654123,"chain":"Ethereum","circ":128643458204,"date":1795737600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147401245889,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3615086,"chain":"Ethereum","circ":128694318488,"date":1795824000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147205046449,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3589489,"chain":"Ethereum","circ":128273741220,"date":1795910400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146835031243,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3587588,"chain":"Ethereum","circ":128135220077,"date":1795996800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146718263453,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3573438,"chain":"Ethereum","circ":127601941780,"date":1796083200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146244684214,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3506745,"chain":"Ethereum","circ":128329397482,"date":1796169600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146928242836,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3572498,"chain":"Ethereum","circ":128062049368,"date":1796256000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146807590201,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3586953,"chain":"Ethereum","circ":128322081304,"date":1796342400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147126166047,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3523004,"chain":"Ethereum","circ":128051722050,"date":1796428800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146861090912,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3535380,"chain":"Ethereum","circ":127307728244,"date":1796515200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146129335656,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3544430,"chain":"Ethereum","circ":127843543108,"date":1796601600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146548876208,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3510554,"chain":"Ethereum","circ":128390161787,"date":1796688000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147037609563,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3510361,"chain":"Ethereum","circ":128809643318,"date":1796774400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147467617195,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3501302,"chain":"Ethereum","circ":129012563126,"date":1796860800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147695139519,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3485585,"chain":"Ethereum","circ":129217350708,"date":1796947200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147973765374,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3482801,"chain":"Ethereum","circ":129581629254,"date":1797033600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148375289349,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3476442,"chain":"Ethereum","circ":129768517114,"date":1797120000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148573627598,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3473344,"chain":"Ethereum","circ":129727217631,"date":1797206400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148567934351,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3477219,"chain":"Ethereum","circ":129833696746,"date":1797292800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148655825189,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3451357,"chain":"Ethereum","circ":129590164483,"date":1797379200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148394283162,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3423965,"chain":"Ethereum","circ":130143636513,"date":1797465600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148946071244,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3556634,"chain":"Ethereum","circ":130240057609,"date":1797552000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148924490277,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3519651,"chain":"Ethereum","circ":130115002727,"date":1797638400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148830020512,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3515977,"chain":"Ethereum","circ":130326197355,"date":1797724800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149062743963,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3513939,"chain":"Ethereum","circ":130521263171,"date":1797811200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149301902053,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3519755,"chain":"Ethereum","circ":130281869164,"date":1797897600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149055425613,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3519914,"chain":"Ethereum","circ":130240446787,"date":1797984000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149040038403,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3524756,"chain":"Ethereum","circ":129855362942,"date":1798070400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148706737489,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3523750,"chain":"Ethereum","circ":130189185536,"date":1798156800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149264013773,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3515889,"chain":"Ethereum","circ":130557397265,"date":1798243200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149596951358,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3516145,"chain":"Ethereum","circ":130637480501,"date":1798329600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149676775004,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3517811,"chain":"Ethereum","circ":130864289830,"date":1798416000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149834163850,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3515706,"chain":"Ethereum","circ":131103498441,"date":1798502400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150032718850,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3500131,"chain":"Ethereum","circ":130937236351,"date":1798588800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149849828771,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":3502374,"chain":"Ethereum","circ":131456711620,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150341862446,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":494971310,"chain":"Solana","circ":15493195011,"date":1790553600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14999069430,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":489602457,"chain":"Solana","circ":15451102086,"date":1790640000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14962345065,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":484391453,"chain":"Solana","circ":15277379242,"date":1790726400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14793833144,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":481411196,"chain":"Solana","circ":15193543762,"date":1790812800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14712977738,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":500167303,"chain":"Solana","circ":15371749071,"date":1790899200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14872427010,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":493466859,"chain":"Solana","circ":15740163842,"date":1790985600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":15247542219,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":507315244,"chain":"Solana","circ":15671804082,"date":1791072000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":15165334067,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":505408360,"chain":"Solana","circ":15675135319,"date":1791158400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":15170572217,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":539478188,"chain":"Solana","circ":15837933512,"date":1791244800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":15299300536,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":576117630,"chain":"Solana","circ":15694334681,"date":1791331200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":15119062054,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":552083760,"chain":"Solana","circ":15422818158,"date":1791417600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14871579277,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":530547153,"chain":"Solana","circ":15239642343,"date":1791504000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14709940122,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":530952385,"chain":"Solana","circ":15241413041,"date":1791590400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14711303563,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":526602252,"chain":"Solana","circ":15219846543,"date":1791676800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14694086962,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":517938747,"chain":"Solana","circ":15130051188,"date":1791763200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14612955101,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":503099392,"chain":"Solana","circ":15060280002,"date":1791849600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14558023389,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":487785971,"chain":"Solana","circ":15357281228,"date":1791936000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14870338602,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":499995423,"chain":"Solana","circ":15098527789,"date":1792022400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14599376371,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":476564745,"chain":"Solana","circ":15273552442,"date":1792108800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14797831657,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":455184142,"chain":"Solana","circ":15070794386,"date":1792195200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14616454219,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":442078647,"chain":"Solana","circ":14939229180,"date":1792281600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14497994563,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":440406494,"chain":"Solana","circ":14880558447,"date":1792368000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14440996026,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":423978686,"chain":"Solana","circ":14956120155,"date":1792454400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14532985475,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":423319311,"chain":"Solana","circ":15049909210,"date":1792540800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14627433804,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413356828,"chain":"Solana","circ":15193625247,"date":1792627200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14781112190,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":393447916,"chain":"Solana","circ":14993927846,"date":1792713600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14601323886,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":361264868,"chain":"Solana","circ":14952395573,"date":1792800000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14591974560,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":352627012,"chain":"Solana","circ":14959178960,"date":1792886400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14607395799,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":352141343,"chain":"Solana","circ":14900284371,"date":1792972800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14548986618,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":351603041,"chain":"Solana","circ":14801930793,"date":1793059200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14451171404,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":351090054,"chain":"Solana","circ":14832506775,"date":1793145600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14482260555,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":348956830,"chain":"Solana","circ":14724130931,"date":1793232000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14376017486,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":350750777,"chain":"Solana","circ":14546623208,"date":1793318400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14196716709,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":350099430,"chain":"Solana","circ":14607242472,"date":1793404800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14257987591,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":348055197,"chain":"Solana","circ":14611496352,"date":1793491200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14264285413,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":347050495,"chain":"Solana","circ":14541302165,"date":1793577600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14195095708,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":347600720,"chain":"Solana","circ":14606663944,"date":1793664000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14259907467,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":330781981,"chain":"Solana","circ":14266396044,"date":1793750400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13936459051,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":329635974,"chain":"Solana","circ":14631245343,"date":1793836800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14302454835,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":330774629,"chain":"Solana","circ":14379240411,"date":1793923200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14049311640,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":327495335,"chain":"Solana","circ":14428714807,"date":1794009600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14102065376,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":323369617,"chain":"Solana","circ":14522286067,"date":1794096000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14199921699,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":321612388,"chain":"Solana","circ":14440180673,"date":1794182400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":14119573494,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":320044128,"chain":"Solana","circ":14260966629,"date":1794268800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13941927825,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":316482282,"chain":"Solana","circ":14214305963,"date":1794355200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13898828981,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":312129374,"chain":"Solana","circ":14145838720,"date":1794441600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13834714656,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":310863310,"chain":"Solana","circ":14292182179,"date":1794528000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13982324176,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":307871033,"chain":"Solana","circ":14140257577,"date":1794614400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13833391755,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":305925081,"chain":"Solana","circ":14138662621,"date":1794700800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13833741220,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":306201299,"chain":"Solana","circ":14254073477,"date":1794787200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13948873230,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":311707160,"chain":"Solana","circ":14250726885,"date":1794873600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13940645749,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":302689558,"chain":"Solana","circ":13885443519,"date":1794960000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13584376316,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":302047296,"chain":"Solana","circ":12970474804,"date":1795046400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12670048307,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":299520923,"chain":"Solana","circ":13368516390,"date":1795132800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13070614076,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":287252835,"chain":"Solana","circ":13175787117,"date":1795219200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12890152605,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":287634253,"chain":"Solana","circ":13281812361,"date":1795305600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12995796244,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":287444092,"chain":"Solana","circ":13324809925,"date":1795392000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13038984137,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":277283110,"chain":"Solana","circ":13806948500,"date":1795478400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13531283817,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":277166224,"chain":"Solana","circ":13434946193,"date":1795564800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13159398156,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":276896421,"chain":"Solana","circ":13252721274,"date":1795651200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12977441975,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":276853640,"chain":"Solana","circ":12607942057,"date":1795737600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12332706363,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":276229606,"chain":"Solana","circ":13304199467,"date":1795824000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13029582697,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":276208510,"chain":"Solana","circ":13122981496,"date":1795910400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12848384232,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":279339890,"chain":"Solana","circ":12800236819,"date":1795996800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12522496990,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":283727672,"chain":"Solana","circ":12595364203,"date":1796083200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12313227622,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":283274682,"chain":"Solana","circ":12766004614,"date":1796169600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12484320869,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":417949351,"chain":"Solana","circ":12711564337,"date":1796256000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12295131380,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":436655850,"chain":"Solana","circ":12484198589,"date":1796342400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12049054838,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":437931485,"chain":"Solana","circ":12329360350,"date":1796428800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":11892940557,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":437772915,"chain":"Solana","circ":12237733234,"date":1796515200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":11801463721,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":437431682,"chain":"Solana","circ":12358667211,"date":1796601600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":11922737139,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":437814933,"chain":"Solana","circ":13310074144,"date":1796688000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12873760587,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":436849736,"chain":"Solana","circ":13407814350,"date":1796774400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12972468565,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":435918034,"chain":"Solana","circ":13620032946,"date":1796860800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":13185618997,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":436055315,"chain":"Solana","circ":13172331122,"date":1796947200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12737778560,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":435660800,"chain":"Solana","circ":13204550943,"date":1797033600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12770392587,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":435220535,"chain":"Solana","circ":13249462495,"date":1797120000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12815745151,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":435513735,"chain":"Solana","circ":13262433594,"date":1797206400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12828420376,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":435581329,"chain":"Solana","circ":13094007351,"date":1797292800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12659926503,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":435971816,"chain":"Solana","circ":13082550174,"date":1797379200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12648081437,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":436151406,"chain":"Solana","circ":13043095189,"date":1797465600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12608446243,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413604715,"chain":"Solana","circ":13011342306,"date":1797552000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12599239238,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413398205,"chain":"Solana","circ":12872919006,"date":1797638400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12461022563,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413214642,"chain":"Solana","circ":12872249186,"date":1797724800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12460536988,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413271959,"chain":"Solana","circ":12748717738,"date":1797811200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12336948193,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":414177222,"chain":"Solana","circ":12731402225,"date":1797897600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12318727401,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":414066617,"chain":"Solana","circ":12771521743,"date":1797984000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12358957438,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413380503,"chain":"Solana","circ":12651650880,"date":1798070400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12239772671,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413175169,"chain":"Solana","circ":12792906535,"date":1798156800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12381193876,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413127775,"chain":"Solana","circ":12646128057,"date":1798243200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12234462701,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413047201,"chain":"Solana","circ":12731363704,"date":1798329600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12319778956,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413068321,"chain":"Solana","circ":12624699360,"date":1798416000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12213093404,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413161268,"chain":"Solana","circ":12698712922,"date":1798502400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12287013717,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413240285,"chain":"Solana","circ":12799125470,"date":1798588800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12387347422,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":412998774,"chain":"Solana","circ":12585182462,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":12173645380,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70147507,"chain":"Avalanche","circ":1018377751,"date":1790553600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":949560168,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70173516,"chain":"Avalanche","circ":1033201495,"date":1790640000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":964359592,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70463265,"chain":"Avalanche","circ":1036122361,"date":1790726400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":967013709,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70786241,"chain":"Avalanche","circ":1028890426,"date":1790812800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":959462443,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70614105,"chain":"Avalanche","circ":1037063122,"date":1790899200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":967858835,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70769652,"chain":"Avalanche","circ":1033876926,"date":1790985600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":964521643,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70817963,"chain":"Avalanche","circ":1034009156,"date":1791072000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":964647131,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70859338,"chain":"Avalanche","circ":1028109124,"date":1791158400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":958711718,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70951818,"chain":"Avalanche","circ":1036532917,"date":1791244800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":967091593,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70853557,"chain":"Avalanche","circ":1056676961,"date":1791331200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":987390616,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":69229744,"chain":"Avalanche","circ":964798089,"date":1791417600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":896924769,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":69236351,"chain":"Avalanche","circ":961658934,"date":1791504000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":893834120,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":69892734,"chain":"Avalanche","circ":984279823,"date":1791590400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":915797328,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":69609994,"chain":"Avalanche","circ":979111361,"date":1791676800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":911209171,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":70815220,"chain":"Avalanche","circ":919873026,"date":1791763200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":850760557,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":71351676,"chain":"Avalanche","circ":921447630,"date":1791849600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":851805628,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":71605890,"chain":"Avalanche","circ":927056307,"date":1791936000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":856990945,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":71342363,"chain":"Avalanche","circ":951715181,"date":1792022400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":881438268,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":71706271,"chain":"Avalanche","circ":963319917,"date":1792108800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":892697051,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":71929264,"chain":"Avalanche","circ":932143184,"date":1792195200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":861552756,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":71875832,"chain":"Avalanche","circ":931924908,"date":1792281600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":861399467,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":72070049,"chain":"Avalanche","circ":878374299,"date":1792368000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":807993915,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":72213138,"chain":"Avalanche","circ":895478382,"date":1792454400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":824905158,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":72416163,"chain":"Avalanche","circ":909285577,"date":1792540800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":838477982,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":72787092,"chain":"Avalanche","circ":988138509,"date":1792627200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":916952077,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":72612593,"chain":"Avalanche","circ":929800591,"date":1792713600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":858801607,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":72799298,"chain":"Avalanche","circ":934149283,"date":1792800000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":862992815,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":73324082,"chain":"Avalanche","circ":927801190,"date":1792886400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":856085850,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":73415495,"chain":"Avalanche","circ":924744136,"date":1792972800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":852939241,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":74013699,"chain":"Avalanche","circ":926814038,"date":1793059200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":854410714,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":82967939,"chain":"Avalanche","circ":951296400,"date":1793145600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":869939556,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":84792890,"chain":"Avalanche","circ":940135066,"date":1793232000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":856952979,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":88251728,"chain":"Avalanche","circ":943235486,"date":1793318400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":856595102,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":86903677,"chain":"Avalanche","circ":929385940,"date":1793404800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":844092553,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":84514454,"chain":"Avalanche","circ":901063623,"date":1793491200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":817944651,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":95745253,"chain":"Avalanche","circ":925951949,"date":1793577600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":831612967,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":129857913,"chain":"Avalanche","circ":938292356,"date":1793664000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":809844254,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":129556833,"chain":"Avalanche","circ":926812218,"date":1793750400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":798666763,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":130943865,"chain":"Avalanche","circ":839093963,"date":1793836800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":709511084,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":130668899,"chain":"Avalanche","circ":777743965,"date":1793923200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":648453209,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":141105256,"chain":"Avalanche","circ":893402995,"date":1794009600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":753674942,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":141551751,"chain":"Avalanche","circ":883897455,"date":1794096000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":743688021,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":163823182,"chain":"Avalanche","circ":897120677,"date":1794182400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":734677336,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":164007205,"chain":"Avalanche","circ":894026733,"date":1794268800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":731502614,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":164442606,"chain":"Avalanche","circ":898477724,"date":1794355200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":735521173,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":165300760,"chain":"Avalanche","circ":899895734,"date":1794441600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":735963487,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":165564730,"chain":"Avalanche","circ":891201537,"date":1794528000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":726915371,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":165362444,"chain":"Avalanche","circ":805955829,"date":1794614400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":641921988,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":165480366,"chain":"Avalanche","circ":799810544,"date":1794700800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":635747075,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":165193065,"chain":"Avalanche","circ":802321119,"date":1794787200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":638385378,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":180249865,"chain":"Avalanche","circ":792046671,"date":1794873600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":613143157,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":181470552,"chain":"Avalanche","circ":773855725,"date":1794960000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":593726574,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":181798182,"chain":"Avalanche","circ":778994514,"date":1795046400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":598538591,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":181718795,"chain":"Avalanche","circ":885784394,"date":1795132800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":705428647,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":182199675,"chain":"Avalanche","circ":890179245,"date":1795219200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":709344452,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":181675416,"chain":"Avalanche","circ":867492629,"date":1795305600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":687181247,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":181634661,"chain":"Avalanche","circ":865677438,"date":1795392000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":685407342,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":191946062,"chain":"Avalanche","circ":861394461,"date":1795478400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":670812151,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":192544143,"chain":"Avalanche","circ":872075488,"date":1795564800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":680816902,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":193442319,"chain":"Avalanche","circ":827695520,"date":1795651200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":635555903,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":194130574,"chain":"Avalanche","circ":827539288,"date":1795737600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":634581892,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":194875241,"chain":"Avalanche","circ":831689990,"date":1795824000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":637783733,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":194098731,"chain":"Avalanche","circ":833976624,"date":1795910400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":640847486,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":194093658,"chain":"Avalanche","circ":1030066590,"date":1795996800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":837058997,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":195198261,"chain":"Avalanche","circ":970603333,"date":1796083200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":776398259,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":196356940,"chain":"Avalanche","circ":960231865,"date":1796169600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":764869318,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":200219411,"chain":"Avalanche","circ":958509812,"date":1796256000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":759329335,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":204251225,"chain":"Avalanche","circ":845371049,"date":1796342400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":642064284,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":207642975,"chain":"Avalanche","circ":868658913,"date":1796428800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":661929042,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":272871270,"chain":"Avalanche","circ":938611820,"date":1796515200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":666844859,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":273391007,"chain":"Avalanche","circ":938684541,"date":1796601600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":666011194,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":282998720,"chain":"Avalanche","circ":934271279,"date":1796688000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":651931641,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":283805259,"chain":"Avalanche","circ":1026832271,"date":1796774400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":743892461,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":294580579,"chain":"Avalanche","circ":1035903806,"date":1796860800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":742139380,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":282693542,"chain":"Avalanche","circ":1025278833,"date":1796947200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":743403041,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":283356199,"chain":"Avalanche","circ":1020878586,"date":1797033600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":738351610,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":286238615,"chain":"Avalanche","circ":1037534940,"date":1797120000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":752125910,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":286800257,"chain":"Avalanche","circ":1034370289,"date":1797206400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":748399370,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":275920349,"chain":"Avalanche","circ":973013264,"date":1797292800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":697898232,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":264077210,"chain":"Avalanche","circ":956322723,"date":1797379200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":693054335,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":264900176,"chain":"Avalanche","circ":951081255,"date":1797465600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":687009381,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":267951356,"chain":"Avalanche","circ":930092888,"date":1797552000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":662976581,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":285394141,"chain":"Avalanche","circ":874130409,"date":1797638400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":589572228,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":286845684,"chain":"Avalanche","circ":879728513,"date":1797724800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":593718949,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":345119349,"chain":"Avalanche","circ":927768028,"date":1797811200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":583484691,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":349219344,"chain":"Avalanche","circ":951095862,"date":1797897600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":602712429,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":403757412,"chain":"Avalanche","circ":986087720,"date":1797984000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":583166602,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":445084102,"chain":"Avalanche","circ":999929925,"date":1798070400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":555681599,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":445330570,"chain":"Avalanche","circ":958840596,"date":1798156800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":514346429,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":445516756,"chain":"Avalanche","circ":948789402,"date":1798243200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":504111721,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":446465113,"chain":"Avalanche","circ":949590018,"date":1798329600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":503994249,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":436727637,"chain":"Avalanche","circ":940652598,"date":1798416000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":504764594,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":443256502,"chain":"Avalanche","circ":968283642,"date":1798502400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":525865729,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":443828535,"chain":"Avalanche","circ":987714313,"date":1798588800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":544724395,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":443612024,"chain":"Avalanche","circ":987094083,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":544325758,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":127153884,"chain":"Hyperliquid L1","circ":5654678867,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":5533981151,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":391415531,"chain":"Robinhood Chain","circ":961518958,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":570103427,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":420877251,"chain":"Base","circ":5059288524,"date":1790553600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4638411272,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":420933932,"chain":"Base","circ":5093768311,"date":1790640000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4672834380,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":422050271,"chain":"Base","circ":5103968403,"date":1790726400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4681918132,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":420980431,"chain":"Base","circ":5074919557,"date":1790812800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4653939127,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":422446488,"chain":"Base","circ":5144458772,"date":1790899200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4722012284,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":421025395,"chain":"Base","circ":5163704642,"date":1790985600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4742679247,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":421028684,"chain":"Base","circ":5178578439,"date":1791072000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4757549755,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":421068325,"chain":"Base","circ":5182344050,"date":1791158400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4761275725,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":420923507,"chain":"Base","circ":5220149397,"date":1791244800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4799225890,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":421670145,"chain":"Base","circ":5240249332,"date":1791331200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4818579188,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":421409263,"chain":"Base","circ":5186820644,"date":1791417600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4765411381,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":421844410,"chain":"Base","circ":5186878703,"date":1791504000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4765034293,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":425808401,"chain":"Base","circ":5236002320,"date":1791590400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4810193919,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":424042652,"chain":"Base","circ":5239903390,"date":1791676800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4815860739,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":422143597,"chain":"Base","circ":5271629370,"date":1791763200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4849485773,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":421331108,"chain":"Base","circ":5289304396,"date":1791849600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4867973287,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":415815519,"chain":"Base","circ":5226496362,"date":1791936000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4810680843,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":415090741,"chain":"Base","circ":5194944523,"date":1792022400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4779853782,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":424399158,"chain":"Base","circ":5209138144,"date":1792108800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4784738985,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":425764181,"chain":"Base","circ":5223294370,"date":1792195200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4797530189,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":425563139,"chain":"Base","circ":5225558719,"date":1792281600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4799995580,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":424885737,"chain":"Base","circ":5141416936,"date":1792368000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4716531199,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":423244145,"chain":"Base","circ":5080611534,"date":1792454400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4657367390,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":422733150,"chain":"Base","circ":5099283183,"date":1792540800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4676550032,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":420097239,"chain":"Base","circ":5155332230,"date":1792627200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4735234991,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":417948986,"chain":"Base","circ":5107011649,"date":1792713600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4689062663,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":416434412,"chain":"Base","circ":5103673281,"date":1792800000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4687238869,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":416444225,"chain":"Base","circ":5104955189,"date":1792886400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4688510964,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":416170266,"chain":"Base","circ":5092833309,"date":1792972800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4676663043,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":416789015,"chain":"Base","circ":5118491396,"date":1793059200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4701702381,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":403350743,"chain":"Base","circ":5161713382,"date":1793145600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4758362639,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":390011528,"chain":"Base","circ":5019005880,"date":1793232000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4628994352,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":389779806,"chain":"Base","circ":5093713696,"date":1793318400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4703933890,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":399056824,"chain":"Base","circ":5082973995,"date":1793404800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4683917172,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":400285002,"chain":"Base","circ":5089582913,"date":1793491200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4689297911,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":401173441,"chain":"Base","circ":5151220991,"date":1793577600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4750047550,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":423570628,"chain":"Base","circ":5099770904,"date":1793664000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4676200276,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":433806666,"chain":"Base","circ":5167669343,"date":1793750400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4733862678,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":443285731,"chain":"Base","circ":5179289872,"date":1793836800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4736004142,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":443817281,"chain":"Base","circ":5137086517,"date":1793923200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4693269236,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":438970401,"chain":"Base","circ":5053485591,"date":1794009600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4614515190,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":405277185,"chain":"Base","circ":5161063937,"date":1794096000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4755793185,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":405860607,"chain":"Base","circ":5134104038,"date":1794182400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4728249864,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":422420979,"chain":"Base","circ":5117281992,"date":1794268800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4694866804,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":412916700,"chain":"Base","circ":5241473235,"date":1794355200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4828562326,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":396371767,"chain":"Base","circ":5249565186,"date":1794441600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4853199209,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":402399078,"chain":"Base","circ":5182660554,"date":1794528000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4780267267,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":405034991,"chain":"Base","circ":5104025805,"date":1794614400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4698997006,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":419971969,"chain":"Base","circ":5130337181,"date":1794700800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4710372405,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":420938135,"chain":"Base","circ":5209687406,"date":1794787200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4788756463,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":407620221,"chain":"Base","circ":5103336703,"date":1794873600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4695724316,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":408027497,"chain":"Base","circ":5108940936,"date":1794960000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4700921269,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":407967788,"chain":"Base","circ":5088163126,"date":1795046400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4680203171,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":325718606,"chain":"Base","circ":4935459444,"date":1795132800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4609748662,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":226575064,"chain":"Base","circ":4878360272,"date":1795219200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4651794233,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":138128514,"chain":"Base","circ":4824474322,"date":1795305600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4686354834,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":137550928,"chain":"Base","circ":4852252501,"date":1795392000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4714710604,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":100331315,"chain":"Base","circ":4812560244,"date":1795478400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4712237961,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":100134311,"chain":"Base","circ":4736016321,"date":1795564800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4635891041,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":99975198,"chain":"Base","circ":4793197040,"date":1795651200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4693230873,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":100985782,"chain":"Base","circ":4784974529,"date":1795737600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4683997780,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":94871981,"chain":"Base","circ":4778820030,"date":1795824000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4683957084,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":94899732,"chain":"Base","circ":4787439216,"date":1795910400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4692548516,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":94822600,"chain":"Base","circ":4772840664,"date":1795996800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4678027095,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":91690265,"chain":"Base","circ":4688937778,"date":1796083200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4597256545,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":91677502,"chain":"Base","circ":4670997509,"date":1796169600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4579329038,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":91318350,"chain":"Base","circ":4656069336,"date":1796256000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4564760015,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":69932863,"chain":"Base","circ":4729297390,"date":1796342400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4659373558,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":88758822,"chain":"Base","circ":4947033803,"date":1796428800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4858284011,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":89221689,"chain":"Base","circ":4989320125,"date":1796515200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4900105312,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":89538292,"chain":"Base","circ":4876108949,"date":1796601600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4786577536,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":89602647,"chain":"Base","circ":4802042853,"date":1796688000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4712445432,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":97485099,"chain":"Base","circ":4780432701,"date":1796774400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4682952831,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":120178454,"chain":"Base","circ":4793863623,"date":1796860800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4673690395,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":138203174,"chain":"Base","circ":4803795700,"date":1796947200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4665597753,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":181808546,"chain":"Base","circ":4881367901,"date":1797033600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4699564583,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":181578260,"chain":"Base","circ":4875619497,"date":1797120000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4694046464,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":193791597,"chain":"Base","circ":4878533737,"date":1797206400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4684747366,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":216959266,"chain":"Base","circ":4860661128,"date":1797292800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4643706408,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":269378666,"chain":"Base","circ":4925833728,"date":1797379200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4656459608,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":269332295,"chain":"Base","circ":4972093908,"date":1797465600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4702766159,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":266595050,"chain":"Base","circ":4974843654,"date":1797552000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4708253152,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":267217875,"chain":"Base","circ":4984701488,"date":1797638400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4717488162,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":279012942,"chain":"Base","circ":5013830243,"date":1797724800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4734821849,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":289020920,"chain":"Base","circ":5011273807,"date":1797811200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4722257435,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":278126314,"chain":"Base","circ":5042705490,"date":1797897600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4764583723,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":276439881,"chain":"Base","circ":5059304084,"date":1797984000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4782868750,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":291955213,"chain":"Base","circ":5079683855,"date":1798070400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4787733190,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":285675249,"chain":"Base","circ":5090405509,"date":1798156800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4804734808,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":285619542,"chain":"Base","circ":5078244639,"date":1798243200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4792629645,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":284503203,"chain":"Base","circ":5062111222,"date":1798329600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4777612568,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":284509022,"chain":"Base","circ":5058583561,"date":1798416000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4774079086,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":284472022,"chain":"Base","circ":5072880064,"date":1798502400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4788412590,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":284481504,"chain":"Base","circ":5053769171,"date":1798588800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4769292214,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":295321043,"chain":"Base","circ":5128408554,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":4833092057,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":10888211492,"chain":"BSC","circ":13584209755,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":2836056549,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":47038083,"chain":"Tempo","circ":1108465585,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":1061427501,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":362809010,"chain":"OP Mainnet","circ":539992755,"date":1790553600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":177183745,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":364728107,"chain":"OP Mainnet","circ":535636755,"date":1790640000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":170908648,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":366857843,"chain":"OP Mainnet","circ":532089714,"date":1790726400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":165231871,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":369830185,"chain":"OP Mainnet","circ":540927567,"date":1790812800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":171097382,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":372890160,"chain":"OP Mainnet","circ":540921983,"date":1790899200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":168031823,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":372753934,"chain":"OP Mainnet","circ":536197064,"date":1790985600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163443130,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":375436331,"chain":"OP Mainnet","circ":542694982,"date":1791072000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":167258651,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":375672815,"chain":"OP Mainnet","circ":543260911,"date":1791158400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":167588097,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":378303613,"chain":"OP Mainnet","circ":549994677,"date":1791244800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":171691064,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":380348279,"chain":"OP Mainnet","circ":551084228,"date":1791331200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":170735949,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":397495809,"chain":"OP Mainnet","circ":562455240,"date":1791417600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":164959431,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":412711438,"chain":"OP Mainnet","circ":574992608,"date":1791504000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":162281170,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":429539121,"chain":"OP Mainnet","circ":588242624,"date":1791590400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":158703504,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":445391741,"chain":"OP Mainnet","circ":605924700,"date":1791676800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":160532959,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":474955063,"chain":"OP Mainnet","circ":632389560,"date":1791763200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":157434498,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":480015438,"chain":"OP Mainnet","circ":639300092,"date":1791849600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":159284654,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":493719616,"chain":"OP Mainnet","circ":655129092,"date":1791936000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":161409475,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":505450726,"chain":"OP Mainnet","circ":663828578,"date":1792022400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":158377852,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":393350429,"chain":"OP Mainnet","circ":556447129,"date":1792108800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":163096700,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":395474387,"chain":"OP Mainnet","circ":553470077,"date":1792195200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":157995690,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":397110956,"chain":"OP Mainnet","circ":554193021,"date":1792281600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":157082065,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":398081761,"chain":"OP Mainnet","circ":551544882,"date":1792368000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153463122,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":396855119,"chain":"OP Mainnet","circ":555907657,"date":1792454400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":159052538,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":354242432,"chain":"OP Mainnet","circ":510549073,"date":1792540800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":156306641,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":316002611,"chain":"OP Mainnet","circ":473807962,"date":1792627200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":157805350,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":278192780,"chain":"OP Mainnet","circ":432676233,"date":1792713600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":154483453,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":260980780,"chain":"OP Mainnet","circ":412667345,"date":1792800000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":151686565,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":260300163,"chain":"OP Mainnet","circ":408300081,"date":1792886400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147999919,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":257190034,"chain":"OP Mainnet","circ":405472872,"date":1792972800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148282837,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":250850515,"chain":"OP Mainnet","circ":394719727,"date":1793059200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":143869212,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":250464342,"chain":"OP Mainnet","circ":393342539,"date":1793145600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":142878197,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":252392531,"chain":"OP Mainnet","circ":389067139,"date":1793232000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":136674608,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":226814859,"chain":"OP Mainnet","circ":375021669,"date":1793318400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148206810,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":227558015,"chain":"OP Mainnet","circ":383678804,"date":1793404800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":156120789,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":229439072,"chain":"OP Mainnet","circ":385208464,"date":1793491200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":155769392,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":231162320,"chain":"OP Mainnet","circ":387765096,"date":1793577600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":156602776,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":238847874,"chain":"OP Mainnet","circ":390992356,"date":1793664000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":152144482,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":232231140,"chain":"OP Mainnet","circ":386154823,"date":1793750400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153923683,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":232633456,"chain":"OP Mainnet","circ":378451334,"date":1793836800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":145817878,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":213637280,"chain":"OP Mainnet","circ":353637258,"date":1793923200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":139999978,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":227696998,"chain":"OP Mainnet","circ":370477836,"date":1794009600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":142780838,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":232856594,"chain":"OP Mainnet","circ":372034514,"date":1794096000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":139177920,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":230572140,"chain":"OP Mainnet","circ":370326042,"date":1794182400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":139753902,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":231146687,"chain":"OP Mainnet","circ":369363161,"date":1794268800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":138216474,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":234797016,"chain":"OP Mainnet","circ":369498998,"date":1794355200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":134701982,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":241310504,"chain":"OP Mainnet","circ":377091447,"date":1794441600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":135780943,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":245939255,"chain":"OP Mainnet","circ":381226718,"date":1794528000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":135287464,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":248272826,"chain":"OP Mainnet","circ":386210814,"date":1794614400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":137937988,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":231453625,"chain":"OP Mainnet","circ":366789167,"date":1794700800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":135335542,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":249919126,"chain":"OP Mainnet","circ":386009662,"date":1794787200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":136090536,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":256905338,"chain":"OP Mainnet","circ":400297528,"date":1794873600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":143392190,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":258161770,"chain":"OP Mainnet","circ":401716411,"date":1794960000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":143554641,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":262798310,"chain":"OP Mainnet","circ":402067292,"date":1795046400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":139268982,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":263847598,"chain":"OP Mainnet","circ":405725071,"date":1795132800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":141877473,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":269392414,"chain":"OP Mainnet","circ":412058022,"date":1795219200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":142665608,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":277445174,"chain":"OP Mainnet","circ":419398230,"date":1795305600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":141953056,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":279513530,"chain":"OP Mainnet","circ":421790411,"date":1795392000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":142276880,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":284189578,"chain":"OP Mainnet","circ":429958398,"date":1795478400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":145768821,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":292874221,"chain":"OP Mainnet","circ":436743307,"date":1795564800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":143869086,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":299419503,"chain":"OP Mainnet","circ":443524823,"date":1795651200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":144105320,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":306822665,"chain":"OP Mainnet","circ":454875856,"date":1795737600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148053191,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":316148841,"chain":"OP Mainnet","circ":461043689,"date":1795824000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":144894848,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":322299072,"chain":"OP Mainnet","circ":468681367,"date":1795910400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":146382295,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":326275372,"chain":"OP Mainnet","circ":475099565,"date":1795996800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148824193,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":333979284,"chain":"OP Mainnet","circ":481936118,"date":1796083200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147956834,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":349797371,"chain":"OP Mainnet","circ":498505773,"date":1796169600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148708402,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":349185782,"chain":"OP Mainnet","circ":493459691,"date":1796256000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":144273909,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":351948847,"chain":"OP Mainnet","circ":503411737,"date":1796342400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":151462890,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":369422762,"chain":"OP Mainnet","circ":520680949,"date":1796428800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":151258187,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":342460573,"chain":"OP Mainnet","circ":494761891,"date":1796515200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":152301318,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":330056095,"chain":"OP Mainnet","circ":484089281,"date":1796601600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":154033186,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":332350121,"chain":"OP Mainnet","circ":481110258,"date":1796688000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148760137,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":338670256,"chain":"OP Mainnet","circ":492429586,"date":1796774400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153759329,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":345868782,"chain":"OP Mainnet","circ":499931898,"date":1796860800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":154063116,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":349017943,"chain":"OP Mainnet","circ":500703353,"date":1796947200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":151685410,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":357944420,"chain":"OP Mainnet","circ":514619433,"date":1797033600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":156675014,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":366301722,"chain":"OP Mainnet","circ":521140649,"date":1797120000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":154838927,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":372085902,"chain":"OP Mainnet","circ":528857024,"date":1797206400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":156771123,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":379255384,"chain":"OP Mainnet","circ":528237389,"date":1797292800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":148982005,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":393418491,"chain":"OP Mainnet","circ":547062923,"date":1797379200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153644432,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":387624196,"chain":"OP Mainnet","circ":542451490,"date":1797465600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":154827293,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":384303572,"chain":"OP Mainnet","circ":536864020,"date":1797552000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":152560449,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":389076438,"chain":"OP Mainnet","circ":539628503,"date":1797638400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":150552065,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":395503401,"chain":"OP Mainnet","circ":548300652,"date":1797724800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":152797251,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":402474534,"chain":"OP Mainnet","circ":558466047,"date":1797811200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":155991513,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":404787498,"chain":"OP Mainnet","circ":552130334,"date":1797897600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147342837,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":413130065,"chain":"OP Mainnet","circ":560958351,"date":1797984000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147828286,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":403314244,"chain":"OP Mainnet","circ":545645503,"date":1798070400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":142331259,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":397647559,"chain":"OP Mainnet","circ":545008448,"date":1798156800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":147360889,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":401204641,"chain":"OP Mainnet","circ":552789418,"date":1798243200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":151584777,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":406194815,"chain":"OP Mainnet","circ":559574871,"date":1798329600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153380056,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":393234312,"chain":"OP Mainnet","circ":542310069,"date":1798416000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":149075757,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":397608988,"chain":"OP Mainnet","circ":549781540,"date":1798502400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":152172552,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":398386292,"chain":"OP Mainnet","circ":550938817,"date":1798588800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":152552524,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":375844145,"chain":"OP Mainnet","circ":529676430,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":153832285,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":19157898,"chain":"Berachain","circ":26071690,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":6913792,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":66536,"chain":"BOB","circ":1418606,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":1352070,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":223457491,"chain":"Monad","circ":642588746,"date":1790553600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":419131255,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":225106050,"chain":"Monad","circ":644381321,"date":1790640000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":419275271,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":212525849,"chain":"Monad","circ":641904388,"date":1790726400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":429378539,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":226962564,"chain":"Monad","circ":654216179,"date":1790812800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":427253615,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":231303006,"chain":"Monad","circ":659889129,"date":1790899200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":428586123,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":224491607,"chain":"Monad","circ":661875261,"date":1790985600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":437383654,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":228083685,"chain":"Monad","circ":667028699,"date":1791072000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":438945014,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":229999649,"chain":"Monad","circ":672347884,"date":1791158400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":442348235,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":228086082,"chain":"Monad","circ":672887867,"date":1791244800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":444801785,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":228467287,"chain":"Monad","circ":662011391,"date":1791331200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":433544104,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":236115720,"chain":"Monad","circ":670714125,"date":1791417600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":434598405,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":277106714,"chain":"Monad","circ":714986456,"date":1791504000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":437879742,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":298253685,"chain":"Monad","circ":694267735,"date":1791590400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":396014050,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":291397719,"chain":"Monad","circ":693519001,"date":1791676800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":402121281,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":287058317,"chain":"Monad","circ":687069716,"date":1791763200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":400011399,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":299929750,"chain":"Monad","circ":758396155,"date":1791849600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":458466405,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":287121417,"chain":"Monad","circ":736840004,"date":1791936000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":449718587,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":264833921,"chain":"Monad","circ":713768364,"date":1792022400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":448934443,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":258980571,"chain":"Monad","circ":689726628,"date":1792108800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":430746057,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":257967572,"chain":"Monad","circ":688461692,"date":1792195200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":430494120,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":250884973,"chain":"Monad","circ":678810791,"date":1792281600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":427925818,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":250940978,"chain":"Monad","circ":685922187,"date":1792368000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":434981209,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":253024571,"chain":"Monad","circ":693271199,"date":1792454400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":440246628,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":253180366,"chain":"Monad","circ":687009944,"date":1792540800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":433829578,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":250406993,"chain":"Monad","circ":691344235,"date":1792627200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":440937242,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":259338870,"chain":"Monad","circ":687981409,"date":1792713600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":428642539,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":255368184,"chain":"Monad","circ":679803037,"date":1792800000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":424434853,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":257313455,"chain":"Monad","circ":689128870,"date":1792886400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":431815415,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":258031668,"chain":"Monad","circ":690501562,"date":1792972800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":432469894,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":257637461,"chain":"Monad","circ":690218989,"date":1793059200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":432581528,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":262593193,"chain":"Monad","circ":681336919,"date":1793145600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":418743725,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":254935579,"chain":"Monad","circ":661974347,"date":1793232000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":407038768,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":242627492,"chain":"Monad","circ":637812593,"date":1793318400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":395185101,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":241364866,"chain":"Monad","circ":645403769,"date":1793404800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":404038904,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":243726881,"chain":"Monad","circ":642268946,"date":1793491200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":398542064,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":255341910,"chain":"Monad","circ":650507341,"date":1793577600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":395165430,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":255663246,"chain":"Monad","circ":651399728,"date":1793664000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":395736482,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":260813421,"chain":"Monad","circ":653851561,"date":1793750400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":393038140,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":259234125,"chain":"Monad","circ":654468011,"date":1793836800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":395233886,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":259446469,"chain":"Monad","circ":657040436,"date":1793923200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":397593967,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":248910833,"chain":"Monad","circ":644603605,"date":1794009600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":395692772,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":251526900,"chain":"Monad","circ":647070689,"date":1794096000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":395543789,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":240067427,"chain":"Monad","circ":636720936,"date":1794182400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":396653509,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":248627829,"chain":"Monad","circ":641920310,"date":1794268800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":393292481,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":269075164,"chain":"Monad","circ":666138584,"date":1794355200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":397063420,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":249463151,"chain":"Monad","circ":648414715,"date":1794441600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":398951564,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":251819440,"chain":"Monad","circ":650636433,"date":1794528000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":398816993,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":263677532,"chain":"Monad","circ":654360923,"date":1794614400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":390683392,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":240641986,"chain":"Monad","circ":631076044,"date":1794700800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":390434058,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":225602505,"chain":"Monad","circ":628738802,"date":1794787200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":403136297,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":223146646,"chain":"Monad","circ":629859081,"date":1794873600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":406712435,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":229838713,"chain":"Monad","circ":634737692,"date":1794960000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":404898979,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":231932362,"chain":"Monad","circ":624462595,"date":1795046400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":392530232,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":231238008,"chain":"Monad","circ":617038904,"date":1795132800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":385800896,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":226123958,"chain":"Monad","circ":607674115,"date":1795219200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":381550157,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":213752827,"chain":"Monad","circ":598737310,"date":1795305600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":384984483,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":214526534,"chain":"Monad","circ":592326394,"date":1795392000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":377799861,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":208951777,"chain":"Monad","circ":588238978,"date":1795478400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":379287202,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":208242364,"chain":"Monad","circ":586843231,"date":1795564800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":378600867,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":207245794,"chain":"Monad","circ":589398903,"date":1795651200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":382153108,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":206211659,"chain":"Monad","circ":587270122,"date":1795737600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":381058463,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":188114936,"chain":"Monad","circ":568612034,"date":1795824000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":380497099,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":187003958,"chain":"Monad","circ":550256336,"date":1795910400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":363252378,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":185667780,"chain":"Monad","circ":543704404,"date":1795996800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":358036624,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":178378923,"chain":"Monad","circ":532950671,"date":1796083200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":354571747,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":178340530,"chain":"Monad","circ":530747273,"date":1796169600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":352406743,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":185290742,"chain":"Monad","circ":551040221,"date":1796256000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":365749479,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":179580007,"chain":"Monad","circ":524806946,"date":1796342400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":345226939,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":178395859,"chain":"Monad","circ":518676270,"date":1796428800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":340280411,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":165010938,"chain":"Monad","circ":506425600,"date":1796515200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":341414662,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":165969222,"chain":"Monad","circ":509050732,"date":1796601600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":343081510,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":162060595,"chain":"Monad","circ":486056114,"date":1796688000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":323995519,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":164580847,"chain":"Monad","circ":491872384,"date":1796774400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":327291537,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":167777120,"chain":"Monad","circ":490921964,"date":1796860800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":323144844,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":175907530,"chain":"Monad","circ":497809516,"date":1796947200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":321901985,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":164163329,"chain":"Monad","circ":491373233,"date":1797033600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":327209904,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":164985903,"chain":"Monad","circ":489957014,"date":1797120000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":324971111,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":166179162,"chain":"Monad","circ":492730739,"date":1797206400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":326551577,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":159791694,"chain":"Monad","circ":482531255,"date":1797292800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":322739561,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":167767887,"chain":"Monad","circ":484302203,"date":1797379200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":316534316,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":181166523,"chain":"Monad","circ":481928964,"date":1797465600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":300762441,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":178074506,"chain":"Monad","circ":464073700,"date":1797552000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":285999193,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":184012704,"chain":"Monad","circ":449329471,"date":1797638400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":265316767,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":186437587,"chain":"Monad","circ":447825529,"date":1797724800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":261387943,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":186526075,"chain":"Monad","circ":450184773,"date":1797811200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":263658697,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":187396692,"chain":"Monad","circ":456582913,"date":1797897600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":269186221,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":185639309,"chain":"Monad","circ":450919681,"date":1797984000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":265280371,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":187262897,"chain":"Monad","circ":452270543,"date":1798070400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":265007645,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":189764669,"chain":"Monad","circ":451523209,"date":1798156800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":261758540,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":188702829,"chain":"Monad","circ":449288159,"date":1798243200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":260585330,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":188729794,"chain":"Monad","circ":448352368,"date":1798329600,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":259622573,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":187119668,"chain":"Monad","circ":448016895,"date":1798416000,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":260897227,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":187191070,"chain":"Monad","circ":452409924,"date":1798502400,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":265218854,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":186679800,"chain":"Monad","circ":451175175,"date":1798588800,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":264495375,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":186685883,"chain":"Monad","circ":450644647,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":263958764,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":728644410,"chain":"Plasma","circ":740556498,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":11912112,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
+{"bridged":0,"chain":"XRPL","circ":759861145,"date":1798675200,"fetched_at_utc":"2026-12-31T12:30:09Z","minted":759861145,"revision":true,"run_id":"20261231T123001Z-c5c9f5"}
